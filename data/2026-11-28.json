@@ -53,7 +53,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.anie-26-24714",
+        "cached": "img/W7240104988.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.anie-26-24714"
+      },
       "summary_ko": "질소가 풍부한 공유결합성 유기 골격체(COF)를 계면층으로 도입하여 무음극(anode-free) 리튬 배터리에서 리튬의 불균일한 증착과 낮은 가역성 문제를 해결했다. 이 COF 계면층은 균일한 리튬 증착을 유도하여 Li/Cu 셀에서 20 mAh/cm²의 도금/탈리 용량과 무음극 완전셀에서 4.1 mAh/cm²의 작동을 구현했다.",
       "relevant": true
     },
@@ -110,7 +116,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75827",
+        "cached": "img/W7240103588.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75827"
+      },
       "summary_ko": "전고체 리튬-황 배터리에서 양극의 느린 환원·산화 반응 속도와 음극의 덴드라이트 성장 문제를 동시에 해결하기 위해, 할로겐 음이온 이동을 이용한 양극·음극 이중 계면 공학(LEMR) 전략을 제시했다. 양극에서는 Li6PS5Cl/LiCl/Li2S-LiI 계면이 S2-/Sn+ 다전자 환원·산화 반응을 활성화하고, 음극에서는 LiCl/C@LiI/LiCl-LiI 계면이 리튬 도금·탈리를 국소화하여 덴드라이트를 억제한다. 이를 통해 낮은 N/P 비(0.78)에서도 7.5 mAh/cm²의 높은 면적용량과 450사이클 후 86.3%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -140,7 +152,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.3019780",
+        "cached": "img/W7240058394.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.3019780"
+      },
       "summary_ko": "Li-rich 층상 산화물 캐소드에서 고전압 충전 시 생성되는 과산화물/초산화물 유사 O-O 중간체가 입자 표면으로 이동·축적되어 비가역적 O2 발생과 구조 붕괴를 유발하는 문제를 해결하기 위해, 강유전성 LiNbO3 계면층을 도입하여 내부 전기장으로 산소 중간체의 이동을 억제했다. 이를 통해 310 mAh/g의 용량, 99.97%의 초기 쿨롱 효율, 500사이클 후 79%의 용량 유지율을 달성했으며, 리튬 금속 파우치셀에서 620 Wh/kg의 에너지 밀도를 구현했다.",
       "relevant": true
     },
@@ -170,7 +188,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79697",
+        "cached": "img/W7240073036.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79697"
+      },
       "summary_ko": "코발트가 없는 층상 캐소드의 열화 기구를 \"원인(산소 공공)\"과 \"증상(양이온 무질서)\"으로 구분하는 연쇄적 열화 모델을 제시했다. 다중 스케일 분석과 DFT 계산을 통해 내재된 산소 공공이 격자 왜곡, 고전압 산소 손실, 계면 부반응을 유발해 Ni 이동과 비가역적 구조 붕괴를 가속한다는 것을 규명했으며, 이를 바탕으로 최적화된 NM-880 캐소드가 0.5C에서 400사이클 후 92.37%의 용량 유지율을 달성했고 상용 NCM622, NCM523 계에서도 지표의 범용성을 검증했다.",
       "relevant": true
     },
@@ -200,7 +224,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75884",
+        "cached": "img/W7240079611.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75884"
+      },
       "summary_ko": "소듐이온전지용 Ni-Fe-Mn 기반 O3형 층상 산화물 캐소드의 고전압 안정성을 높이기 위해 HSAB 이론에 기반한 공유-이온 결합 이중 경로 전략을 제안했다. Mg, Ti, F를 도입해 Ti-O 공유 골격이 전이금속 팔면체를 보강하고 Mg-F 이온 결합이 격자 산소를 정전기적으로 고정함으로써 O3→P3→OP2 상전이와 산소 방출을 억제했다. 개질된 캐소드는 1C에서 400사이클 후 76.32%의 용량 유지율을 보였고, 완전셀에서 330.22 Wh/kg의 에너지 밀도를 달성했다.",
       "relevant": true
     },
@@ -229,7 +259,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.7301001",
+        "cached": "img/W7240046161.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.7301001"
+      },
       "summary_ko": "차세대 전고체 리튬금속전지용 고체 고분자 전해질(SPE)의 설계 규칙을 밝히기 위해 5개 고분자 계열, 12종의 SPE로 구성된 최초의 라이브러리를 구축하고 화학적·계면적·전기화학적 데이터셋을 상관분석했다. 고분자-Li+ 결합 강도와 쿨롱 효율의 표준편차(평균값이 아님)가 사이클 안정성을 좌우하는 핵심 변수임을 발견했으며, 작용기 그래프팅과 조성 복잡화를 통해 라이브러리를 확장할 수 있음을 증명하고 삼원공중합체 아크릴레이트 SPE로 Li 도금·탈리 1800시간 이상, LiCoO2||Li 셀에서 100사이클 간 100% 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -315,7 +351,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75860",
+        "cached": "img/W7240096140.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75860"
+      },
       "summary_ko": "리튬금속전지의 고전압 안정성과 열 안전성을 동시에 확보하기 위해 삼차 아민-에스터 골격에 트리플루오로에틸(TFE)과 헥사플루오로이소프로필(HFS) 기를 도입한 호스트-게스트 용매화 구조의 불소화 전해질을 개발했다. 강한 루이스 염기성의 TFE는 리튬염 해리를 촉진하고 약한 용매화력의 HFS는 LiF/Li2O가 풍부한 SEI 형성을 가속하여, Li||NCM811 10Ah 파우치셀이 260사이클 이상 95.2%의 용량 유지율을 보였고 4.5V 22.4Ah 파우치셀은 550 Wh/kg의 에너지밀도와 못 관통 시험 통과, 열폭주 지연을 달성했다.",
       "relevant": true
     },
@@ -373,7 +415,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-11-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.5054548",
+        "cached": "img/W7240087858.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.5054548"
+      },
       "summary_ko": "국소 고농도 전해질(LHCE)에서 리튬금속 음극의 SEI가 반복적으로 파괴되어 활성 리튬이 소모되는 문제를 해결하기 위해 이미다졸륨 양이온과 긴 지방족 측쇄를 결합한 음이온-고정·팽윤방지 인공 SEI(AS-SEI)를 개발했다. 이미다졸륨이 음이온을 고정해 음이온이 풍부한 계면 환경을 유지시키고 긴 측쇄가 팽윤을 방지하여 5.0-10.5 GPa의 높은 영률과 0.94의 Li+ 이동수를 구현했다. Li||Cu 셀은 99.5% 평균 쿨롱 효율로 480사이클, Li||NCM811 셀은 80% 용량 유지율로 약 900사이클을 달성해 기존 대비 거의 3배 개선되었다.",
       "relevant": true
     },
