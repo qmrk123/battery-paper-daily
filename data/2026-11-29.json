@@ -29,7 +29,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75448",
+        "cached": "img/W7240226226.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75448"
+      },
       "summary_ko": "질화바나듐·질소도핑카본(VN-NC) 이중기능 첨가제를 Li2S 양극에 도입해 전고체 리튬-황(Li2S) 배터리의 느린 반응속도와 낮은 이온전달 문제를 해결했다. VN-NC는 Li2S 전환 반응의 에너지 장벽을 낮추고 전도성이 높은 LiNxOy 상을 현장 형성시켜 반응속도와 Li+ 수송을 동시에 개선한다. 이를 통해 VN-NC/Li2S 복합전극은 2.1 mAh/cm²의 최대 용량으로 약 2000사이클 안정 구동했고, 고로딩(10 mg/cm²) 전극은 11.6 mAh/cm²의 면적용량을 100사이클 동안 유지했다.",
       "relevant": true
     },
@@ -127,7 +133,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79816",
+        "cached": "img/W7240234152.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79816"
+      },
       "summary_ko": "2D 나노시트로 구성된 꽃모양 3D 다공성 ZnO@C 스캐폴드를 리튬 금속 음극 호스트로 제안했다. ZnO 유래 리튬친화 사이트와 연결된 탄소 도전망, 내부 기공 공간이 결합되어 합금화 기반 Li 핵형성과 기공충전형 Li 저장을 동시에 구현하며, 최적화된 ZnO@C-25% 전극은 1200시간 동안 덴드라이트 없이 37 mV의 낮은 과전압으로 구동했다. Operando XRD와 DFT 분석으로 Li-Zn 합금상의 순차적 전이와 LiZn상의 우호적 에피택셜 성장 메커니즘을 규명했으며, LFP 및 NMC811 풀셀에서도 우수한 사이클 안정성과 에너지·출력 특성을 보였다.",
       "relevant": true
     },
@@ -187,7 +199,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71892",
+        "cached": "img/W7240226927.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71892"
+      },
       "summary_ko": "고분자 세그먼트 운동에 의존하지 않는 Li+ 수송을 구현하기 위해 미세상분리된 준고체 고분자 전해질을 개발했다. 공유결합으로 연결된 피롤리디늄 이온성 액체가 리튬염 해리를 촉진하고 음이온 이동을 억제하며, 현장 형성된 티오에터 결합이 Li+-고분자 상호작용을 약화시켜 저에너지 Li+ 호핑을 가능하게 한다. 이를 통해 상온 이온전도도 1.13 mS/cm, Li+ 이동수 0.82, 활성화에너지 0.17 eV를 달성했고, 10C에서 2500사이클 후 97.9% 용량유지율, 120°C에서 5C 400사이클 안정 구동을 보였다.",
       "relevant": true
     },
@@ -217,7 +235,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.78925",
+        "cached": "img/W7240263027.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.78925"
+      },
       "summary_ko": "극저온(-60°C)에서 니켈리치(NCA) 양극과 실리콘 함유(SiOx) 음극을 결합한 고에너지 셀을 위해 3m LiFSI 염에 EMC 또는 MP 공용매와 FEC 첨가제를 조합한 '최소 구성' 전해질을 평가했다. 고농도 염이 -90°C까지 결정화를 억제하고 MP 공용매는 -40°C에서 EMC 대비 이온전도도를 10배 이상 향상시켰으며, 저온에서 주된 속도 제한 요인은 계면 전하전달 저항임을 확인했다. -60°C에서 MP 전해질은 상온 용량의 36%(300 mWh)를 구현했고 EMC는 작동하지 않아, 고농도염과 저점도 에스터 조합만으로 극저온 구동이 가능함을 보였다.",
       "relevant": true
     },
@@ -249,7 +273,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71886",
+        "cached": "img/W7240266123.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71886"
+      },
       "summary_ko": "리튬 금속 표면에 수직 배향된 2D 불화 공유성 유기골격체(COF)를 고정해 인공 SEI를 구축, 계면 Li+ 플럭스를 균질화·가속하는 전략을 제시했다. DFT 계산상 음의 정전위를 갖는 활성 불소 자리가 LiTFSI 해리와 Li+ 흡착을 촉진하고, 배향된 2D 채널이 낮은 확산장벽으로 높은 Li+ 플럭스를 제공한다. 대칭셀은 1300시간 이상 장수명을 보였고, LFP 및 NCM523 셀에서 5C 기준 각각 335회, 228회의 사이클 수명을, 1Ah NCM523 파우치셀은 1C에서 325사이클 이상을 달성했다.",
       "relevant": true
     },
@@ -279,7 +309,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.78772",
+        "cached": "img/W7240253386.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.78772"
+      },
       "summary_ko": "에터계 전해질의 빠른 반응속도와 카보네이트계 전해질의 폴리설파이드 억제 효과를 동시에 얻기 위해 아세토나이트릴(AN)을 조절제로 사용한 농도구배형 솔베이션 전해질(GSE)을 제안했다. GSE는 VC를 외곽 솔베이션 셸로, AN을 내부 셸로 재배치하여 카보네이트 유래의 불균일한 계면 성장을 LiF 중심의 자기제한적 박막 계면으로 전환시키고 전해질의 이온수송도 향상시킨다. 황 함량 80 wt%의 고함량 리튬-황 전지에서 800사이클 후 1006 mAh/g, 5 A/g에서 761 mAh/g의 고율 용량을 달성했다.",
       "relevant": true
     },
@@ -310,7 +346,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71897",
+        "cached": "img/W7240228897.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71897"
+      },
       "summary_ko": "젤 고분자 전해질(GPE)에서 고분자-Li+ 친화도에 따른 '해리-이동 트레이드오프' 원리를 규명하고, 중간 정도의 친화도를 갖는 고분자 모티프가 최적의 캐리어 생성과 이동 균형을 제공함을 밝혔다. 최적화된 GPE는 30°C에서 이온전도도 4.78 mS/cm, Li+ 이동수 0.88을 보이며 과도한 전해질 분해를 억제하고 무기물이 균일하게 분포된 안정적 전극-전해질 계면을 형성한다. Li||NCM811 셀은 -40~80°C, 4.6V, 4C의 극한 조건에서 -20°C 1100사이클 후 80.8% 용량을 유지했고, 1Ah 파우치셀은 342.7 Wh/kg, 200사이클 후 80.3% 용량유지율을 보였다.",
       "relevant": true
     },
@@ -342,7 +384,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-11-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71883",
+        "cached": "img/W7240248998.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71883"
+      },
       "summary_ko": "PVDF/LiTFSI 복합 고체 고분자 전해질에 시아노에틸 셀룰로오스(CEC)를 도입한 고분자-고분자 변형 전략(PL-CEC)을 제안했다. CEC가 PVDF의 결정질 적층구조를 교란시키고 극성 시아노기가 Li+ 배위환경을 조절해 리튬염 해리와 빠른 Li+ 이동을 촉진한다. Li|PL-CEC|Li 셀은 0.4 mA/cm² 조건에서 1400시간 안정적으로 작동했고, Li|PL-CEC|LFP 셀은 2C에서 5000사이클 후 74.2% 용량을 유지했으며 NCM811 셀과 멀티레이어 Ah급 파우치셀에서도 우수한 성능을 보였다.",
       "relevant": true
     },
