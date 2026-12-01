@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:46:43+00:00",
+  "count": 1,
+  "papers": [
+    {
+      "id": "W7240925781",
+      "source": "openalex",
+      "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
+      "url": "https://doi.org/10.1002/anie.3570821",
+      "published": "2026-11-28",
+      "topics": [
+        "li-metal",
+        "other-cathode",
+        "ncm"
+      ],
+      "doi": "10.1002/anie.3570821",
+      "authors": [
+        "Changyong Zhao",
+        "Yulong Liu",
+        "Guozheng Sun",
+        "Run‐Cang Sun",
+        "Tao Zhao",
+        "Shuaifeng Lou"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "abstract_en": "The inherent disconnect between the bulk Li+ solvation environment and the electrochemical responses at both electrodes has long hindered solid‑state lithium batteries (SSLBs), making it impossible for single‑molecule regulation to concurrently optimize ion transport and dual‑interface compatibility. Here we show that N-methylacetamide (NMA), incorporated into a cellulose-paper-supported deep-eutectic solid-state electrolyte, acts as a solvation-to-interface regulator through its Lewis-basic amide carbonyl group. Preferential coordination of the carbonyl oxygen with Li+ reconstructs the first solvation shell, weakens Li+ coupling to polymer segmental motion, yielding a Li+ transference number of 0.75 and a room-temperature ionic conductivity of 1.09 mS cm-1. Crucially, this NMA-defined solvation environment serves as a common upstream determinant of two electrode-adaptive interphases. At LiNi0.8Co0.1Mn0.1O2 (NCM811) cathodes, preferential NMA adsorption reorganizes interfacial anion distributions and promotes a compact LiF/Li2O-rich cathode-electrolyte interphase, mitigating parasitic oxidation and structural degradation. At Li metal, NMA-modulated coordination redirects interfacial reduction pathways toward a LiF/Li3N-rich solid-electrolyte interphase, homogenizing Li+ flux and suppressing dendritic growth. Consequently, Li||NCM811 cells retain 85.28% capacity after 150 cycles at 0.5 C, and a 10.2 Ah graphite||LiCoO2 pouch cell demonstrates scale-up feasibility. It offers a novel pathway combining fundamental insights and practical value for the rational design of high-energy-density and long-life SSLBs.",
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.3570821",
+      "license": null,
+      "journal_id": "S67393510",
+      "journal_metric": 14.89,
+      "first_seen": "2026-12-01",
+      "image": null,
+      "summary_ko": null,
+      "relevant": null
+    }
+  ]
+}
