@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:46:43+00:00",
+  "generated_at": "2026-12-02T16:40:27+00:00",
   "count": 1,
   "papers": [
     {
@@ -11,7 +11,6 @@
       "published": "2026-11-28",
       "topics": [
         "li-metal",
-        "other-cathode",
         "ncm"
       ],
       "doi": "10.1002/anie.3570821",
@@ -38,8 +37,8 @@
         "license": null,
         "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.3570821"
       },
-      "summary_ko": null,
-      "relevant": null
+      "summary_ko": "셀룰로오스-종이 지지체 기반 공융 고체 전해질에 N-메틸아세트아미드(NMA)를 도입해 Li+ 솔베이션 환경을 재구성하는 전략을 제시했다. NMA의 카르보닐기가 Li+와 우선적으로 배위해 고분자 세그먼트와의 결합을 약화시켜 Li+ 이동수 0.75, 실온 이온전도도 1.09 mS/cm를 달성했다. 이 솔베이션 조절은 NCM811 양극에서 LiF/Li2O가 풍부한 CEI를, 리튬 금속 음극에서 LiF/Li3N가 풍부한 SEI를 형성시켜 양쪽 계면을 동시에 안정화한다. Li‖NCM811 셀은 0.5C에서 150사이클 후 85.28%의 용량을 유지했으며 10.2 Ah 파우치셀로의 확장 가능성도 입증했다.",
+      "relevant": true
     }
   ]
 }
