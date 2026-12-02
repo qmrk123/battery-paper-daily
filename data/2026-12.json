@@ -31,7 +31,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-01",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.3570821",
+        "cached": "img/W7240925781.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.3570821"
+      },
       "summary_ko": null,
       "relevant": null
     }
