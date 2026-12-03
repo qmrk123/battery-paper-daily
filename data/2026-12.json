@@ -112,7 +112,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-03",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71902",
+        "cached": "img/W7242023175.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71902"
+      },
       "summary_ko": "전고체 리튬-산소 배터리(SSLOB)의 계면 접촉 불량과 전극-고체전해질 간 호환성 문제를 다룬 리뷰 논문이다. 고체전해질의 종류와 특성을 정리하고, 활성 촉매 설계·고분자 전해질 도입·통합 양극/전해질 구조 등 양극 계면 개선 전략과 함께 작용성 고분자 전해질, 무기 중간층, 합금 음극 등을 통한 음극 계면 안정화 전략을 종합적으로 제시했다. 향후 고에너지밀도 SSLOB 상용화를 위한 설계 방향도 제언한다.",
       "relevant": true
     },
@@ -142,7 +148,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-03",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79930",
+        "cached": "img/W7241614828.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79930"
+      },
       "summary_ko": "PEO 기반 고체 전해질의 낮은 산화 안정성과 이온전도도 문제를 해결하기 위해 산소 결손이 풍부한 SnO2@TiO2(TSO) 중공 나노섬유 헤테로접합을 도입한 구조-이온 복합 조절 전략을 제안했다. 산소 결손이 리튬염 해리를 촉진하고 음이온을 선택적으로 고정해 계면 반응을 조절함으로써 고전압 NCM811 계면에서 PEO의 산화 분해를 억제하며, 60도에서 이온전도도 0.43 mS/cm, Li+ 이동수 0.38을 달성했다. Li‖NCM811 셀은 4.3V·0.5C에서 350사이클 후 81.3%, 4.6V에서는 300사이클 후 60.4%의 용량을 유지했다.",
       "relevant": true
     },
@@ -172,7 +184,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-03",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.78979",
+        "cached": "img/W7241609243.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.78979"
+      },
       "summary_ko": "리튬 금속 음극의 SEI 성분으로 쓰이는 LiF의 고유한 낮은 이온전도도 문제를 해결하기 위해 물리적 기상 공증착으로 요오드를 도핑한 LiF 인공 SEI를 제작했다. 저온투과전자현미경과 DFT 계산으로 I-도핑 LiF 상의 존재를 확인했으며, 요오드 도핑이 LiF의 Li+ 이동 특성을 개선하고 결정립계를 미세화해 추가적인 이동 경로를 제공한다. 이를 통해 셀 저항 감소, 균일한 리튬 도금, 완전셀에서의 수명 연장을 달성했다.",
       "relevant": true
     },
