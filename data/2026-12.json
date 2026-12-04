@@ -1,8 +1,36 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-03T20:59:28+00:00",
-  "count": 51,
+  "generated_at": "2026-12-04T10:35:30+00:00",
+  "count": 65,
   "papers": [
+    {
+      "id": "W7242448984",
+      "source": "openalex",
+      "title": "Reversible Topotactic Transformation in Epitaxially Grown Few‐Layer 1 T ‐TaTe 2 Films",
+      "url": "https://doi.org/10.1002/advs.79135",
+      "published": "2026-12-03",
+      "topics": [],
+      "doi": "10.1002/advs.79135",
+      "authors": [
+        "Hayoon Im",
+        "Kyoungree Park",
+        "Hyobeom Lee",
+        "Seungrok Mun",
+        "Woo-Jin Choi",
+        "Seha Lee"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Topotactic transformations enable reversible structural and electronic reconfiguration while preserving long-range crystallographic registry, providing a powerful route for phase control in functional materials. Such transformations are well established in oxide systems via oxygen redox. In non-oxide chalcogenides, stoichiometry and vacancy control have also been used to access distinct structural and electronic phases. However, reversible recovery of the parent structural and electronic states through chalcogen removal and resupply remains challenging, because chalcogen loss can drive substantial compositional and structural reconstruction. Here, we report a reversible topotactic transformation in epitaxially grown 1T-TaTe2 films enabled by controlled tellurium (Te) redox. In situ reflection high-energy electron diffraction (RHEED), angle-resolved photoemission spectroscopy (ARPES), and core-level measurements reveal that high-temperature annealing induces distinct structural and electronic reconstructions driven by Te desorption. At the same time, well-defined RHEED Bragg peaks are preserved, indicating retention of long-range epitaxial registry. Crucially, re-annealing under Te flux fully restores the original 1T-TaTe2 structure and electronic states, whereas annealing without Te does not. These findings establish Te redox as an effective control knob for reversible topotactic phase engineering in layered telluride films.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79135",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "에피택셜 성장된 소수층 1T-TaTe2 필름에서 텔루륨(Te) 레독스를 통한 가역적 토포택틱 상전환을 보고한다. RHEED, ARPES, 코어레벨 분석을 통해 고온 어닐링 시 Te 탈착으로 구조적·전자적 재구성이 일어나지만 장범위 에피택셜 정합성은 유지됨을 확인했다. Te 플럭스 하에서 재어닐링하면 원래의 1T-TaTe2 구조와 전자 상태가 완전히 복원되어, Te 레독스가 층상 텔루라이드 필름의 가변 토포택틱 상공학을 위한 효과적인 제어 변수임을 입증했다.",
+      "relevant": false
+    },
     {
       "id": "crossref:10.1039/d6ee07330a",
       "source": "crossref",
@@ -30,6 +58,183 @@
       "image": null,
       "summary_ko": "산소 터널형 수직 채널 구조를 도입하여 수계 아연이온전지에서 아연의 균일한 '프로그램된' 조밀 증착을 유도하는 전략을 제시했다. 이를 통해 아연 도금/탈리 가역성을 향상시켜 안정적인 수계 전지 구동을 구현했다.",
       "relevant": false
+    },
+    {
+      "id": "W7242429918",
+      "source": "openalex",
+      "title": "MRI Radiomics–Deep Learning Associates Post‐Resection Survival with a Proliferative, Immune‐Attenuated Phenotype in Non‐Small Cell Lung Cancer Brain Metastases",
+      "url": "https://doi.org/10.1002/advs.79063",
+      "published": "2026-12-03",
+      "topics": [],
+      "doi": "10.1002/advs.79063",
+      "authors": [
+        "Hongliang Mao",
+        "Fengchun Mu",
+        "Xinyu Wang",
+        "Chen Yang",
+        "Lin Cheng",
+        "Wenxi Huang"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Postoperative survival after resection of non-small cell lung cancer brain metastases (NSCLC-BM) remains heterogeneous, while existing clinical scores incompletely capture imaging heterogeneity and its biological basis. We developed a multicenter MRI radiomics-deep learning (RadDL) model using 196 patients with 426 lesions, divided into training and internal validation cohorts and a relatively small external test cohort (n = 54). Lesion-level predictions were volume-weighted to generate patient-level risk scores. The resulting RadDL-based risk stratification system (RadDL-RS) achieved C-indexes of 0.94, 0.81, and 0.74 across the three cohorts and consistently separated overall survival (OS). RadDL-RS remained independently prognostic after adjustment for clinicopathological factors, and its integration into a clinical nomogram improved postoperative risk estimation. Transcriptomic and proteomic analyses linked the high-risk phenotype to enhanced cell-cycle and G2M activity and attenuated interferon (IFN), cytotoxic, chemokine, and antigen-presentation programs. Co-expression analysis identified RadDL-associated immune-related modules. Multiplex immunofluorescence (mIF) confirmed increased tumor proliferation, reduced CD8+ T-cell density, and greater tumor-T-cell separation in high-risk tumors, while spatial transcriptomics (n = 3) provided exploratory tissue-level context. These findings establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk state.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1002/advs.79063",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "비소세포폐암 뇌전이 환자 196명, 병변 426개를 이용해 MRI 라디오믹스-딥러닝 기반 예후 예측 모델(RadDL-RS)을 개발했다. 이 모델은 외부 검증 코호트에서도 높은 C-index를 보이며 임상병리학적 요인 보정 후에도 독립적인 예후 인자로 작용했다. 전사체·단백체 분석 결과 고위험군은 세포주기 활성 증가와 인터페론·세포독성·항원제시 관련 면역 프로그램의 약화와 연관됨을 확인했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7242521877",
+      "source": "openalex",
+      "title": "Intrinsically Chiral MoS 2 Nanosheets Promote Sulfur Conversion in Li‐S Batteries",
+      "url": "https://doi.org/10.1002/adfm.80023",
+      "published": "2026-12-03",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/adfm.80023",
+      "authors": [
+        "Bin Zhang",
+        "Yanting Zhu",
+        "Jinyu Ding",
+        "Guizeng Yang",
+        "Bintao Tang",
+        "Sujing Zhang"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "The advancement of lithium‐sulfur (Li‐S) batteries still suffers from severe polysulfide shuttling and inherently sluggish sulfur redox kinetics. Herein, intrinsically chiral MoS 2 nanosheets with helical architectures are employed as functional separator coatings to regulate sulfur conversion. The chiral structure can not only promote ion transport but also exhibit prominent chiral‐induced spin selectivity (CISS) behavior and tunable chiroptical activities. Through a comprehensive set of structural, spectroscopic, and electrochemical characterizations, it was further revealed that the enhanced sulfur conversion behavior originates from the synergistic effect of helical structure and CISS‐related electron transport. Benefiting from these synergistic advantages, Li‐S batteries equipped with chiral MoS 2 ‐decorated separators achieve outstanding initial capacities of 1143 mAh g −1 (1 C), with per‐cycle capacity fading as low as 0.08% even after 800 cycles. This work sheds light on the design of intrinsically chiral nanomaterials to tailor the redox chemistry toward high‐performance Li‐S batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "키랄 구조를 가진 MoS2 나노시트를 분리막 코팅 소재로 적용하여 리튬-황 배터리의 황 전환 반응을 촉진하는 연구이다. 나선형 구조에 의한 이온 수송 촉진과 키랄 유도 스핀 선택성(CISS) 효과가 시너지를 일으켜 황 레독스 반응 속도를 향상시켰다. 이를 적용한 전지는 1C에서 1143 mAh/g의 초기 용량과 800회 사이클 후에도 사이클당 0.08%의 낮은 용량 감소율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242455013",
+      "source": "openalex",
+      "title": "In Situ Formed Catalytic Sites Enable the Self‐Renewing and Durable Sulfur Redox Interface",
+      "url": "https://doi.org/10.1002/adma.75967",
+      "published": "2026-12-03",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/adma.75967",
+      "authors": [
+        "Nan Wang",
+        "Jie Wang",
+        "Xinying Wang",
+        "Hanyu Huo",
+        "Ao Jia",
+        "Xi Liu"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "High-energy-density lithium-sulfur (Li-S) batteries rely on reversible conversion between insulating sulfur and Li2S, where catalysts play a pivotal role in accelerating the sluggish redox kinetics. However, catalytic interfaces inevitably suffer passivation from insulating Li2S. In this study, we report a multifunctional SnSO4 additive capable of undergoing an interfacial chemical reaction with Li2S to form the catalyst SnS in situ, self-renewing sulfur redox interfaces. Dynamically generated SnS progressively deposits on the SnSO4 surface, eventually forming an interfacial layer enriched with SnS that maintains efficient ion transport channels and restricts continuous SnSO4 consumption. SnSO4 plays a crucial role in promoting three-dimensional Li2S deposition to mitigate surface passivation. Benefiting from the synergistic effect between self-renewing catalytic interfaces and modulated deposition structures, the electrode incorporating SnSO4 delivers outstanding stability with a capacity decay rate of 0.044% per cycle after 800 cycles at 1 C. Even under a high loading of 7.4 mg cm-2, the electrode exhibits a capacity of 643 mAh g-1. This work offers valuable insights into the design of catalysts resistant to Li2S passivation, advancing practical high-performance Li-S batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "리튬-황 배터리에서 SnSO4 첨가제가 Li2S와 계면 반응하여 촉매 SnS를 현장(in situ) 생성함으로써 자가재생형 황 레독스 계면을 구현하는 연구이다. 생성된 SnS가 SnSO4 표면에 점진적으로 쌓이며 이온 수송 경로를 유지하는 계면층을 형성해 Li2S에 의한 촉매 피독을 억제한다. 해당 전극은 800회 사이클 후 0.044%/cycle의 낮은 용량 감소율을 보였고, 7.4 mg/cm² 고로딩에서도 643 mAh/g의 용량을 나타냈다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242489814",
+      "source": "openalex",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "url": "https://doi.org/10.1038/s41560-026-02168-6",
+      "published": "2026-12-03",
+      "topics": [],
+      "doi": "10.1038/s41560-026-02168-6",
+      "authors": [
+        "Seung Woo Nam",
+        "Yejin Shim",
+        "Dongkyu Lee",
+        "Geung-Jong Lee",
+        "Jeyun Yeom",
+        "Eunhyuk Choi"
+      ],
+      "venue": "Nature Energy",
+      "abstract_en": "All-solid-state batteries promise improved safety and energy density, yet combining high active-material fractions, high electrode loadings and efficient ion transport remains a long-standing challenge. Here we present a particle-packing-theory-guided framework that diagnoses and overcomes this limitation. By integrating digital-twin analysis, electrochemical modelling and reverse design informed by discrete element simulations, we identify intrinsic performance limits arising from packing frustration and ionic percolation loss at active-material fractions above 90 wt%. Guided by these insights, we develop a trimodal packing architecture that maximizes packing density while preserving ion-transport pathways at 92 wt% active material. The resulting composite cathode delivers a high areal capacity of 10.3 mAh cm −2 with reduced polarization. The electrode demonstrates excellent cycling stability, retaining 80.5% of its capacity after 2,000 cycles with an areal capacity of 2.9 mAh cm −2 at a current density of 8.7 mA cm −2 . This diagnostics-to-design strategy provides a scalable route towards high-energy-density all-solid-state batteries.",
+      "oa_status": "hybrid",
+      "oa_url": "https://www.nature.com/articles/s41560-026-02168-6.pdf",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S2764528046",
+      "journal_metric": 30.47,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "입자 패킹 이론을 기반으로 전고체전지 복합전극의 성능 한계를 진단하고 개선하는 프레임워크를 제시했다. 디지털 트윈 분석, 전기화학 모델링, 이산요소법 시뮬레이션을 결합하여 활물질 비율 90wt% 이상에서 패킹 프러스트레이션과 이온 침투 손실에 의한 성능 한계를 규명했다. 이를 바탕으로 개발한 삼중모드 패킹 구조는 92wt% 활물질 함량에서도 이온 수송 경로를 유지하며, 10.3 mAh/cm²의 높은 면적용량과 2000회 사이클 후 80.5% 용량 유지율을 달성했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7242519866",
+      "source": "openalex",
+      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+      "url": "https://doi.org/10.1126/science.aei8355",
+      "published": "2026-12-03",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1126/science.aei8355",
+      "authors": [
+        "Xudong Wang",
+        "Byung-Wook Kang",
+        "Chanwoong Park",
+        "Diancheng Chen",
+        "Zhiwei Fang",
+        "Zhe Huang"
+      ],
+      "venue": "Science",
+      "abstract_en": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S3880285",
+      "journal_metric": 20.25,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "초고농도 영역을 넘어서는 설계를 통해 리튬 결합 기반의 결정질 금속-유기 골격체(MOF) 전해질을 전고체전지용으로 개발했다. 층상 결정 구조 자체는 이온 수송이 제한적이지만, 국소 무질서도를 제어하여 빠른 이온전도를 구현했으며 0~5.1V의 넓은 전기화학적 창과 3000시간 이상의 안정적인 리튬 도금/탈리 특성을 보였다. Li||LiCoO2 전고체전지는 4.6V 컷오프, 0.8MPa 조건에서 5900회 사이클 후에도 약 80%의 용량을 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242496051",
+      "source": "openalex",
+      "title": "A Critical‐Packing‐Parameter‐Guided Bifunctional Surfactant for Synergistic Bulk‐Interface Optimization of PEO‐Based Solid‐State Sodium Metal Batteries",
+      "url": "https://doi.org/10.1002/adfm.80062",
+      "published": "2026-12-03",
+      "topics": [
+        "na-metal",
+        "na-cathode"
+      ],
+      "doi": "10.1002/adfm.80062",
+      "authors": [
+        "Haonan Zheng",
+        "Hangjun Ying",
+        "Qinglong Zhao",
+        "Chaowei He",
+        "Fupu Liu",
+        "Xudong Gao"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "Poly(ethylene oxide) (PEO)‐based electrolytes are promising for all‐solid‐state sodium metal batteries, combining flexibility and processability. However, the low modulus of PEO cannot block dendrites, while the reactive sodium anode triggers continuous interfacial decomposition. Although inorganic fillers and interfacial modifiers are co‐introduced to address these issues, high‐surface‐energy fillers inevitably agglomerate and phase‐separate via surface‐hydroxyl hydrogen bonding, creating ion‐blocking and forfeiting bulk‐interface synergy. Here, we for the first time adopt the Critical Packing Parameter (CPP) theory as a rational molecular‐design criterion to screen dihexadecyldimethylammonium bromide (DHAB) as a single bifunctional additive resolving both bottlenecks. With a CPP of 0.6‐0.7, DHAB self‐assembles a lamellar bilayer on SiO 2, dispersing 40–60 µm aggregates into submicron particles, lowering PEO crystallinity, and raising Na + transference number to 0.247. Meanwhile, DHA + adsorbs on Na metal and enriches TFSI −, directing an inorganic‐rich SEI of NaBr, NaF, and Na 3 N that suppresses dendrites and parasitic reactions. Consequently, the electrolyte enables symmetric cells with a 125%‐enhanced critical current density and over 1500 h cycling, Na 3 V 2 (PO 4) 3 ||Na cells retaining 90.16% after 400 cycles, stable 4.2 V Na 3 V 2 (PO 4) 2 O 2 F||Na cells, and deformation‐tolerant pouch cells. This work establishes a CPP‐based paradigm for bulk‐interface co‐optimization of polymer electrolytes, extendable to broader high‐energy solid‐state batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "임계 패킹 파라미터(CPP) 이론을 전해질 첨가제 설계에 적용하여 PEO 기반 전고체 소듐 금속전지의 벌크-계면 특성을 동시에 개선하는 이중기능성 첨가제 DHAB를 제안했다. DHAB는 SiO2 필러의 응집을 억제해 PEO 결정화도를 낮추고 Na+ 이동률을 0.247까지 높이는 동시에, Na 금속 표면에 NaBr/NaF/Na3N이 풍부한 무기물 SEI를 형성해 덴드라이트와 부반응을 억제한다. 이를 통해 대칭셀은 임계전류밀도가 125% 향상되고 1500시간 이상 안정적으로 구동되었으며, Na3V2(PO4)3||Na 셀은 400회 사이클 후 90.16%의 용량을 유지했다.",
+      "relevant": true
     },
     {
       "id": "W7140214298",
@@ -519,6 +724,34 @@
       "relevant": false
     },
     {
+      "id": "W7242526990",
+      "source": "openalex",
+      "title": "Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries",
+      "url": "https://doi.org/10.1016/j.joule.2026.102748",
+      "published": "2026-12-01",
+      "topics": [],
+      "doi": "10.1016/j.joule.2026.102748",
+      "authors": [
+        "Wenbo Liu",
+        "Ning Li",
+        "Lu Li",
+        "Fangxu Lin",
+        "Menggang Li",
+        "Guanghui Han"
+      ],
+      "venue": "Joule",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2898305631",
+      "journal_metric": 27.22,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "CoO 격자에 Co를 인터칼레이션하여 형성한 적층 결함을 이용해 다가금속-CO2 배터리의 안정성을 향상시키는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
       "id": "W7242113257",
       "source": "openalex",
       "title": "Silicon-Based Anodes for All-Solid-State Batteries: From Particle-Size Effects to Multiscale Size Matching",
@@ -629,6 +862,34 @@
       "relevant": true
     },
     {
+      "id": "W7242538474",
+      "source": "openalex",
+      "title": "Mixed Anion Local Structure Reconstruction Enables Fast Li+ Transport and Durable High Voltage All-Solid-State Batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105706",
+      "published": "2026-12-01",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105706",
+      "authors": [
+        "Chao Zhao",
+        "Xuebao Li",
+        "Kun Zeng",
+        "Shijie Han",
+        "Zekai Zhang",
+        "Guanyu Yue"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "혼합 음이온 국소 구조 재구성을 통해 Li+ 이온의 빠른 수송과 고전압 전고체전지의 내구성을 동시에 구현한 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
       "id": "W7241943905",
       "source": "openalex",
       "title": "Hydrogen-bonding Network-Guided Homogeneous Polymer-Ionic Solvate Electrolyte Enables Fast Charging Solid-State Lithium Metal Batteries",
@@ -685,6 +946,36 @@
       "image": null,
       "summary_ko": "보로하이드라이드계 아지로다이트 고체전해질에서 Al 치환이 BH4- 자리 점유와 양이온-음이온 하위격자 재배열에 미치는 영향을 분석했다. Al 치환과 과잉 Li가 리튬 재배열 에너지를 낮추고 케이지 간 연결성을 향상시키지만, 불균일한 이동장벽으로 공간적으로 분절된 전도 네트워크를 형성함을 밝혔다.",
       "relevant": false
+    },
+    {
+      "id": "W7242428106",
+      "source": "openalex",
+      "title": "Failure mechanisms of sodium layered oxides full cells at high voltage investigated by operando neutron diffraction",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105707",
+      "published": "2026-12-01",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105707",
+      "authors": [
+        "Ziwei Chen",
+        "Maolin Yang",
+        "Zenan Li",
+        "Zhongyuan Huang",
+        "Mingjie Dong",
+        "Rui Wang"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "오퍼란도 중성자 회절을 이용해 고전압에서 작동하는 소듐 층상 산화물 양극 완전셀의 실패 메커니즘을 규명한 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
     },
     {
       "id": "W7241991255",
@@ -1338,6 +1629,36 @@
       "relevant": true
     },
     {
+      "id": "W7240074234",
+      "source": "openalex",
+      "title": "Chemical prelithiation-induced robust NaF/LiF hybrid SEI for durable anode-free sodium batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105687",
+      "published": "2026-11-27",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1016/j.ensm.2026.105687",
+      "authors": [
+        "Jin Wang",
+        "Yiming Zhang",
+        "Haiyan Wang",
+        "Yifan Liu",
+        "Yusi Yang",
+        "Baihua Qu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "화학적 프리리튬화를 통해 NaF/LiF 혼합 SEI를 형성하여 무음극(anode-free) 소듐전지의 내구성을 높이는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
       "id": "W7240023997",
       "source": "openalex",
       "title": "A geminal dimethyl lock in a hydrogel electrolyte decouples solvation from deposition for durable Zn–V batteries and self-powered sensing",
@@ -1363,6 +1684,34 @@
       "first_seen": "2026-12-03",
       "image": null,
       "summary_ko": "하이드로겔 전해질에 제미널 다이메틸 락(geminal dimethyl lock) 구조를 도입해 솔베이션과 전착 거동을 분리시킴으로써 Zn-V 배터리의 내구성과 자가발전형 센싱 기능을 향상시키는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
+      "id": "W7239444670",
+      "source": "openalex",
+      "title": "Plasma technology-driven key materials for lithium batteries: principles, applications, and future perspectives",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105684",
+      "published": "2026-11-24",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105684",
+      "authors": [
+        "Yichun Wang",
+        "Jialong Wu",
+        "Weiheng Chen",
+        "Zhong‐Jie Jiang",
+        "Thandavarayan Maiyalagan",
+        "Zhong‐Jie Jiang"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "플라즈마 기술을 이용한 리튬전지 핵심 소재 개발의 원리, 응용, 향후 전망을 다룬 리뷰 논문으로 추정된다. (제목 기반 추정)",
       "relevant": false
     },
     {
@@ -1394,6 +1743,32 @@
       "image": null,
       "summary_ko": "전고체 배터리용 리튬 과잉(Li-rich) 층상 산화물 양극 표면에 비정질층을 설계해 양극-카솔라이트 계면을 패시베이션함으로써 계면 안정성을 개선하려는 연구로 추정된다. (제목 기반 추정)",
       "relevant": true
+    },
+    {
+      "id": "W7239361074",
+      "source": "openalex",
+      "title": "Nondestructive diagnosis for battery management of all-solid-state batteries",
+      "url": "https://doi.org/10.1016/j.jechem.2026.11.015",
+      "published": "2026-11-24",
+      "topics": [],
+      "doi": "10.1016/j.jechem.2026.11.015",
+      "authors": [
+        "Minji Jung",
+        "Gaeun An",
+        "Minjae Kwon",
+        "Jihoon Oh"
+      ],
+      "venue": "Journal of Energy Chemistry",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2500128275",
+      "journal_metric": 16.06,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "전고체전지의 배터리 관리시스템(BMS)을 위한 비파괴 진단 기법을 다룬 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
     },
     {
       "id": "W7239409621",
@@ -1449,6 +1824,36 @@
       "image": null,
       "summary_ko": "배터리 내부 온도를 비침습적으로 추정하기 위해 동적 임피던스 모니터링에 기반한 물리 유도 프레임워크를 제안했다. 다중 주파수 임피던스 변화와 이완시간분포(DRT) 분석으로 전기화학 공정의 열적 거동을 분석하고, 아레니우스 기울기 평행성 점수(ASPS)를 도입해 임피던스 지표의 열적 일관성과 전이 가능성을 정량화했다. 서로 다른 노화 상태와 운전 프로파일을 가진 배터리에서 수집한 24,203개 샘플로 검증했으며, 초기 운전 단계의 타겟 도메인 샘플 30개만으로도 도메인 간 정확하고 안정적인 온도 추정이 가능함을 보였다.",
       "relevant": false
+    },
+    {
+      "id": "W7238859336",
+      "source": "openalex",
+      "title": "Dual-site combined regulation of local coordination and phase evolution enables ultrahigh-rate stable 5 V spinel cathode",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112647",
+      "published": "2026-11-23",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1016/j.nanoen.2026.112647",
+      "authors": [
+        "Shan Wang",
+        "Hongwei Zhang",
+        "Li Hui Cao",
+        "Zhengyao Sun",
+        "Xiangdong Ding",
+        "Youlong Xu"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-04",
+      "image": null,
+      "summary_ko": "국소 배위구조와 상변화를 동시에 조절하는 이중 사이트 전략을 통해 초고율 특성을 갖는 안정적인 5V급 스피넬 양극재를 구현한 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
     },
     {
       "id": "W7238730118",

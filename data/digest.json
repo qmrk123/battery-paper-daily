@@ -1,65 +1,55 @@
 {
-  "title": "최근 2주 논문 브리핑 (11/26–12/2)",
-  "range": "2026-11-26 ~ 2026-12-02",
-  "overall": "리튬 금속 음극과 고체/준고체 고분자 전해질의 계면·솔베이션 구조 설계가 이번 기간 연구의 중심축을 이루며, 무음극 전지(Li·Na)와 고전압·고니켈 양극의 격자산소 안정화가 공통 화두로 떠올랐다. 전반적으로 솔베이션 구조 조절과 계면상(SEI/CEI) 정교화를 통한 고전압·극한조건 안정성 확보가 지배적 흐름이다.",
+  "title": "최근 2주 논문 브리핑 (11/26–12/3)",
+  "range": "2026-11-26 ~ 2026-12-03",
+  "overall": "이번 2주간은 고체·준고체 전해질 설계와 계면 공학을 통한 리튬/소듐 금속 음극 안정화가 가장 뚜렷한 흐름이었고, 황·산소 등 변환형 양극의 촉매·계면 전략과 Ni-rich 양극의 열화 기전 규명 연구가 뒤를 이었다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "고체·준고체 고분자 전해질에서의 Li+ 솔베이션 구조 설계가 압도적 주류로, COF·이온성액체·공융(eutectic)·셀룰로오스 매개 등 다양한 모티프가 염 해리 촉진과 음이온 고정을 동시에 겨냥한다. 특히 고분자 세그먼트 운동에 의존하지 않는 저장벽 Li+ 호핑 경로 확보, 그리고 해리-이동 트레이드오프·결합강도 표준편차 같은 정량적 설계 원리를 밝히려는 시도가 눈에 띈다. 인공 SEI 측면에서는 LiF의 고유 전도도 한계를 요오드 도핑으로 개선하거나 불소화 희석제·공첨가제로 무기물 중심 계면을 유도하는 접근, MXene 에피택셜 응고·합금 스캐폴드로 증착 배향과 기공충전을 제어하는 전략이 병행된다.",
+      "text": "고체·준고체 전해질과 계면(SEI) 설계가 리튬 금속 음극 연구의 중심축을 이뤘다. MOF·COF·PEO·공융(eutectic) 등 다양한 고분자/골격체 전해질에서 솔베이션 구조와 수소결합 네트워크를 조절해 Li+ 이동수와 이온전도도를 높이고 부반응을 억제하는 접근이 반복적으로 등장했으며, LiF·Li3N 등 무기물 중심 인공 SEI의 조성·결정립계 제어(요오드 도핑, 불소화 희석제 활성화)로 Li+ 수송을 개선하려는 시도가 두드러졌다. 또한 MXene 에피택셜 응고, ZnO@C 합금화 스캐폴드, 합금 중간층을 통한 층간-투과 증착 등 리튬 증착 형태를 결정학적으로 제어하는 호스트·중간층 전략과, 무음극 전지를 겨냥한 인벤토리 관리·오퍼란도(EPRoC) 진단 연구가 병행되었다.",
       "highlights": [
-        {"title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High‐Rate and Long‐Life Lithium Metal Batteries", "url": "https://doi.org/10.1002/aenm.71892", "venue": "Advanced Energy Materials"},
-        {"title": "An Expandable Library of Solid Polymer Electrolytes for Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/anie.7301001", "venue": "Angewandte Chemie International Edition"},
-        {"title": "Tuning the Intrinsic Properties of Lithium Fluoride Interphase for Enhanced Li + Transport in Lithium Metal Batteries", "url": "https://doi.org/10.1002/advs.78979", "venue": "Advanced Science"}
-      ]
-    },
-    {
-      "topic": "ncm",
-      "heading": "NCM 양극",
-      "text": "고니켈·고전압 NCM의 격자산소 방출과 그에 따른 가스 발생·구조 붕괴를 정량 규명하고 억제하려는 연구가 두드러진다. 코발트프리 층상계에서 산소 공공(원인)과 양이온 무질서(증상)를 구분하는 연쇄 열화 모델, 입자 형태·전해질 조성에 따른 CO2/CO 정량 분석이 열화 기전 이해를 심화한다. 구조 측면에서는 다결정과 단결정의 장점을 절충한 반단결정 아키텍처가, 전해질 측면에서는 극저온·고전압 구동을 위한 최소 구성·젤 전해질 설계가 제시되어 실용 셀 환경에서의 계면 안정화가 공통 목표로 나타난다.",
-      "highlights": [
-        {"title": "Distinguishing Symptoms From Etiology: A Cascading Degradation Mechanism in Cobalt‐Free Layered Cathodes", "url": "https://doi.org/10.1002/adfm.79697", "venue": "Advanced Functional Materials"},
-        {"title": "A Semi-single-crystal Architecture Bridging Polycrystalline and Single-Crystal NCM Cathodes", "url": "https://doi.org/10.1021/acsenergylett.6c02419", "venue": "ACS Energy Letters"},
-        {"title": "Alkyl carbonate solvents reactivity with lattice oxygen released from Ni-rich layered cathodes: unraveling gassing mechanisms thanks to gas quantification", "url": "https://doi.org/10.1016/j.ensm.2026.105694", "venue": "Energy storage materials"}
+        {"title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries", "url": "https://doi.org/10.1126/science.aei8355", "venue": "Science"},
+        {"title": "Epitaxial Solidification of Ultrathin Molten Lithium on MXenes With Compressive Stress Regulating Crystallographic Orientation and SEI for Lithium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80035", "venue": "Advanced Functional Materials"},
+        {"title": "An Expandable Library of Solid Polymer Electrolytes for Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/anie.7301001", "venue": "Angewandte Chemie International Edition"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황/Li2S 및 리튬-산소 등 변환형·전환형 양극에서 계면 공학과 반응속도 개선이 핵심 주제로 자리한다. 할로겐 음이온 이동 기반 양극·음극 이중 계면 설계, VN-NC 이중기능 첨가제, 농도구배 솔베이션을 통한 자기제한적 LiF 계면 등이 다전자 반응 활성화와 폴리설파이드 억제를 동시에 노린다. 리튬-산소 전지에서는 원자 수준 스핀 정렬로 산소 레독스 경로를 선택적으로 조절하는 접근과, 불화물·칼코겐 변환 양극의 상전이·활성상 설계를 통한 구조 안정화가 함께 탐색된다.",
+      "text": "리튬-황(Li-S/Li2S)과 리튬-산소 등 변환형 양극의 느린 레독스 속도를 극복하기 위한 촉매·계면 설계가 주를 이뤘다. 분리막·첨가제에 도입한 촉매(키랄 MoS2, in situ 생성 SnS, VN-NC)가 황 전환 반응을 가속하고 계면을 자가재생·안정화하는 전략이 반복되었으며, 전고체 Li-S에서는 할로겐 음이온 이동을 이용한 양극·음극 이중 계면 공학이 제시되었다. 리튬-산소 전지에서는 스핀 정렬(Gd-Pd)로 산소 중간체 경로를 조절하는 전자구조 수준의 접근과 전고체화를 위한 계면 리뷰가 등장했다.",
       "highlights": [
-        {"title": "Interface Engineering to Unlock Multi‐Electron S n+ /S 2− Redox Reaction and High Lithium Anode Utilization", "url": "https://doi.org/10.1002/adma.75827", "venue": "Advanced Materials"},
+        {"title": "In Situ Formed Catalytic Sites Enable the Self‐Renewing and Durable Sulfur Redox Interface", "url": "https://doi.org/10.1002/adma.75967", "venue": "Advanced Materials"},
         {"title": "Atomic‐Scale Spin Alignment Steers Selective Oxygen Redox Chemistry in Lithium–Oxygen Batteries", "url": "https://doi.org/10.1002/adma.75950", "venue": "Advanced Materials"},
-        {"title": "Gradient Solvation Electrolyte Enables Self‐Limiting Fluorinated Interphases for Fast and Stable High‐Content Li–S Batteries", "url": "https://doi.org/10.1002/advs.78772", "venue": "Advanced Science"}
+        {"title": "Interface Engineering to Unlock Multi‐Electron S n+ /S 2− Redox Reaction and High Lithium Anode Utilization", "url": "https://doi.org/10.1002/adma.75827", "venue": "Advanced Materials"}
       ]
     },
     {
-      "topic": "na-cathode",
-      "heading": "소듐 양극",
-      "text": "소듐 층상·NASICON 양극에서 고전압 구동 시 격자산소 redox와 상전이를 제어하려는 결합 수준 설계가 공통적으로 나타난다. Mg 치환·얀텔러 효과로 격자산소 산화전위를 낮추거나, HSAB 기반 공유-이온 이중결합으로 O3→P3 상전이와 산소 방출을 억제하는 전략, 결합차수 안정화로 팔면체 왜곡을 줄여 광역전압 성능을 높이는 접근이 제시된다. 전반적으로 전이금속-산소 결합의 전자구조 조절이 구조·화학-기계적 안정성 확보의 열쇠로 다뤄진다.",
+      "topic": "ncm",
+      "heading": "NCM 양극",
+      "text": "Ni-rich 층상 양극의 고전압 열화 기전 규명과 이를 억제하는 계면·구조 전략이 나란히 다뤄졌다. 격자산소 방출과 카보네이트 용매의 반응에 의한 가스 발생을 정량 분석하거나, 산소 공공을 '원인', 양이온 무질서를 '증상'으로 구분하는 연쇄적 열화 모델을 제시하는 등 분해 메커니즘 이해가 심화되었다. 구조적으로는 다결정과 단결정을 절충한 반단결정 입자 설계가, 전해질 측면에서는 PEO 고체전해질의 산화 분해를 억제하는 나노 헤테로접합·솔베이션 조절 및 in situ 활성화 첨가제가 4.3~4.6V급 NCM811 안정화에 적용되었다.",
       "highlights": [
-        {"title": "Reversible Lattice Oxygen Redox below 4.0 V in Earth-Abundant Sodium Cathodes", "url": "https://doi.org/10.1021/jacs.6c18210", "venue": "Journal of the American Chemical Society"},
-        {"title": "Covalent–Ionic Bonding Regulation Enables Chemo‐Mechanical Stabilization of High‐Voltage O3‐Type Sodium Layered Oxide Cathodes", "url": "https://doi.org/10.1002/adma.75884", "venue": "Advanced Materials"},
-        {"title": "Unlocking Bond‐Order Stabilization for High‐Performance Wide‐Voltage NASICON Cathodes", "url": "https://doi.org/10.1002/aenm.71904", "venue": "Advanced Energy Materials"}
-      ]
-    },
-    {
-      "topic": "lfp",
-      "heading": "LFP/올리빈",
-      "text": "폐 LFP의 고부가 업사이클링과 올리빈계 전극의 계면 Li+ 수송 개선이 함께 다뤄진다. Mn-Fe 레독스 커플링으로 폐 LiFePO4를 고전압 LMFP로 재구성해 나노 수준 조성 균일성을 확보하는 재활용 전략이 제시되었고, 수직 배향 불화 COF나 합금 스캐폴드를 LFP 풀셀 검증에 활용해 고율·장수명 특성을 입증하는 접근이 병행된다.",
-      "highlights": [
-        {"title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMn x Fe1– x PO4", "url": "https://doi.org/10.1021/acsnano.6c19436", "venue": "ACS Nano"},
-        {"title": "Interphasial Li + Flux Engineering via Anchoring Vertically Oriented Fluorinated Covalent Organic Frameworks Toward Long‐Cycling Li‐Metal Batteries", "url": "https://doi.org/10.1002/aenm.71886", "venue": "Advanced Energy Materials"}
+        {"title": "Distinguishing Symptoms From Etiology: A Cascading Degradation Mechanism in Cobalt‐Free Layered Cathodes", "url": "https://doi.org/10.1002/adfm.79697", "venue": "Advanced Functional Materials"},
+        {"title": "Alkyl carbonate solvents reactivity with lattice oxygen released from Ni-rich layered cathodes: unraveling gassing mechanisms thanks to gas quantification", "url": "https://doi.org/10.1016/j.ensm.2026.105694", "venue": "Energy storage materials"},
+        {"title": "A Semi-single-crystal Architecture Bridging Polycrystalline and Single-Crystal NCM Cathodes", "url": "https://doi.org/10.1021/acsenergylett.6c02419", "venue": "ACS Energy Letters"}
       ]
     },
     {
       "topic": "na-metal",
       "heading": "소듐 금속 음극",
-      "text": "무음극(anode-free) 소듐 금속전지의 실용화를 위한 계면·용매화 조절이 집중 조명된다. 다중 음이온 경쟁적 용매화로 넓은 온도 범위에서 탈용매화 속도와 계면 안정성을 개선하거나, 기능화된 분리막으로 Na+ 플럭스를 균질화하고 SEI를 안정화하는 전략이 제시된다. 리튬·소듐 무음극 전지의 인벤토리 관리와 변환형 양극 결합 방향을 짚는 리뷰도 함께 나와 설계 지침을 보강한다.",
+      "text": "무음극(anode-free) 소듐 금속전지의 실용화를 겨냥한 계면·용매화 설계가 집중적으로 다뤄졌다. 다중 음이온 경쟁적 용매화로 넓은 온도 범위의 가역성을 확보하거나, 분리막 매개 계면 조절, 화학적 프리리튬화를 통한 NaF/LiF 혼합 SEI 형성 등 Na+ 이동 균일화와 SEI 안정화에 초점이 맞춰졌다. 리튬 무음극 전지와 공통 과제를 다루는 인벤토리 관리 관점의 리뷰도 포함되었다.",
       "highlights": [
         {"title": "Multi-Anion Competitive Solvation: Unlocking Wide-Temperature Anode-Free Sodium Metal Batteries", "url": "https://doi.org/10.1039/d6ee05384j", "venue": "Energy & Environmental Science"},
         {"title": "Anode-free configurations through separator-mediated interfacial regulation for practical sodium metal batteries", "url": "https://doi.org/10.1039/d6ee07003e", "venue": "Energy & Environmental Science"},
-        {"title": "Advancing Anode‐Free Lithium and Sodium Metal Batteries Through Inventory Management and Cathode Chemistry Innovation", "url": "https://doi.org/10.1002/adma.75853", "venue": "Advanced Materials"}
+        {"title": "Chemical prelithiation-induced robust NaF/LiF hybrid SEI for durable anode-free sodium batteries", "url": "https://doi.org/10.1016/j.ensm.2026.105687", "venue": "Energy storage materials"}
+      ]
+    },
+    {
+      "topic": "lfp",
+      "heading": "LFP/올리빈",
+      "text": "폐 LiFePO4의 자원 순환과 고부가화가 핵심 주제로, Mn-Fe 레독스 커플링을 활용해 폐 LFP를 고전압 LiMnxFe1-xPO4로 업사이클링하며 나노 수준의 원소 균일성을 확보하는 전략이 제시되었다. 또한 ZnO@C 리튬 금속 호스트를 LFP 풀셀에 적용해 올리빈계 양극과의 셀 수준 호환성을 검증한 연구도 포함되었다.",
+      "highlights": [
+        {"title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMn x Fe1– x PO4", "url": "https://doi.org/10.1021/acsnano.6c19436", "venue": "ACS Nano"},
+        {"title": "Alloying‐Phase‐Regulated ZnO@C Scaffolds for Uniform and Pore‐Filling Lithium Metal Deposition", "url": "https://doi.org/10.1002/adfm.79816", "venue": "Advanced Functional Materials"}
       ]
     }
   ]
