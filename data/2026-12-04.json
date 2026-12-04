@@ -286,7 +286,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80035",
+        "cached": "img/W7242337701.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80035"
+      },
       "summary_ko": "MXene 기판 위에서 초박막 용융 리튬을 응고시켜 (110) 방향으로 에피택셜 성장시키는 전략을 제시했다. MXene(002)과 Li(110)의 격자 매칭에 의한 압축응력이 결정 배향과 LiF 풍부 SEI 형성을 동시에 최적화했다. 68.2% 방전심도에서 450시간 이상 안정적인 플레이팅/스트리핑을 구현했고, 5Ah 파우치셀에서 434 Wh/kg 에너지밀도와 115사이클 후 84.5% 용량유지율을 보였다.",
       "relevant": true
     },
@@ -316,7 +322,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75930",
+        "cached": "img/W7242106153.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75930"
+      },
       "summary_ko": "저압 황화물 고체전해질 기반 전지에서 전자 공간 제한 전략으로 리튬 금속 계면을 안정화했다. 탄소 공액 네트워크와 전자흡인성 작용기를 조절한 탄소질 중간층이 전자를 국소화하면서도 빠른 Li+ 전달을 유지해 균일한 리튬 증착을 유도했다. 대칭셀은 2500시간 이상, LiCoO2 기반 전고체전지는 약 1.5MPa의 저압에서 800사이클간 거의 100% 용량유지율을 달성했다.",
       "relevant": true
     },
@@ -404,7 +416,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80070",
+        "cached": "img/W7242216919.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80070"
+      },
       "summary_ko": "구리이온 매개 셀레늄 화학에서 원소 셀레늄 대신 반응 중간체인 CuSe를 활성상으로 활용하는 설계 원칙을 제시했다. CuSe는 CuSe-Cu3Se2-Cu1.8Se-Cu2Se의 가역적 변환경로를 거치며 전도성 탄소 의존도를 낮춰 활물질 90wt%의 고로딩 전극(~15 mg/cm2)을 구현했다. 리튬 금속과 결합한 하이브리드 전지는 평균 방전전압 ~3.3V, 가역용량 582.9 mAh/g을 보였다.",
       "relevant": true
     },
@@ -434,7 +452,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71904",
+        "cached": "img/W7242208142.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71904"
+      },
       "summary_ko": "Ti4+(d0)를 V3+(d2) 자리에 치환해 π* 반결합 궤도 점유를 낮추는 '결합차수 안정화' 전략으로 NASICON형 소듐 양극(NVTP)의 광역전압 성능을 개선했다. Ti-O 결합차수 변화를 21%에서 6%로 줄여 팔면체 왜곡을 억제하고 상전이를 완만한 고용체-이상 혼합형으로 전환시켰다. NVTP는 1C/35C에서 159/112 mAh/g, 20C 4000사이클 후 81.2% 용량유지율을 달성했다.",
       "relevant": true
     },
@@ -800,7 +824,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75885",
+        "cached": "img/W7242318897.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75885"
+      },
       "summary_ko": "스태킹 압력, 온도, 전류밀도를 조절하여 합금 중간층을 통한 리튬 증착 경로를 제어하는 '경계 유도 층간-투과 전기증착(ITE)' 전략을 제시했다. Li22Sn5를 모델로 열역학적 에너지차와 리튬 확산속도가 증착 경로를 결정함을 규명했으며, Li-Li22Sn5 대칭셀은 4000시간 이상, NCM 완전셀은 1000사이클 후 71% 용량유지율을 달성했다. Li-In, Li-Si 등 다른 합금 중간층에도 적용 가능함을 확인했다.",
       "relevant": true
     },
@@ -915,7 +945,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75853",
+        "cached": "img/W7242027426.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75853"
+      },
       "summary_ko": "무음극 리튬 및 소듐 금속전지의 리튬/소듐 인벤토리 손실 원인과 용량 감소 기전을 정리한 리뷰다. 플레이팅/스트리핑 가역성 향상 전략과 특히 소듐 무음극전지의 독특한 증착 거동 및 계면 화학을 중점적으로 다룬다. 변환형 양극 기반의 신규 무음극 전지 시스템과 향후 재료·분석·제조 관점의 발전 방향도 제시한다.",
       "relevant": true
     },
@@ -945,7 +981,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80039",
+        "cached": "img/W7241979764.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80039"
+      },
       "summary_ko": "고체 고분자 전해질에 N-시아노메틸아크릴아미드(NCMA)와 숙시노니트릴(SN)을 결합한 삼성분 공융 전해질(PDES)로 리튬염 해리와 Li+ 이동성을 동시에 개선하는 전략을 제시했다. 수소결합으로 SN의 반응성 α-H 자리를 안정화해 리튬 금속과의 부반응을 억제했다. LFP/Li 완전셀은 1000사이클 후 67%의 용량을 유지했다.",
       "relevant": true
     },
@@ -1003,7 +1045,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75950",
+        "cached": "img/W7241966375.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75950"
+      },
       "summary_ko": "Pd 나노입자 표면 아래에 고스핀 Gd 원자를 매립한 Gd1Pd/rGO 촉매로 원자 수준의 스핀 정렬을 통해 리튬-산소전지의 산소환원/발생 반응 경로를 조절하는 전략을 제시했다. Gd의 4f 모멘트가 f-d 교환결합으로 Pd 4d 상태를 스핀 분극시켜 슈퍼옥사이드 중간체를 스핀 호환 상태로 유지하고 단일항 산소로의 스핀금지 경로를 억제했다. Gd1Pd/rGO 캐소드는 0.40V의 과전압, 33411.4 mAh/g의 최대 방전용량, 1248시간의 안정적 구동을 달성했다.",
       "relevant": true
     }
