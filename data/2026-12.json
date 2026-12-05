@@ -113,7 +113,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80023",
+        "cached": "img/W7242521877.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80023"
+      },
       "summary_ko": "키랄 구조를 가진 MoS2 나노시트를 분리막 코팅 소재로 적용하여 리튬-황 배터리의 황 전환 반응을 촉진하는 연구이다. 나선형 구조에 의한 이온 수송 촉진과 키랄 유도 스핀 선택성(CISS) 효과가 시너지를 일으켜 황 레독스 반응 속도를 향상시켰다. 이를 적용한 전지는 1C에서 1143 mAh/g의 초기 용량과 800회 사이클 후에도 사이클당 0.08%의 낮은 용량 감소율을 달성했다.",
       "relevant": true
     },
@@ -143,7 +149,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75967",
+        "cached": "img/W7242455013.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75967"
+      },
       "summary_ko": "리튬-황 배터리에서 SnSO4 첨가제가 Li2S와 계면 반응하여 촉매 SnS를 현장(in situ) 생성함으로써 자가재생형 황 레독스 계면을 구현하는 연구이다. 생성된 SnS가 SnSO4 표면에 점진적으로 쌓이며 이온 수송 경로를 유지하는 계면층을 형성해 Li2S에 의한 촉매 피독을 억제한다. 해당 전극은 800회 사이클 후 0.044%/cycle의 낮은 용량 감소율을 보였고, 7.4 mg/cm² 고로딩에서도 643 mAh/g의 용량을 나타냈다.",
       "relevant": true
     },
@@ -232,7 +244,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80062",
+        "cached": "img/W7242496051.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80062"
+      },
       "summary_ko": "임계 패킹 파라미터(CPP) 이론을 전해질 첨가제 설계에 적용하여 PEO 기반 전고체 소듐 금속전지의 벌크-계면 특성을 동시에 개선하는 이중기능성 첨가제 DHAB를 제안했다. DHAB는 SiO2 필러의 응집을 억제해 PEO 결정화도를 낮추고 Na+ 이동률을 0.247까지 높이는 동시에, Na 금속 표면에 NaBr/NaF/Na3N이 풍부한 무기물 SEI를 형성해 덴드라이트와 부반응을 억제한다. 이를 통해 대칭셀은 임계전류밀도가 125% 향상되고 1500시간 이상 안정적으로 구동되었으며, Na3V2(PO4)3||Na 셀은 400회 사이클 후 90.16%의 용량을 유지했다.",
       "relevant": true
     },
