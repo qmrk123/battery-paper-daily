@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T02:50:54+00:00",
+  "count": 1,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee05975a",
+      "source": "crossref",
+      "title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards",
+      "url": "https://doi.org/10.1039/d6ee05975a",
+      "published": "2026-12-04",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1039/d6ee05975a",
+      "authors": [
+        "Sarah Aboubakr",
+        "Anweshi Dewan",
+        "Darsi Rambabu",
+        "Alexandru Rizoiu",
+        "Adnana Spînu-Zăuleț",
+        "Robert Markowski"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Sodium-inventory accounting links electrolyte chemistry, electrode design and cycling protocols, establishing consistent benchmarks and minimum reporting standards for anode-free sodium metal batteries.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-05",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 소듐 금속 배터리의 성능 비교를 위해 소듐 재고(inventory) 정량화 방법을 제안한 연구이다. 전해질 화학, 전극 설계, 충방전 프로토콜을 일관되게 연계하여 벤치마킹 기준과 최소 보고 표준을 제시한다. 이를 통해 서로 다른 연구 간 성능 비교의 신뢰성을 높이는 데 목적이 있다.",
+      "relevant": true
+    }
+  ]
+}

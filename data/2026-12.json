@@ -1,8 +1,38 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-04T10:35:30+00:00",
-  "count": 65,
+  "generated_at": "2026-12-05T02:48:54+00:00",
+  "count": 66,
   "papers": [
+    {
+      "id": "crossref:10.1039/d6ee05975a",
+      "source": "crossref",
+      "title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards",
+      "url": "https://doi.org/10.1039/d6ee05975a",
+      "published": "2026-12-04",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1039/d6ee05975a",
+      "authors": [
+        "Sarah Aboubakr",
+        "Anweshi Dewan",
+        "Darsi Rambabu",
+        "Alexandru Rizoiu",
+        "Adnana Spînu-Zăuleț",
+        "Robert Markowski"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Sodium-inventory accounting links electrolyte chemistry, electrode design and cycling protocols, establishing consistent benchmarks and minimum reporting standards for anode-free sodium metal batteries.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-05",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 소듐 금속 배터리의 성능 비교를 위해 소듐 재고(inventory) 정량화 방법을 제안한 연구이다. 전해질 화학, 전극 설계, 충방전 프로토콜을 일관되게 연계하여 벤치마킹 기준과 최소 보고 표준을 제시한다. 이를 통해 서로 다른 연구 간 성능 비교의 신뢰성을 높이는 데 목적이 있다.",
+      "relevant": true
+    },
     {
       "id": "W7242448984",
       "source": "openalex",
@@ -183,7 +213,12 @@
       "journal_id": "S2764528046",
       "journal_metric": 30.47,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41560-026-02168-6/MediaObjects/41560_2026_2168_Fig1_HTML.png",
+        "cached": "img/W7242489814.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Energy — https://doi.org/10.1038/s41560-026-02168-6"
+      },
       "summary_ko": "입자 패킹 이론을 기반으로 전고체전지 복합전극의 성능 한계를 진단하고 개선하는 프레임워크를 제시했다. 디지털 트윈 분석, 전기화학 모델링, 이산요소법 시뮬레이션을 결합하여 활물질 비율 90wt% 이상에서 패킹 프러스트레이션과 이온 침투 손실에 의한 성능 한계를 규명했다. 이를 바탕으로 개발한 삼중모드 패킹 구조는 92wt% 활물질 함량에서도 이온 수송 경로를 유지하며, 10.3 mAh/cm²의 높은 면적용량과 2000회 사이클 후 80.5% 용량 유지율을 달성했다.",
       "relevant": false
     },
@@ -278,7 +313,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79994-5/MediaObjects/41467_2026_79994_Fig1_HTML.png",
+        "cached": "img/W7140214298.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-79994-5"
+      },
       "summary_ko": "전지와 무관한 로봇공학 연구로, 식용 재료로 제작된 자가발전형 텐세그리티 로봇을 보고한다. 구연산-탄산수소나트륨 반응으로 발생한 CO2 가스를 이용해 구동하며 생체적합성을 평가했다.",
       "relevant": false
     },
@@ -451,7 +491,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-78997-6/MediaObjects/41467_2026_78997_Fig1_HTML.png",
+        "cached": "img/W4404890502.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-78997-6"
+      },
       "summary_ko": "전지와 무관한 신경과학 연구로, 생체 내 피질 축삭-축삭 시냅스의 나노 구조가 신경활동에 따라 재편됨을 초고해상도 현미경으로 규명했다.",
       "relevant": false
     },
@@ -479,7 +524,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79549-8/MediaObjects/41467_2026_79549_Fig1_HTML.png",
+        "cached": "img/W7157716994.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-79549-8"
+      },
       "summary_ko": "전지와 무관한 세포생물학 연구로, Fam3b/Fam3d 단백질이 당전이효소(Fut2, B3gnt3)의 골지체 국소화를 매개하여 장 점막 당화와 항상성을 유지하는 기전을 규명했다.",
       "relevant": false
     },
@@ -581,7 +631,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79966-9/MediaObjects/41467_2026_79966_Fig1_HTML.png",
+        "cached": "img/W7242225156.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-79966-9"
+      },
       "summary_ko": "전자 구름 재분배를 통해 불소화 희석제를 활성화시켜 리튬 금속전지에서 계면 LiF 형성을 촉진하는 전략을 제안한 연구로 추정된다. (제목 기반 추정)",
       "relevant": true
     },
@@ -845,7 +900,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-04",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80041-6/MediaObjects/41467_2026_80041_Fig1_HTML.png",
+        "cached": "img/W7161369201.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80041-6"
+      },
       "summary_ko": "전지와 무관한 지구과학 연구로, 아라비아판 내 화산활동의 근원을 규명했다. 감람석 결핵체 축적을 보정한 멜트 조성이 각섬석 함유 가넷 파이록세나이트의 15-20kbar 멜트와 일치함을 보여 심부 맨틀 플룸보다 암석권 내 불균질성에서 기원했음을 제시했다.",
       "relevant": false
     },
