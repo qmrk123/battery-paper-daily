@@ -1,8 +1,185 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-05T02:48:54+00:00",
-  "count": 66,
+  "generated_at": "2026-12-06T02:10:01+00:00",
+  "count": 79,
   "papers": [
+    {
+      "id": "crossref:10.1039/d6ee06061g",
+      "source": "crossref",
+      "title": "Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries",
+      "url": "https://doi.org/10.1039/d6ee06061g",
+      "published": "2026-12-05",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee06061g",
+      "authors": [
+        "Dong-Hao Zhan",
+        "Zhao Zheng",
+        "Xue-Qiang Zhang",
+        "Xue-Yi Yan",
+        "Ya-Nan Wang",
+        "Jia-Lin Li"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "High-performance electrolytes are pivotal for achieving high-energy-density and long-cycling lithium (Li) metal batteries, and rational solvent design constitutes an indispensable piece of this puzzle. However, a quantitative correlation between the...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "고에너지밀도·장수명 리튬 금속 전지를 위한 전해액 설계에서 용매의 분자 구조와 용매화력(solvating power) 간의 정량적 상관관계를 규명하는 연구이다. 합리적인 용매 선택 기준을 제시하여 리튬 금속 전지용 전해액 설계에 실질적인 지침을 제공한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242568155",
+      "source": "openalex",
+      "title": "Unraveling the Performance Boundaries of TiNb 2 O 7 in Lithium Batteries for Drone Applications",
+      "url": "https://doi.org/10.1002/aenm.71900",
+      "published": "2026-12-04",
+      "topics": [],
+      "doi": "10.1002/aenm.71900",
+      "authors": [
+        "Xuhao Wang",
+        "Yan Chai",
+        "蒋杭斌",
+        "Jihui Lang",
+        "Zhenyao Wei",
+        "Man Wang"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "Unmanned aircraft systems (UAS) for aerial photography, inspection, and agricultural applications require high power for vertical maneuvers, long cycle life, and fast charging capability. TiNb 2 O 7 (TNO) has emerged as a promising electrode material with exceptional fast‐charging capability and cycling stability, yet its performance boundaries under realistic drone conditions remain unexplored. Here we systematically compare TNO‐based lithium metal batteries (LMBs) and lithium‐ion batteries (LIBs) under practical drone mission profiles. Both configurations deliver comparable stack‐level energy density, with power density determined by the maximum sustainable rate. Critically, the performance of high‐loading TNO in full‐cells is largely dictated by the counter electrode. The TNO‐based LMB suffers from limited fast‐charging and rapid fade (80–600 drone cycles even at 0.2 C) due to Li anode instability. The TNO‐based LIB paired with high‐nickel cathodes achieves 400–800 drone cycles under 1 C charging but remains constrained by cathode degradation. In stark contrast, the TNO||LFP LIB delivers ultra‐long operational life of 18 900 cycles at extreme fast charge/discharge of 6 C and 3000 drone cycles. Pouch cell validation confirms its practical feasibility, positioning it as the most balanced and reliable configuration for current UAS applications and providing a reference for developing future batteries tailored to UAS.",
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71900",
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "드론(UAS) 적용을 목표로 TiNb2O7(TNO) 전극의 성능 한계를 리튬 금속 전지(LMB)와 리튬이온 전지(LIB) 구성에서 비교 분석했다. LMB는 리튬 음극 불안정성으로 급속충전 시 수명이 짧았던 반면, TNO‖LFP 조합은 18,900회의 초장수명을 달성해 드론용으로 가장 균형 잡힌 구성임을 제시했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7242607125",
+      "source": "openalex",
+      "title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries",
+      "url": "https://doi.org/10.1038/s41467-026-79864-0",
+      "published": "2026-12-04",
+      "topics": [
+        "ncm",
+        "other-cathode"
+      ],
+      "doi": "10.1038/s41467-026-79864-0",
+      "authors": [
+        "Peiying Li",
+        "Wenjing Tang",
+        "Zeyu Zhang",
+        "Jiaheng Hou",
+        "Xue Wang",
+        "Wei Xu"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "In situ solidified polymer electrolytes are considered a feasible approach for achieving solid-state batteries, but are still limited by their low oxidation voltage and poor conductivity. Here, to enhance the antioxidant capacity and improve the ionic conductivity, we copolymerize carbonate-containing acrylates with polyfluoroalkane-containing acrylate. Polyfluoroalkane is demonstrated to has intramolecular dipole attraction with carbonate-acrylates segments, but show expulsion to solvent and cause local solvent aggregation in quasi-solid-state electrolytes. Polyfluoroalkane-acrylate content is optimized at 30 mol%, which raises the ionic conductivity to 2 and 3.7 times of polyfluoroalkane-free polymers at 25 and −30 o C. The polyfluoroalkane also strengthens the oxidation resistance and passivates the negative electrode. With these copolymer-composed quasi-solid-state electrolytes, both LiNi 0.85 Co 0.075 Mn 0.075 O 2 and LiNi 0.5 Mn 1.5 O 4 with 4.3 V and 4.9 V cutoffs, respectively, show stable cycling, as well as a capacity retention of ⁓70% at −30 o C and 0.1 C, giving a comprehensive understanding of polyfluoroalkane and an effective way to improve the low temperature performance of quasi-solid-state batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79864-0",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "고전압 리튬전지용 준고체 전해질의 산화안정성과 이온전도도를 개선하기 위해 카보네이트 아크릴레이트와 폴리플루오로알칸 아크릴레이트를 공중합했다. 폴리플루오로알칸 30 mol% 첨가로 저온 이온전도도가 3.7배 향상되었으며, 4.3V NCM(LiNi0.85Co0.075Mn0.075O2) 및 4.9V 스피넬(LiNi0.5Mn1.5O4) 양극 모두에서 안정적 사이클 특성과 −30°C에서 약 70%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242643839",
+      "source": "openalex",
+      "title": "High-Entropy Sulfide Subnanosheets for Practical and Ultrastable Li–N2 Batteries",
+      "url": "https://doi.org/10.1021/jacs.6c20567",
+      "published": "2026-12-04",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1021/jacs.6c20567",
+      "authors": [
+        "Junli Liu",
+        "Guobao Yuan",
+        "Wenxiong Shi",
+        "Ziang Shang",
+        "Yu Zhang",
+        "Xun Wang"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "Li–N2 batteries (LNBs) are considered among the most promising systems used for reversible nitrogen fixation and energy storage. However, the sluggish activation and conversion of N2 on cathodes limit their development. In this work, we synthesized several high-entropy sulfide-polyoxometalate sub-1 nm nanosheet (HES-POM SNSs) cathode catalysts under the function of polyoxometalates and entropy effect at low temperature, where the strong interface coupling facilitates charge transfer from POMs to HESs to enhance the adsorption and activation of N2 and the dynamic shock mitigation system constructed by multimetal sulfides collectively suppress structural collapse of catalysts. Thus, the CoBiMnNiPtSx-phosphomolybdic acid-based LNBs achieve an energy density of 141.94 Wh kg–1 in pouch LNBs, which is comparable to that of commercial LiFePO4 lithium batteries, with high discharge capacity (28672 mAh g–1 at 100 mA g–1, 8581 mAh g–1 at 1000 mA g–1) and ultralong stability (2730 h at 100 mA g–1, 1000 h at 1000 mA g–1) in coin LNBs. This work provides a promising direction for creating practical LNB models.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "가역적 질소 고정 및 에너지 저장용 리튬-질소(Li-N2) 전지의 양극 촉매로 고엔트로피 황화물-폴리옥소메탈레이트 서브나노시트(HES-POM SNS)를 합성했다. POM-HES 간 전하 이동으로 N2 흡착·활성화를 촉진하고 구조 붕괴를 억제하여, 파우치셀 기준 141.94 Wh/kg의 에너지밀도와 우수한 방전용량 및 장기 안정성(100 mA/g에서 2730시간)을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242623245",
+      "source": "openalex",
+      "title": "Crystal and Electronic Structure Regulation of High-Voltage O3-Type Na Layered Oxide Cathodes by Trivalent-Cation Cooperative Substitution",
+      "url": "https://doi.org/10.1021/jacs.6c19245",
+      "published": "2026-12-04",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1021/jacs.6c19245",
+      "authors": [
+        "Chuangcheng Lu",
+        "Haibo Wang",
+        "Xiaowei Li",
+        "Zheng Lian",
+        "Zhao Chen",
+        "Xueyan Cui"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "O3-type layered oxide cathodes are promising for Na-ion batteries because of their high specific capacity and abundant Na inventory, yet their structural stability remains challenged at high cutoff voltages (≥4.3 V). Here, we report a trivalent-cation cooperative substitution strategy using NaNi0.45Fe0.1Mn0.25Ti0.2O2 (NFMT) as a model O3 cathode. We systematically elucidate how substituting coupled Ni2+/Mn4+ sites with Al3+, Sc3+, or Y3+ modulates crystal structure, local electron density, and electrochemical properties. As the trivalent-cation ionic radius increases, the structural robustness, air stability, and Na+ transport kinetics are progressively improved, with Y3+ affording the best overall performance. Thanks to its large ionic radius and stable d0 electronic configuration, Y3+ increases the d(O-Na-O) from 3.2449 to 3.2533 Å while enhancing electron localization around oxygen anions and reinforces interslab electrostatic repulsion. These effects accelerate Na+ diffusion and stabilize the oxygen framework. Accordingly, at cutoff voltage of 4.3 V, NaNi0.445Fe0.1Mn0.245Ti0.2Y0.01O2 (NFMTY) delivers 185.8 mAh g-1 at 0.1C and 169.9 mAh g-1 at 1C, retaining 74% capacity after 500 cycles and surpassing pristine NFMT (53%) under identical conditions. Moreover, the kilogram-scale NFMTY paired with commercial hard carbon realizes 4.54 Ah pouch cells, which achieve 191.4 Wh kg-1 energy density with 94% capacity retention over 100 cycles.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "고전압 O3형 Na 층상산화물 양극(NaNi0.45Fe0.1Mn0.25Ti0.2O2)에서 3가 양이온(Al, Sc, Y)을 Ni/Mn 자리에 공동 치환하여 구조적 안정성과 Na+ 이동 특성을 개선했다. Y3+ 치환이 가장 우수한 성능을 보였으며, 4.3V에서 185.8 mAh/g(0.1C)와 500회 사이클 후 74% 용량 유지율을 달성했고, 킬로그램 스케일의 4.54 Ah 파우치셀에서도 191.4 Wh/kg, 100회 사이클 94% 유지율을 입증했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242575444",
+      "source": "openalex",
+      "title": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant",
+      "url": "https://doi.org/10.1038/s41467-026-80573-x",
+      "published": "2026-12-04",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80573-x",
+      "authors": [
+        "Xuxiang Yao",
+        "Chengyi Hu",
+        "Kejian Ding",
+        "Pan Fu",
+        "Lin Li",
+        "Sihua Qian"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Post-resection immunotherapy using autologous tumor antigens is limited by weak immunogenicity and inefficient antigen presentation. Here we develop a spherical nucleic acid (SNA)-based nanovaccine to amplify autologous antigen presentation. The system consists of vesicles derived from autologous tumor cells with in vitro chemotherapy-treated immunogenicity (VICIs), coated with CpG DNA adjuvants to form a structured SNA (VICI-SNA). VICIs show increased exposure of danger signals and MHC class I molecules. VICI-SNA enables efficient targeting of dendritic cells in lymph nodes, enhances vesicle transfer mediated antigen cross-dressing via membrane fusion and lysosomal escape, and promotes direct CD8⁺ T lymphocyte activation through MHC I presentation, eliciting durable antitumor immunity. In orthotopic triple-negative breast cancer models, VICI-SNA inhibits tumor growth and metastasis. Postoperative therapy achieves 100% and 80% survival in breast and colon carcinoma models, with protection against tumor rechallenge. This study establishes a modular and versatile platform for developing personalized nanovaccines.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-80573-x",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "항암화학요법으로 처리된 자가 종양세포 유래 소포체에 CpG 보조제를 결합한 구형 핵산(SNA) 기반 암 나노백신을 개발한 연구로, 전지/배터리 소재와는 무관한 생의학 분야 연구이다.",
+      "relevant": false
+    },
     {
       "id": "crossref:10.1039/d6ee05975a",
       "source": "crossref",
@@ -31,6 +208,36 @@
       "first_seen": "2026-12-05",
       "image": null,
       "summary_ko": "무음극(anode-free) 소듐 금속 배터리의 성능 비교를 위해 소듐 재고(inventory) 정량화 방법을 제안한 연구이다. 전해질 화학, 전극 설계, 충방전 프로토콜을 일관되게 연계하여 벤치마킹 기준과 최소 보고 표준을 제시한다. 이를 통해 서로 다른 연구 간 성능 비교의 신뢰성을 높이는 데 목적이 있다.",
+      "relevant": true
+    },
+    {
+      "id": "W7242567191",
+      "source": "openalex",
+      "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
+      "url": "https://doi.org/10.1002/aenm.71919",
+      "published": "2026-12-04",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/aenm.71919",
+      "authors": [
+        "Yuyang Wang",
+        "Songmei Li",
+        "Rongrong Guo",
+        "Siying Dong",
+        "Shubin Yang",
+        "Bin Li"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "Anode‐free solid‐state lithium metal batteries represent a critical pathway for advancing high‐energy‐density storage systems, driven by their near‐theoretical energy densities, high intrinsic safety, and potential cost advantages. However, the practical application of anode‐free architectures is severely hindered by interfacial issues, specifically side reactions and the irreversibility of lithium plating and stripping. These interfacial issues induce the extensive accumulation of dead lithium, ultimately leading to rapid capacity fade. consequently, elucidating the fundamental causes of such interfacial failures is a prerequisite for the realization of long‐term stable cycling. motivated by this critical need, this review focuses on the fundamental nature of solid‐solid interfacial failures in anode‐free systems, systematically elucidating the mechanisms of interfacial degradation and irreversible active lithium loss governed by the multi‐field coupling of thermodynamics, kinetics, and mechanics. To address these failure mechanisms, three interfacial stabilization strategies are highlighted, encompassing solid electrolyte modification, current collector engineering, and multifunctional artificial interlayer design. Finally, to drive the transition of anode‐free systems from fundamental research to large‐scale commercialization, a systematic outlook on future research directions is presented, providing theoretical foundations and engineering insights to overcome technological bottlenecks and accelerate practical implementation.",
+      "oa_status": "hybrid",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71919",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 고체전지의 계면 실패 메커니즘과 대응 전략을 다룬 리뷰 논문이다. 열역학·운동학·역학이 결합된 다중 필드 관점에서 리튬 도금/탈리 비가역성과 데드 리튬 축적 원인을 체계적으로 분석하고, 고체전해질 개질, 집전체 엔지니어링, 인공 계면층 설계 등 세 가지 계면 안정화 전략을 제시한다.",
       "relevant": true
     },
     {
@@ -998,6 +1205,66 @@
       "relevant": true
     },
     {
+      "id": "W7242635286",
+      "source": "openalex",
+      "title": "High-entropy engineering in polyanionic frameworks: Tailoring configurational entropy for high-performance sodium-ion battery cathodes",
+      "url": "https://doi.org/10.1016/j.jechem.2026.11.040",
+      "published": "2026-12-01",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.jechem.2026.11.040",
+      "authors": [
+        "Feng Jiang",
+        "Fengzhi Li",
+        "Cheng Liu",
+        "Congle Zhu",
+        "Jie Xu",
+        "Shuangshuang Chen"
+      ],
+      "venue": "Journal of Energy Chemistry",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2500128275",
+      "journal_metric": 16.06,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "나트륨이온 전지 양극용 폴리음이온 프레임워크에서 고엔트로피 엔지니어링을 통해 구성 엔트로피를 조절하여 고성능을 구현하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
+      "id": "W7242581369",
+      "source": "openalex",
+      "title": "High-Entropy Doping Regulates Stacking Chemistry and Suppresses Slab Gliding in O3-Dominated P2/O3 Sodium Layered Oxide Cathodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105710",
+      "published": "2026-12-01",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105710",
+      "authors": [
+        "Zhihan Tan",
+        "Man Wen",
+        "Tao Lu",
+        "Zhen Long",
+        "Feifei Cao",
+        "Guohong Qiu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "O3형이 우세한 P2/O3 혼합 소듐 층상산화물 양극에서 고엔트로피 도핑으로 적층 화학을 조절하고 슬랩 밀림(slab gliding)을 억제하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
       "id": "W7242236246",
       "source": "openalex",
       "title": "Framework‐Dependent Borohydride Accommodation and Competing Cation–Anion Sublattice Effects Upon Al Substitution in Argyrodites",
@@ -1054,6 +1321,34 @@
       "image": null,
       "summary_ko": "오퍼란도 중성자 회절을 이용해 고전압에서 작동하는 소듐 층상 산화물 양극 완전셀의 실패 메커니즘을 규명한 연구로 추정된다. (제목 기반 추정)",
       "relevant": true
+    },
+    {
+      "id": "W7242583620",
+      "source": "openalex",
+      "title": "Electrolyte engineering for mitigating interfacial degradation at zinc anodes in aqueous zinc-ion batteries",
+      "url": "https://doi.org/10.1016/j.jechem.2026.11.044",
+      "published": "2026-12-01",
+      "topics": [],
+      "doi": "10.1016/j.jechem.2026.11.044",
+      "authors": [
+        "Ruixuan Yang",
+        "Rong Yang",
+        "Liang Huang",
+        "Lisheng Zhong",
+        "Yunhua Xu",
+        "Ying Liu"
+      ],
+      "venue": "Journal of Energy Chemistry",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2500128275",
+      "journal_metric": 16.06,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "수계 아연이온 전지에서 아연 음극의 계면 분해를 억제하기 위한 전해질 엔지니어링을 다룬 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
     },
     {
       "id": "W7241991255",
@@ -1139,6 +1434,34 @@
       "first_seen": "2026-12-04",
       "image": null,
       "summary_ko": "d-p 오비탈 혼성화를 강화하여 방향성 있게 합성한 V2O4·2H2O를 이용해 2.1V급 고성능 수계 아연이온전지를 구현하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
+      "id": "W7242619183",
+      "source": "openalex",
+      "title": "Defect-regulated surface engineering enables high-value direct regeneration of spent Ni-rich NCM cathodes",
+      "url": "https://doi.org/10.1016/j.jechem.2026.11.043",
+      "published": "2026-12-01",
+      "topics": [],
+      "doi": "10.1016/j.jechem.2026.11.043",
+      "authors": [
+        "Lisha Li",
+        "Tao Jiang",
+        "Yuwei Zhang",
+        "Haitao Gu",
+        "Xuepeng Qi",
+        "Haiyue Yang"
+      ],
+      "venue": "Journal of Energy Chemistry",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2500128275",
+      "journal_metric": 16.06,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "폐 니켈리치 NCM 양극재의 고부가가치 직접 재생을 위해 결함을 조절하는 표면 엔지니어링 기법을 다루는 연구로 추정된다. (제목 기반 추정)",
       "relevant": false
     },
     {
@@ -1707,6 +2030,34 @@
       "relevant": true
     },
     {
+      "id": "W7240235478",
+      "source": "openalex",
+      "title": "Heteroatoms diffusion rules: Revealing elements interdiffusion with homogeneity nexus for upcycling spent NCM",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112669",
+      "published": "2026-11-27",
+      "topics": [],
+      "doi": "10.1016/j.nanoen.2026.112669",
+      "authors": [
+        "Chao Zhu",
+        "Hai Lei",
+        "Yue Yang",
+        "Kun Du",
+        "Xiaoyu Cao",
+        "Peng Ge"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "폐 NCM 소재의 업사이클링을 위해 이종원소 확산 규칙과 균질성 관계를 규명하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
       "id": "W7240074234",
       "source": "openalex",
       "title": "Chemical prelithiation-induced robust NaF/LiF hybrid SEI for durable anode-free sodium batteries",
@@ -1762,6 +2113,30 @@
       "first_seen": "2026-12-03",
       "image": null,
       "summary_ko": "하이드로겔 전해질에 제미널 다이메틸 락(geminal dimethyl lock) 구조를 도입해 솔베이션과 전착 거동을 분리시킴으로써 Zn-V 배터리의 내구성과 자가발전형 센싱 기능을 향상시키는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
+      "id": "W7239790785",
+      "source": "openalex",
+      "title": "Electrochemical entropymetry of battery electrode materials: From thermodynamic foundations to operando diagnostics and beyond",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105662",
+      "published": "2026-11-25",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105662",
+      "authors": [
+        "Sri Charan Reddy",
+        "Hyun Deog Yoo"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-06",
+      "image": null,
+      "summary_ko": "배터리 전극 소재의 전기화학적 엔트로피 측정법을 열역학적 기초부터 작동 중(operando) 진단까지 다루는 리뷰 연구로 추정된다. (제목 기반 추정)",
       "relevant": false
     },
     {
