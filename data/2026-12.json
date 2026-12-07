@@ -236,7 +236,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-06",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71919",
+        "cached": "img/W7242567191.jpg",
+        "tdm": true,
+        "license": "cc-by-nc-nd",
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71919"
+      },
       "summary_ko": "무음극(anode-free) 고체전지의 계면 실패 메커니즘과 대응 전략을 다룬 리뷰 논문이다. 열역학·운동학·역학이 결합된 다중 필드 관점에서 리튬 도금/탈리 비가역성과 데드 리튬 축적 원인을 체계적으로 분석하고, 고체전해질 개질, 집전체 엔지니어링, 인공 계면층 설계 등 세 가지 계면 안정화 전략을 제시한다.",
       "relevant": true
     },
