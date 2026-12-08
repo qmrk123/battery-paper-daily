@@ -115,7 +115,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-07",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80085",
+        "cached": "img/W7243833774.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80085"
+      },
       "summary_ko": "LiCoO2(LCO) 표면에 스피넬 유사 나노도메인이 암염형 매트릭스 내부에 매립된 표면재구성층(SRS)을 설계하여 4.5V 이상의 고전압에서도 구조 안정성을 확보했다. 암염상이 계면을 견고히 패시베이션하는 동시에 스피넬 나노도메인이 3차원 Li+ 확산 경로를 제공해 응력을 완화한다. 개질된 LCO는 10C에서 144.4 mAh/g을 내며 3.0–4.6V 하프셀에서 500회 후 88.0%, LCO||그래파이트 파우치 풀셀에서도 500회 후 87.8%의 용량 유지율을 보였다.",
       "relevant": true
     },
