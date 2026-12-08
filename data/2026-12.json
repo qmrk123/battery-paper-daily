@@ -1,8 +1,38 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-07T02:21:05+00:00",
-  "count": 91,
+  "generated_at": "2026-12-08T07:01:07+00:00",
+  "count": 93,
   "papers": [
+    {
+      "id": "crossref:10.1039/d6ee06217b",
+      "source": "crossref",
+      "title": "Chemo-morphological interphase for durable lithium metal batteries",
+      "url": "https://doi.org/10.1039/d6ee06217b",
+      "published": "2026-12-07",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee06217b",
+      "authors": [
+        "Young-Hoon Lee",
+        "Eunbin Park",
+        "Jin-Hee Kim",
+        "So Hee Kim",
+        "Jong-Seong Bae",
+        "Young Yong Kim"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "A chemo-morphological interphase is formed on Li metal via an interacting DTBD/DEC precursor. Nanoporous morphology with inorganic–organic chemistry directs Li nucleation and growth, enabling stable cycling of high-areal-capacity Li metal batteries.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-08",
+      "image": null,
+      "summary_ko": "DTBD와 DEC 전구체의 반응을 이용해 리튬 금속 표면에 화학-형태학적 계면(interphase)을 형성하는 방법을 제시했다. 무기-유기 혼성 화학과 나노다공성 형태가 리튬의 핵생성과 성장을 제어하여, 고면적용량 리튬 금속 전극의 안정적인 사이클 구동을 가능하게 한다.",
+      "relevant": true
+    },
     {
       "id": "W7244217927",
       "source": "openalex",
@@ -27,7 +57,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-07",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80486-9/MediaObjects/41467_2026_80486_Fig1_HTML.png",
+        "cached": "img/W7244217927.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80486-9"
+      },
       "summary_ko": "원료 생칠(raw lacquer)에서 유래한 지속가능한 계면층을 Zn 음극 표면에 도입하여 저온에서도 안정적인 Zn 도금/탈리를 구현했다. 작용기인 페놀 하이드록실기가 Zn2+ 이온을 선택적으로 투과시켜 덴드라이트 없는 (002) 배향 증착을 유도하고, 긴 탄소쇄가 부식성 음이온을 배제해 부식을 억제한다. -40°C에서 9800시간의 장기 사이클링과 -50°C 완전셀에서 25,000회 사이클을 달성했다.",
       "relevant": false
     },
@@ -85,7 +120,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-07",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80213-4/MediaObjects/41467_2026_80213_Fig1_HTML.png",
+        "cached": "img/W7243363472.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80213-4"
+      },
       "summary_ko": "소듐 할라이드 고체 전해질에서 양이온 무질서 대신 음이온 서브격자의 무질서를 이용한 엔트로피 엔지니어링 전략을 제시했다. 비정질 다중 음이온 프레임워크를 구성해 국소 배위 환경을 변화시킴으로써 이온 전도도, 전기화학적 안정성, 기계적 유연성, 열안정성, 계면 거동을 동시에 개선했다. 3종의 음이온을 포함한 최적 전해질은 다양한 양극 소재와 결합한 전고체 소듐 이온 배터리에서 안정적인 사이클링을 보였다.",
       "relevant": false
     },
@@ -372,7 +412,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-07",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-78780-7/MediaObjects/41467_2026_78780_Fig1_HTML.png",
+        "cached": "img/W7242620412.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-78780-7"
+      },
       "summary_ko": "초파리 상처 신호 펩타이드 Vulnusin이 DEG/ENaC 이온채널 복합체 PPK1/PPK26을 활성화하는 구조적 기전을 극저온전자현미경으로 규명한 연구로, 배터리 소재와는 무관한 생물학 논문이다.",
       "relevant": false
     },
@@ -1426,6 +1471,36 @@
       "first_seen": "2026-12-06",
       "image": null,
       "summary_ko": "나트륨이온 전지 양극용 폴리음이온 프레임워크에서 고엔트로피 엔지니어링을 통해 구성 엔트로피를 조절하여 고성능을 구현하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
+      "id": "W7246968090",
+      "source": "openalex",
+      "title": "High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105717",
+      "published": "2026-12-01",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105717",
+      "authors": [
+        "Icíar Monterrubio",
+        "Maha Ismail",
+        "Marcus Fehse",
+        "Aitor Herrán",
+        "Alfonso Gallo",
+        "José J. Sáiz‐Garitaonandia"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-08",
+      "image": null,
+      "summary_ko": "LiFe0.5Mn1.5O4 스피넬 양극재에서 Fe 점결함을 고속탐색(high-throughput) 기법으로 조작하고 이를 전기화학적 성능과 연계하는 연구로 추정된다. (제목 기반 추정)",
       "relevant": true
     },
     {

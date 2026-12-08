@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:03:02+00:00",
+  "count": 2,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee06217b",
+      "source": "crossref",
+      "title": "Chemo-morphological interphase for durable lithium metal batteries",
+      "url": "https://doi.org/10.1039/d6ee06217b",
+      "published": "2026-12-07",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee06217b",
+      "authors": [
+        "Young-Hoon Lee",
+        "Eunbin Park",
+        "Jin-Hee Kim",
+        "So Hee Kim",
+        "Jong-Seong Bae",
+        "Young Yong Kim"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "A chemo-morphological interphase is formed on Li metal via an interacting DTBD/DEC precursor. Nanoporous morphology with inorganic–organic chemistry directs Li nucleation and growth, enabling stable cycling of high-areal-capacity Li metal batteries.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-08",
+      "image": null,
+      "summary_ko": "DTBD와 DEC 전구체의 반응을 이용해 리튬 금속 표면에 화학-형태학적 계면(interphase)을 형성하는 방법을 제시했다. 무기-유기 혼성 화학과 나노다공성 형태가 리튬의 핵생성과 성장을 제어하여, 고면적용량 리튬 금속 전극의 안정적인 사이클 구동을 가능하게 한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7246968090",
+      "source": "openalex",
+      "title": "High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105717",
+      "published": "2026-12-01",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105717",
+      "authors": [
+        "Icíar Monterrubio",
+        "Maha Ismail",
+        "Marcus Fehse",
+        "Aitor Herrán",
+        "Alfonso Gallo",
+        "José J. Sáiz‐Garitaonandia"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-08",
+      "image": null,
+      "summary_ko": "LiFe0.5Mn1.5O4 스피넬 양극재에서 Fe 점결함을 고속탐색(high-throughput) 기법으로 조작하고 이를 전기화학적 성능과 연계하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    }
+  ]
+}
