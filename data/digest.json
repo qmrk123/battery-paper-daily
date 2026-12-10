@@ -1,45 +1,36 @@
 {
   "title": "최근 2주 논문 브리핑 (12/1–12/9)",
   "range": "2026-12-01 ~ 2026-12-09",
-  "overall": "이번 2주간 연구는 리튬·소듐 금속 음극과 고전압 양극 전반에서 '계면 설계'와 '솔베이션·전해질 분자공학'을 핵심 축으로 삼았으며, 무음극·전고체 구성과 격자산소 산화환원 제어, 고엔트로피 전략이 공통된 흐름으로 부상했다.",
+  "overall": "이번 2주간은 리튬·소듐 금속 음극의 계면 안정화를 겨냥한 전해질·고체전해질 분자설계가 가장 두드러졌으며, 양극 분야에서는 Li-S 변환촉매와 격자산소 산화환원 제어가 핵심 화두로 떠올랐다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "전해질 분자공학이 가장 두드러진 흐름으로, 고리형 에테르의 HOMO·배위력 조절, 용매 구조-용매화력 정량 상관, 불소화 희석제 활성화를 통한 LiF 계면 형성 등 용매·음이온 솔베이션을 설계해 고전압 안정성과 SEI 품질을 동시에 잡으려는 시도가 이어졌다. 고체·준고체화 역시 강하게 나타나, 결정질 리튬-유기 골격체(MOF), 황화물 저압 전고체, PEO·PVDF·젤 고분자 전해질에서 Li-Ag 합금 계면·이중 앵커링 솔베이션·합금 중간층을 통한 증착 경로 제어 같은 계면 안정화 전략이 집중됐다. 무음극 구성에서는 고지수면 Cu 집전체와 계면 실패 메커니즘 리뷰, EPR-on-a-chip 오퍼란도 덴드라이트 진단 등 진단·집전체 설계가 보강됐다.",
+      "text": "연구의 무게중심이 액체 전해질에서 고체·준고체 전해질과 인공 계면층 설계로 뚜렷이 이동했다. 고분자·젤·이온성액체·MOF 등 다양한 매트릭스에서 LiF/Li3N 위주의 무기 SEI를 유도하는 솔베이션·배위 조절 전략이 공통적으로 나타나며, 넓은 작동 온도범위(-80~160°C)와 고전압(4.5~4.66V) 양립을 목표로 한다. 전고체 분야에서는 합금 중간층을 통한 리튬 증착 경로 제어와 계면 전자 국소화가 저압·장수명(수천 시간~5900사이클) 구동의 열쇠로 제시되었고, EPR-on-a-chip 같은 오퍼란도 진단과 무음극 계면 실패 분석도 병행되었다.",
       "highlights": [
         {"title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries", "url": "https://doi.org/10.1126/science.aei8355", "venue": "Science"},
-        {"title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c14500", "venue": "Journal of the American Chemical Society"},
+        {"title": "Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells", "url": "https://doi.org/10.1021/acsenergylett.6c01742", "venue": "ACS Energy Letters"},
         {"title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries", "url": "https://doi.org/10.1002/adma.75930", "venue": "Advanced Materials"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황 전지에서는 키랄 MoS2의 CISS 효과와 in situ 생성 촉매(SnS)로 황 전환 속도와 계면 내구성을 높이는 촉매 설계가 두드러졌다. 변환형·음이온 redox 화학도 활발해, 프리리튬화로 불화물 양극의 상전이를 완화하거나 Cu 이온 주입·매개로 Li2CO3/Li2SO4와 셀레늄 화학에서 새로운 활성상을 끌어냈다. 저전위 n형 유기 양극의 분자 설계, Li-N2 전지용 고엔트로피 황화물 촉매, LiCoO2 표면 재구성층 등 비전통 화학과 고전압 소재의 실용화 시도도 이어졌다.",
+      "text": "리튬-황 전지가 이 범주의 다수를 차지하며, 폴리설파이드 포집과 전환 촉매를 동시에 잡으려는 계면 공학이 지배적 흐름이다. BaTiO3/MXene 전자 비대칭, 동적 결합 전환, in-situ 생성 촉매(SnS), 키랄 MoS2 등 작동 중 자가재생·CISS를 활용한 촉매자리 설계가 반복적으로 등장하고, 비불소계 단일용매로 광역 온도 적응성을 노린 전해질도 제시되었다. 이와 별개로 LiCoO2 고전압화, 유기·불화물·칼코겐·Li-N2 등 새로운 양극 화학을 음이온 산화환원과 활성상 선택 원리로 접근하는 시도가 다각도로 전개되었다.",
       "highlights": [
         {"title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes", "url": "https://doi.org/10.1038/s41563-026-02818-w", "venue": "Nature Materials"},
-        {"title": "Intrinsically Chiral MoS 2 Nanosheets Promote Sulfur Conversion in Li‐S Batteries", "url": "https://doi.org/10.1002/adfm.80023", "venue": "Advanced Functional Materials"},
-        {"title": "Lagged Conversion Reaction to Upgrade Cycling Stability of Fluoride Cathodes Using a Prelithiation Strategy", "url": "https://doi.org/10.1021/jacs.6c12757", "venue": "Journal of the American Chemical Society"}
+        {"title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C", "url": "https://doi.org/10.1002/adma.75981", "venue": "Advanced Materials"},
+        {"title": "A Surface‐Embedded Short‐Range‐Ordered Layer Enables High‐Voltage Cycling Stability of LiCoO 2 Cathodes", "url": "https://doi.org/10.1002/adfm.80085", "venue": "Advanced Functional Materials"}
       ]
     },
     {
       "topic": "na-metal",
       "heading": "소듐 금속 음극",
-      "text": "고전압·전천후 작동을 목표로 한 전해질 설계가 중심으로, 아크릴레이트 젤 고분자와 중심대칭 카르복실레이트 공용매-탠덤 전해질이 음이온 풍부 솔베이션과 양쪽 전극의 치밀한 무기질 계면을 형성해 4.7V급·광온도 구동을 달성했다. 고체전해질에서는 임계 패킹 파라미터(CPP)로 설계한 이중기능성 첨가제가 PEO 벌크와 Na 계면을 동시에 개선했다. 무음극 소듐 전지의 소듐 인벤토리 정량화와 최소 보고 표준 제안으로 벤치마킹 신뢰성을 높이려는 움직임도 나타났다.",
+      "text": "고전압(4.5~5.7V)·광역온도 소듐 금속 전지를 겨냥한 전해질 설계가 중심으로, 음이온 풍부 솔베이션을 통해 무기물 위주 SEI를 형성하고 음극·양극 계면을 동시에 안정화하려는 공통 전략이 관찰된다. 젤·이오노젤·PEO 등 준고체/고체 플랫폼 전반에서 수명(1400~2300시간)과 고로딩 파우치셀(260~345 Wh/kg) 실증을 함께 보고하는 경향이 강하다. 또한 무음극 소듐 전지의 재고 정량화와 최소 보고 표준 제안은 분야의 성능 비교 신뢰성 제고를 위한 방법론적 진전으로 주목된다.",
       "highlights": [
-        {"title": "Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries", "url": "https://doi.org/10.1002/adma.76002", "venue": "Advanced Materials"},
         {"title": "Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.75923", "venue": "Advanced Materials"},
-        {"title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards", "url": "https://doi.org/10.1039/d6ee05975a", "venue": "Energy & Environmental Science"}
-      ]
-    },
-    {
-      "topic": "ncm",
-      "heading": "NCM 양극",
-      "text": "니켈리치 양극 연구는 격자산소 방출과 전해질 용매의 반응성에 초점을 맞춰, 입자 형태·전해질 조성·상전이 손실에 따른 가스 발생(CO2/CO) 기전을 정량적으로 규명했다. 준고체 전해질 측면에서는 폴리플루오로알칸 공중합으로 산화 안정성과 저온 이온전도도를 높여 4.3V NCM 및 고전압 스피넬에서 안정적 사이클을 확보했다.",
-      "highlights": [
-        {"title": "Alkyl carbonate solvents reactivity with lattice oxygen released from Ni-rich layered cathodes: unraveling gassing mechanisms thanks to gas quantification", "url": "https://doi.org/10.1016/j.ensm.2026.105694", "venue": "Energy storage materials"},
-        {"title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries", "url": "https://doi.org/10.1038/s41467-026-79864-0", "venue": "Nature Communications"}
+        {"title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards", "url": "https://doi.org/10.1039/d6ee05975a", "venue": "Energy & Environmental Science"},
+        {"title": "Molecular Engineering of Ionogel Electrolyte Toward Safe and High‐Voltage Quasi‐Solid‐State Sodium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80145", "venue": "Advanced Functional Materials"}
       ]
     }
   ]
