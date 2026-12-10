@@ -88,7 +88,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-09",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75923",
+        "cached": "img/W7247553237.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75923"
+      },
       "summary_ko": "고전압 소듐 금속 전지는 그리드급 에너지저장에 유망하지만 기존 액체 전해질로는 Na 금속 음극과 고전압 양극 계면을 동시에 안정화하기 어렵다. 이 연구는 트리메틸올프로판 트리아크릴레이트(TMPTA) 기반 젤 고분자 전해질로 음이온이 풍부한 솔베이션 구조와 양쪽 전극에 무기질 위주의 얇고 치밀한 계면을 형성시켰다. 그 결과 Na 대칭전지 수명이 200시간에서 1400시간 이상으로 늘었고, Na3V2(PO4)2F3 완전셀의 안정 작동 전압이 4.3V에서 4.7V로 확장되었으며, 준고체 파우치셀은 344.5 Wh/kg의 에너지밀도와 700사이클 후 80.3%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -425,7 +431,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-09",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79036",
+        "cached": "img/W7247708672.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79036"
+      },
       "summary_ko": "준고체 리튬 금속 전지(QSSLMB)용 고분자 전해질은 낮은 이온 수송 동역학과 제어되지 않는 덴드라이트 성장 문제를 겪는다. 이 연구는 폴리이미드 골격에 은 이온을 미리 주입해 사이클링 중 Li 음극 표면에서 자발적으로 환원되는 자가 진화형 Li-Ag 합금 계면을 형성시켜 Li+ 핵생성 과전위를 낮추고 이온 전달 경로를 개선했다. (PI@Ag+)-SN/PEO 전해질은 30°C에서 0.16 mS/cm의 이온전도도를 보였고, LiFePO4//Li 전지는 1C에서 135.2 mAh/g의 초기 방전용량과 1500사이클 이상의 장기 안정성을 나타냈다.",
       "relevant": true
     },
@@ -454,7 +466,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-09",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75982",
+        "cached": "img/W7247653897.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75982"
+      },
       "summary_ko": "넓은 온도범위용 젤 고분자 전해질(WTGPE)은 -40°C~60°C에서 솔베이션 불안정성과 계면 저하를 겪으며, 기존 Li+-고분자 배위만으로는 음이온 참여를 조절하기 어렵다. 이 연구는 TFEP를 이중 가교 용매로 활용한 이중 이온-다이폴 가교 젤 전해질(DIDBGPE)을 설계해, P=O 헤드그룹의 Li+ 우선 배위와 CF3 말단의 음이온(BF4-, PO2F2-) 유인으로 F/B/P가 풍부한 무기질 SEI와 LiF 기반 CEI를 형성시켰다. Li||NCM811 셀은 -40°C와 60°C에서 각각 121.9, 224.8 mAh/g의 가역용량을 보였고, 1.4 Ah 파우치셀은 292 Wh/kg의 에너지밀도로 100사이클 이상 안정적으로 작동했다.",
       "relevant": true
     },
@@ -485,7 +503,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-09",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76002",
+        "cached": "img/W7247806412.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76002"
+      },
       "summary_ko": "전천후 소듐 금속 전지는 리튬 전지의 지속가능한 대안이지만, 저온 성능을 높이는 약한 솔베이팅 전해질은 Na+ 솔베이션 쉘에서 용매를 밀어내 반응성이 높은 유리 용매를 남겨 열·산화 안정성을 저하시킨다는 문제가 있다. 이 연구는 두 개의 말단 아세테이트기로 인접한 Na+ 솔베이션 쉘을 연결하는 중심대칭형 카르복실레이트 공용매-탠덤 전해질을 설계해 용매를 열적·전기화학적으로 안정한 나노 도메인으로 재구성하고 음이온이 풍부한 클러스터를 형성시켜 유리 용매의 휘발·탈수소화·산화를 억제했다. 그 결과 Na||Na2.4Fe1.8(SO4)3 완전셀(N/P=1.29, 2-4.5V)이 -40°C~60°C의 넓은 온도범위에서 안정적으로 작동했고, 60mAh 파우치셀은 20.8 mg/cm² 고로딩에서 260.1 Wh/kg의 비에너지를 달성했다.",
       "relevant": true
     },
