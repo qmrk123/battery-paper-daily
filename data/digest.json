@@ -1,22 +1,22 @@
 {
-  "title": "최근 2주 논문 브리핑 (12/1–12/9)",
-  "range": "2026-12-01 ~ 2026-12-09",
-  "overall": "이번 2주간은 리튬·소듐 금속 음극의 계면 안정화를 겨냥한 전해질·고체전해질 분자설계가 가장 두드러졌으며, 양극 분야에서는 Li-S 변환촉매와 격자산소 산화환원 제어가 핵심 화두로 떠올랐다.",
+  "title": "최근 2주 논문 브리핑 (12/3–12/11)",
+  "range": "2026-12-03 ~ 2026-12-11",
+  "overall": "이번 2주간은 리튬·소듐 금속 음극 모두에서 솔베이션·배위 조절을 통한 무기물 위주 SEI 형성과 고체·준고체 전해질 설계가 지배적 흐름이었으며, 양극 분야에서는 Li-S 변환촉매의 자가재생 계면 공학과 층상산화물의 음이온·구조 안정화가 핵심 화두로 떠올랐다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "연구의 무게중심이 액체 전해질에서 고체·준고체 전해질과 인공 계면층 설계로 뚜렷이 이동했다. 고분자·젤·이온성액체·MOF 등 다양한 매트릭스에서 LiF/Li3N 위주의 무기 SEI를 유도하는 솔베이션·배위 조절 전략이 공통적으로 나타나며, 넓은 작동 온도범위(-80~160°C)와 고전압(4.5~4.66V) 양립을 목표로 한다. 전고체 분야에서는 합금 중간층을 통한 리튬 증착 경로 제어와 계면 전자 국소화가 저압·장수명(수천 시간~5900사이클) 구동의 열쇠로 제시되었고, EPR-on-a-chip 같은 오퍼란도 진단과 무음극 계면 실패 분석도 병행되었다.",
+      "text": "연구의 무게중심이 액체 전해질에서 고체·준고체 전해질과 인공 계면층 설계로 뚜렷이 이동했다. COF·초분자 유기케이지·MOF·결정질 Li-유기골격체 등 다양한 매트릭스에서 Li+ 이동수와 이온전도도 간 트레이드오프를 동시에 극복하려는 시도가 두드러지며, 고리형 에테르·술폰·젤 전해질에서는 HOMO/배위력 조절과 F/B/P 풍부 무기 SEI 유도로 고전압(4.5~4.66V)과 광역온도(-80~160°C) 양립을 노린다. 무음극·전고체 영역에서는 합금 중간층과 금속 interlayer의 전기물리적 특성을 통한 리튬 거동 제어, 계면 포집 리튬의 열역학-운동학적 분석이 장수명(수천 시간~5900사이클) 구동의 열쇠로 제시되었다.",
       "highlights": [
         {"title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries", "url": "https://doi.org/10.1126/science.aei8355", "venue": "Science"},
         {"title": "Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells", "url": "https://doi.org/10.1021/acsenergylett.6c01742", "venue": "ACS Energy Letters"},
-        {"title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries", "url": "https://doi.org/10.1002/adma.75930", "venue": "Advanced Materials"}
+        {"title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c14500", "venue": "Journal of the American Chemical Society"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황 전지가 이 범주의 다수를 차지하며, 폴리설파이드 포집과 전환 촉매를 동시에 잡으려는 계면 공학이 지배적 흐름이다. BaTiO3/MXene 전자 비대칭, 동적 결합 전환, in-situ 생성 촉매(SnS), 키랄 MoS2 등 작동 중 자가재생·CISS를 활용한 촉매자리 설계가 반복적으로 등장하고, 비불소계 단일용매로 광역 온도 적응성을 노린 전해질도 제시되었다. 이와 별개로 LiCoO2 고전압화, 유기·불화물·칼코겐·Li-N2 등 새로운 양극 화학을 음이온 산화환원과 활성상 선택 원리로 접근하는 시도가 다각도로 전개되었다.",
+      "text": "리튬-황 전지가 이 범주의 다수를 차지하며, 폴리설파이드 포집과 전환 촉매를 동시에 잡으려는 계면 공학이 지배적 흐름이다. BaTiO3/MXene 전자 비대칭, 동적 결합 전환, in-situ 생성 촉매(SnS), 키랄 MoS2의 CISS 효과, 이중 리간드 Ru 착물 등 작동 중 자가재생·트레이드오프 해소를 겨냥한 촉매자리 설계가 반복적으로 등장하며, 비불소계 단일용매로 광역 온도 적응성을 노린 전해질도 제시되었다. 이와 별개로 LiCoO2 표면재구성을 통한 고전압화, Li2CO3·Li2SO4의 음이온 산화환원 활성화, 유기 양극과 Li-N2 등 새로운 양극 화학을 분자·결함 설계 원리로 접근하는 시도가 다각도로 전개되었다.",
       "highlights": [
         {"title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes", "url": "https://doi.org/10.1038/s41563-026-02818-w", "venue": "Nature Materials"},
         {"title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C", "url": "https://doi.org/10.1002/adma.75981", "venue": "Advanced Materials"},
@@ -26,11 +26,20 @@
     {
       "topic": "na-metal",
       "heading": "소듐 금속 음극",
-      "text": "고전압(4.5~5.7V)·광역온도 소듐 금속 전지를 겨냥한 전해질 설계가 중심으로, 음이온 풍부 솔베이션을 통해 무기물 위주 SEI를 형성하고 음극·양극 계면을 동시에 안정화하려는 공통 전략이 관찰된다. 젤·이오노젤·PEO 등 준고체/고체 플랫폼 전반에서 수명(1400~2300시간)과 고로딩 파우치셀(260~345 Wh/kg) 실증을 함께 보고하는 경향이 강하다. 또한 무음극 소듐 전지의 재고 정량화와 최소 보고 표준 제안은 분야의 성능 비교 신뢰성 제고를 위한 방법론적 진전으로 주목된다.",
+      "text": "고전압(4.5~5.7V)·광역온도 소듐 금속 전지를 겨냥한 전해질 설계가 중심으로, 음이온 풍부 솔베이션을 통해 무기물 위주 SEI를 형성하고 음극·양극 계면을 동시에 안정화하려는 공통 전략이 관찰된다. 젤·이오노젤·PEO·NASICON 등 준고체/고체 플랫폼 전반에서 수명(1400~2300시간)과 고로딩 파우치셀(260~345 Wh/kg) 실증을 함께 보고하는 경향이 강하며, 불소화 용매의 루이스산 매개 분해 억제나 중심대칭 공용매-탠덤 구조 같은 솔베이션 쉘 재설계가 돋보인다. 또한 무음극 소듐 전지의 재고 정량화와 최소 보고 표준 제안은 분야의 성능 비교 신뢰성 제고를 위한 방법론적 진전으로 주목된다.",
       "highlights": [
-        {"title": "Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.75923", "venue": "Advanced Materials"},
+        {"title": "Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries", "url": "https://doi.org/10.1002/adma.76002", "venue": "Advanced Materials"},
         {"title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards", "url": "https://doi.org/10.1039/d6ee05975a", "venue": "Energy & Environmental Science"},
         {"title": "Molecular Engineering of Ionogel Electrolyte Toward Safe and High‐Voltage Quasi‐Solid‐State Sodium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80145", "venue": "Advanced Functional Materials"}
+      ]
+    },
+    {
+      "topic": "ncm",
+      "heading": "NCM 양극",
+      "text": "NCM 양극 관련 연구는 원자 단위 모델링을 통한 전기-화학-역학 거동 해석과, 준고체 전해질 측면에서의 고전압 호환성 확보로 나뉘어 나타났다. 특히 폴리플루오로알칸 아크릴레이트 공중합 전해질은 4.3V NCM811과 4.9V 스피넬 양극 모두에서 저온 이온전도도와 사이클 안정성을 개선하며, NCM 양극의 실용적 고전압·저온 구동을 뒷받침한다.",
+      "highlights": [
+        {"title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries", "url": "https://doi.org/10.1038/s41467-026-79864-0", "venue": "Nature Communications"},
+        {"title": "Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling", "url": "https://doi.org/10.1016/j.mattod.2026.103597", "venue": "Materials Today"}
       ]
     }
   ]
