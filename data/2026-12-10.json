@@ -186,7 +186,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-10",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71932",
+        "cached": "img/W7248838808.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71932"
+      },
       "summary_ko": "비강유전체인 입방정 BaTiO3와 MXene 간 계면 전자 비대칭을 이용해 리튬-황전지에서 폴리설파이드 포집과 전환의 트레이드오프를 해결한 연구이다. 일함수 차이에 의한 페르미 레벨 평형화로 전자 결핍/풍부 영역이 형성되어 황 자리의 분극을 강화하고 Li2S2→Li2S 전환 에너지 장벽을 낮추며, 3.3 mg cm⁻² 황 로딩에서 100사이클 후 885.62 mAh g⁻¹의 용량을 구현했다.",
       "relevant": true
     },
@@ -249,7 +255,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-10",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71921",
+        "cached": "img/W7248871455.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71921"
+      },
       "summary_ko": "술폰 기반 crystallinity gap 전해질(S-CGE)을 설계하여 -80°C부터 +160°C까지 넓은 온도범위에서 액상을 유지하며 고전압 리튬금속전지에 적용한 연구이다. 최적화된 DGAF 전해질은 0.77의 높은 Li+ 전달율과 LiF/S/N 풍부 계면을 형성하며, Li||NCM 셀에서 -40°C 70.4% 용량, 80°C 200사이클 후 73.3% 용량, 4.5V 100사이클 후 92.5% 용량 유지를 달성했다.",
       "relevant": true
     },
@@ -309,7 +321,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-10",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80145",
+        "cached": "img/W7248864692.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80145"
+      },
       "summary_ko": "에테르와 에스터를 양이온화하여 산화안정성을 높이고 Na+와의 배위력을 낮춘 약배위 이온성액체 전해질을 소듐금속전지용으로 설계한 연구이다. 음이온이 풍부한 용매화 구조로 무기물 위주의 SEI가 형성되어 5.7V 이상의 내산화성과 2300시간의 안정적인 Na 도금/탈리를 구현했으며, Na||NVP 셀은 300사이클 후 99.8%의 평균 쿨롱효율을, 4.5V Na||NVPF 파우치셀은 100사이클 후 91.1%의 용량 유지율을 보였다.",
       "relevant": true
     },
@@ -367,7 +385,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-10",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80120",
+        "cached": "img/W7248832679.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80120"
+      },
       "summary_ko": "디페닐아세틸렌-그래핀(DPA-G) 유기 복합체에서 탄소-탄소 삼중결합과 단일결합 간의 동적 전환을 이용해 리튬-황전지의 흡착/촉매 자리를 작동 중 자가 재생하는 전략을 제시한 연구이다. 방전 시 단일결합 형태가 폴리설파이드를 흡착하고 충전 시 삼중결합 형태로 재구성되어 Li2S 분해를 촉진함으로써 우수한 율속 특성과 안정적인 사이클 성능을 구현했다.",
       "relevant": true
     },
@@ -397,7 +421,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-10",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75981",
+        "cached": "img/W7248786395.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75981"
+      },
       "summary_ko": "선형/고리형 구조를 겸비한 비불소계 단일용매 전해질(EOM)을 개발하여 Li+와의 비대칭 배위를 통해 폴리설파이드 용해를 억제하고 리튬-황전지의 광범위한 온도 적응성을 구현한 연구이다. 4000시간 이상의 안정적인 리튬 도금/탈리와 섬형 Li2S 형성을 통해 -20°C~80°C 범위에서 안정적인 사이클 성능을 보였으며, N/P비 2의 실용적 조건에서 907 mAh g⁻¹의 초기 용량과 50사이클 후 95.3%의 용량 유지율을 달성했다.",
       "relevant": true
     },
