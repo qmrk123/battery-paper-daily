@@ -1,45 +1,44 @@
 {
-  "title": "최근 2주 논문 브리핑 (12/3–12/11)",
-  "range": "2026-12-03 ~ 2026-12-11",
-  "overall": "이번 2주간은 리튬·소듐 금속 음극 모두에서 솔베이션·배위 조절을 통한 무기물 위주 SEI 형성과 고체·준고체 전해질 설계가 지배적 흐름이었으며, 양극 분야에서는 Li-S 변환촉매의 자가재생 계면 공학과 층상산화물의 음이온·구조 안정화가 핵심 화두로 떠올랐다.",
+  "title": "최근 2주 논문 브리핑 (12/6–12/11)",
+  "range": "2026-12-06 ~ 2026-12-11",
+  "overall": "이번 2주는 리튬 금속 음극의 계면·전해질 설계가 압도적 비중을 차지하며 고체·젤·불소화 전해질과 인공 SEI 전략이 집중되었고, 양극 쪽에서는 Li-S 변환 촉매와 고전압 Ni-rich/LiCoO2 안정화가 두드러졌다. 소듐 금속 전지에서도 고전압 작동을 겨냥한 전해질·계면 공학이 꾸준히 보고되었다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "연구의 무게중심이 액체 전해질에서 고체·준고체 전해질과 인공 계면층 설계로 뚜렷이 이동했다. COF·초분자 유기케이지·MOF·결정질 Li-유기골격체 등 다양한 매트릭스에서 Li+ 이동수와 이온전도도 간 트레이드오프를 동시에 극복하려는 시도가 두드러지며, 고리형 에테르·술폰·젤 전해질에서는 HOMO/배위력 조절과 F/B/P 풍부 무기 SEI 유도로 고전압(4.5~4.66V)과 광역온도(-80~160°C) 양립을 노린다. 무음극·전고체 영역에서는 합금 중간층과 금속 interlayer의 전기물리적 특성을 통한 리튬 거동 제어, 계면 포집 리튬의 열역학-운동학적 분석이 장수명(수천 시간~5900사이클) 구동의 열쇠로 제시되었다.",
+      "text": "연구의 중심축은 '어떤 계면상(SEI)과 이온 수송 환경을 설계하느냐'로 수렴했다. 고체·젤·준고체 전해질(COF, 초분자 유기케이지, PVDF/LATP 복합, 폴리이미드@Ag, 이중 이온-다이폴 젤)에서 이온 이동수와 기계적 안정성·이온전도도 간 트레이드오프를 동시에 푸는 접근이 반복적으로 등장했고, 무음극 고체전지의 리튬 포집 열화를 열역학-운동학 관점에서 재구성한 리뷰도 나왔다. 전해질 분자 설계 측면에서는 고리형 에테르(TOP, MODX)의 HOMO·배위력 조절과 술폰계 광온도 전해질로 고전압·극저온 양립을 노린 사례가 많았다. 공통적으로 LiF/Li2O/Li3N이 풍부한 무기질 중심 SEI와 가넷(LLZTO)·MOF 분리막을 통한 균일 핵생성 유도가 장수명 확보의 핵심 기전으로 제시되었다.",
       "highlights": [
-        {"title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries", "url": "https://doi.org/10.1126/science.aei8355", "venue": "Science"},
-        {"title": "Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells", "url": "https://doi.org/10.1021/acsenergylett.6c01742", "venue": "ACS Energy Letters"},
-        {"title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c14500", "venue": "Journal of the American Chemical Society"}
+        {"title": "Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries", "url": "https://doi.org/10.1038/s41467-026-80312-2", "venue": "Nature Communications"},
+        {"title": "Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c18808", "venue": "Journal of the American Chemical Society"},
+        {"title": "Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries", "url": "https://doi.org/10.1039/d6ee07271b", "venue": "Energy & Environmental Science"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황 전지가 이 범주의 다수를 차지하며, 폴리설파이드 포집과 전환 촉매를 동시에 잡으려는 계면 공학이 지배적 흐름이다. BaTiO3/MXene 전자 비대칭, 동적 결합 전환, in-situ 생성 촉매(SnS), 키랄 MoS2의 CISS 효과, 이중 리간드 Ru 착물 등 작동 중 자가재생·트레이드오프 해소를 겨냥한 촉매자리 설계가 반복적으로 등장하며, 비불소계 단일용매로 광역 온도 적응성을 노린 전해질도 제시되었다. 이와 별개로 LiCoO2 표면재구성을 통한 고전압화, Li2CO3·Li2SO4의 음이온 산화환원 활성화, 유기 양극과 Li-N2 등 새로운 양극 화학을 분자·결함 설계 원리로 접근하는 시도가 다각도로 전개되었다.",
+      "text": "리튬-황 전지가 이 범주의 최대 테마로, 흡착-촉매 트레이드오프를 깨는 전략이 다양하게 제시되었다. 이중 리간드 Ru 착물, BaTiO3/MXene 계면 전자 비대칭, 동적 결합 전환(DPA-그래핀), 비불소계 단일용매 전해질, CNT 임계 얽힘 밀도 기반 자립 전극 등 촉매·전극·전해질 전 영역에 걸쳐 폴리설파이드 포집과 변환 반응속도를 동시에 끌어올리려는 흐름이 뚜렷했다. 이와 별개로 Cu 이온 주입을 통한 Li2CO3/Li2SO4의 가역 음이온 레독스, 고전압 LiCoO2의 화학-기계 응력 분리, 불화철 전환형 양극 등 새로운 양극 화학과 Li-O2 촉매 설계(Pt 스킨 변형 조절)도 보고되었다.",
       "highlights": [
         {"title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes", "url": "https://doi.org/10.1038/s41563-026-02818-w", "venue": "Nature Materials"},
-        {"title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C", "url": "https://doi.org/10.1002/adma.75981", "venue": "Advanced Materials"},
-        {"title": "A Surface‐Embedded Short‐Range‐Ordered Layer Enables High‐Voltage Cycling Stability of LiCoO 2 Cathodes", "url": "https://doi.org/10.1002/adfm.80085", "venue": "Advanced Functional Materials"}
-      ]
-    },
-    {
-      "topic": "na-metal",
-      "heading": "소듐 금속 음극",
-      "text": "고전압(4.5~5.7V)·광역온도 소듐 금속 전지를 겨냥한 전해질 설계가 중심으로, 음이온 풍부 솔베이션을 통해 무기물 위주 SEI를 형성하고 음극·양극 계면을 동시에 안정화하려는 공통 전략이 관찰된다. 젤·이오노젤·PEO·NASICON 등 준고체/고체 플랫폼 전반에서 수명(1400~2300시간)과 고로딩 파우치셀(260~345 Wh/kg) 실증을 함께 보고하는 경향이 강하며, 불소화 용매의 루이스산 매개 분해 억제나 중심대칭 공용매-탠덤 구조 같은 솔베이션 쉘 재설계가 돋보인다. 또한 무음극 소듐 전지의 재고 정량화와 최소 보고 표준 제안은 분야의 성능 비교 신뢰성 제고를 위한 방법론적 진전으로 주목된다.",
-      "highlights": [
-        {"title": "Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries", "url": "https://doi.org/10.1002/adma.76002", "venue": "Advanced Materials"},
-        {"title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards", "url": "https://doi.org/10.1039/d6ee05975a", "venue": "Energy & Environmental Science"},
-        {"title": "Molecular Engineering of Ionogel Electrolyte Toward Safe and High‐Voltage Quasi‐Solid‐State Sodium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80145", "venue": "Advanced Functional Materials"}
+        {"title": "Dual Ligands Break Sulfur Anchoring-Catalysis Trade-Off for Li–S Batteries under Extreme Conditions", "url": "https://doi.org/10.1021/acsnano.6c20826", "venue": "ACS Nano"},
+        {"title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode", "url": "https://doi.org/10.1021/jacs.6c17232", "venue": "Journal of the American Chemical Society"}
       ]
     },
     {
       "topic": "ncm",
       "heading": "NCM 양극",
-      "text": "NCM 양극 관련 연구는 원자 단위 모델링을 통한 전기-화학-역학 거동 해석과, 준고체 전해질 측면에서의 고전압 호환성 확보로 나뉘어 나타났다. 특히 폴리플루오로알칸 아크릴레이트 공중합 전해질은 4.3V NCM811과 4.9V 스피넬 양극 모두에서 저온 이온전도도와 사이클 안정성을 개선하며, NCM 양극의 실용적 고전압·저온 구동을 뒷받침한다.",
+      "text": "초고니켈 양극(NCM811~NCM92)의 화학-기계적 열화 억제가 공통 관심사로, 표면·격자·결정립계를 아우르는 다중 스케일 개질이 주를 이뤘다. W-P 옥소음이온 비정질 계면상, Mg/Mo 화학포텐셜 차 기반 이종 도핑, Zr/Y 공동도핑과 Co계 스피넬형 결정립계 결합 등 서로 다른 원소가 벌크·표면·입계에 분담 편재하도록 설계해 격자 산소를 안정화하고 미세균열·산소 방출을 줄이는 전략이 반복되었다. 4.5~4.8V 고전압 영역과 Ah급 파우치셀에서의 용량유지율 입증이 강조되었으며, 원자 단위 모델링으로 전기-화학-역학 거동을 해석하는 연구도 병행되었다.",
       "highlights": [
-        {"title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries", "url": "https://doi.org/10.1038/s41467-026-79864-0", "venue": "Nature Communications"},
-        {"title": "Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling", "url": "https://doi.org/10.1016/j.mattod.2026.103597", "venue": "Materials Today"}
+        {"title": "Synergistic Zr‐Y Doping and Co‐Mediated Grain Boundary Engineering for 4.8 V High‐Voltage NCM Cathodes", "url": "https://doi.org/10.1002/adfm.79736", "venue": "Advanced Functional Materials"},
+        {"title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries", "url": "https://doi.org/10.1021/acsnano.6c16943", "venue": "ACS Nano"}
+      ]
+    },
+    {
+      "topic": "na-metal",
+      "heading": "소듐 금속 음극",
+      "text": "고전압(4.5~5.7V급) 소듐 금속 전지를 겨냥한 전해질·계면 공학이 공통 방향으로, 음이온이 풍부한 솔베이션 구조와 무기질 위주의 얇고 치밀한 SEI 형성이 핵심 설계 원리로 제시되었다. 약배위 이온젤, 아크릴레이트 젤 고분자, CuF2 도핑 NASICON 고체전해질 등 매질은 다양했지만 Na 금속 음극과 고전압 양극 계면을 동시에 안정화하려는 목표는 일관되었다. 또한 음이온 수용체-FEC 간 비선택적 탈불소화 반응을 규명하고 붕소 중심을 차단하는 전자적 패시베이션 전략을 제시한 메커니즘 연구가 전해질 안정성 이해를 심화시켰다.",
+      "highlights": [
+        {"title": "Tuning Receptor Electrophilicity to Dictate Fluorinated Solvent Stability in Sodium Metal Battery Electrolytes", "url": "https://doi.org/10.1002/anie.7765324", "venue": "Angewandte Chemie International Edition"},
+        {"title": "Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.75923", "venue": "Advanced Materials"}
       ]
     }
   ]
