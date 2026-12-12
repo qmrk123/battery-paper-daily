@@ -182,7 +182,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.7765324",
+        "cached": "img/W7249997837.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.7765324"
+      },
       "summary_ko": "소듐금속전지 전해질에서 음이온 수용체(anion receptor)가 불소화 용매 FEC와 비선택적으로 반응해 루이스산 매개 탈불소화를 유발하는 메커니즘을 규명했다. TPFPB를 모델로 이 반응이 소듐 부식에 취약한 유기물 중심 계면을 형성함을 보이고, 붕소 중심을 배위 음이온으로 차단하는 전자적 패시베이션 전략으로 이를 해결했다.",
       "relevant": true
     },
@@ -240,7 +246,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80138",
+        "cached": "img/W7249494111.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80138"
+      },
       "summary_ko": "Au 나노입자와 TiO2 나노튜브를 결합한 플라즈몬 강화 광활성 캐소드로 광보조 리튬-황전지의 전하 분리와 폴리설파이드 전환 반응을 촉진하는 연구이다. 빛 조사 시 Ti3+ 활성점 형성과 계면 트랩 상태 감소로 전자 전달이 개선되며, 황이 전극 전체에 균일하게 분포함을 TOF-SIMS로 확인했다.",
       "relevant": true
     },
@@ -303,7 +315,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80168",
+        "cached": "img/W7249532301.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80168"
+      },
       "summary_ko": "고전압 리튬금속전지를 위해 기존 DOL 대신 산소 비율이 높은 고리형 에테르 단량체 TOP를 이용한 제자리 중합 전해질을 개발했다. 리튬염에 의해 서서히 개환중합이 진행되어 공정이 단순화되며, 높은 이온전도도와 산화 안정성, 향상된 리튬 이동수를 확보해 다양한 고전압 캐소드와 호환됨을 보였다.",
       "relevant": true
     },
@@ -426,7 +444,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71912",
+        "cached": "img/W7249735967.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71912"
+      },
       "summary_ko": "O3형 층상 소듐이온전지 캐소드(NaNi0.33Mn0.33Fe0.33O2)에 Zn을 이성원소로 도입하여 저전압에서도 가역적인 상전이와 깊은 양이온·음이온 레독스를 동시에 구현했다. Zn이 Na층과 전이금속층 사이를 왕복하며 구조를 안정화시켜, 완전 충전 파우치셀에서 열적 안정성도 향상되었다.",
       "relevant": true
     },
@@ -487,7 +511,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80143",
+        "cached": "img/W7249771787.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80143"
+      },
       "summary_ko": "고체 소듐금속전지에서 Na 도금/탈리 시 발생하는 계면 접촉 손실과 덴드라이트 문제를 해결하기 위해 CuF2로 도핑된 격자 변형 NASICON(NZSP) 전해질과 계면층 간의 화학결합 전략을 제안했다. P2형 층상 캐소드(Na0.73Ni0.22Fe0.22Mn0.43O2)를 적용한 완전셀은 고율에서도 우수한 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -517,7 +547,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71930",
+        "cached": "img/W7249390103.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71930"
+      },
       "summary_ko": "가소화 고분자 전해질에서 숙신오니트릴(SN)의 분해를 줄이기 위해 아크릴아마이드 측쇄기와 니트릴 간의 수소결합 상호작용을 이용한 전략을 제시했다. 이를 통해 얇고 무기물이 풍부한 SEI를 형성하여 Li 금속 계면 안정성과 쿨롱 효율을 크게 향상시켰다.",
       "relevant": true
     },
@@ -575,7 +611,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-11",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76041",
+        "cached": "img/W7249464079.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76041"
+      },
       "summary_ko": "탄소나노튜브(CNT) 종횡비에 따른 임계 얽힘 밀도가 자립형(freestanding) 리튬-황전지 전극 형성의 보편적 기하학적 기준임을 규명했다. 이 기준을 이용해 바인더 없는 자립형 황 캐소드를 제작하여 높은 황 활용률과 율속 성능을 달성했다.",
       "relevant": true
     },
