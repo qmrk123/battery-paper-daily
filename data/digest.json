@@ -1,32 +1,32 @@
 {
   "title": "최근 2주 논문 브리핑 (12/6–12/11)",
   "range": "2026-12-06 ~ 2026-12-11",
-  "overall": "이번 2주는 리튬 금속 음극의 계면·전해질 설계가 압도적 비중을 차지하며 고체·젤·불소화 전해질과 인공 SEI 전략이 집중되었고, 양극 쪽에서는 Li-S 변환 촉매와 고전압 Ni-rich/LiCoO2 안정화가 두드러졌다. 소듐 금속 전지에서도 고전압 작동을 겨냥한 전해질·계면 공학이 꾸준히 보고되었다.",
+  "overall": "이번 2주간 연구는 리튬·소듐 금속 음극의 계면/SEI 설계와 고체·젤 전해질 공학에 크게 집중되었으며, 양극 측에서는 고니켈 NCM의 표면·결정립계 안정화와 Li-S 전지의 흡착-촉매 트레이드오프 극복이 두드러졌다. 전반적으로 계면 화학 조절과 이온 수송·기계적 안정성의 동시 최적화를 통한 고전압·광온도 구동이 공통 지향점으로 나타난다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "연구의 중심축은 '어떤 계면상(SEI)과 이온 수송 환경을 설계하느냐'로 수렴했다. 고체·젤·준고체 전해질(COF, 초분자 유기케이지, PVDF/LATP 복합, 폴리이미드@Ag, 이중 이온-다이폴 젤)에서 이온 이동수와 기계적 안정성·이온전도도 간 트레이드오프를 동시에 푸는 접근이 반복적으로 등장했고, 무음극 고체전지의 리튬 포집 열화를 열역학-운동학 관점에서 재구성한 리뷰도 나왔다. 전해질 분자 설계 측면에서는 고리형 에테르(TOP, MODX)의 HOMO·배위력 조절과 술폰계 광온도 전해질로 고전압·극저온 양립을 노린 사례가 많았다. 공통적으로 LiF/Li2O/Li3N이 풍부한 무기질 중심 SEI와 가넷(LLZTO)·MOF 분리막을 통한 균일 핵생성 유도가 장수명 확보의 핵심 기전으로 제시되었다.",
+      "text": "리튬 금속 음극 연구는 SEI 조성 제어와 전해질 설계가 핵심 축을 이루었다. 불소화 MOF·실록산·고리형 에테르(MODX, TOP)와 술폰계 전해질을 통해 LiF/Li2O/Li3N이 풍부한 무기질 계면을 유도하고 고전압 산화 안정성과 넓은 온도범위(-80~160°C) 구동을 확보하려는 시도가 다수 보고되었다. 고체·준고체 쪽에서는 COF·초분자 케이지·금속 interlayer·Li-Ag 합금 계면 등으로 이온 이동수와 전도도의 트레이드오프를 완화하고 덴드라이트를 억제했으며, 무음극 고체전지의 비가역 Li 포집 같은 열화 기구를 재해석하는 리뷰도 등장했다. 전반적으로 Ah급 파우치셀과 수천 시간 대칭셀 수명 등 실용 지표를 함께 제시하는 경향이 강화되었다.",
       "highlights": [
         {"title": "Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries", "url": "https://doi.org/10.1038/s41467-026-80312-2", "venue": "Nature Communications"},
-        {"title": "Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c18808", "venue": "Journal of the American Chemical Society"},
-        {"title": "Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries", "url": "https://doi.org/10.1039/d6ee07271b", "venue": "Energy & Environmental Science"}
+        {"title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c14500", "venue": "Journal of the American Chemical Society"},
+        {"title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries", "url": "https://doi.org/10.1002/aenm.71921", "venue": "Advanced Energy Materials"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황 전지가 이 범주의 최대 테마로, 흡착-촉매 트레이드오프를 깨는 전략이 다양하게 제시되었다. 이중 리간드 Ru 착물, BaTiO3/MXene 계면 전자 비대칭, 동적 결합 전환(DPA-그래핀), 비불소계 단일용매 전해질, CNT 임계 얽힘 밀도 기반 자립 전극 등 촉매·전극·전해질 전 영역에 걸쳐 폴리설파이드 포집과 변환 반응속도를 동시에 끌어올리려는 흐름이 뚜렷했다. 이와 별개로 Cu 이온 주입을 통한 Li2CO3/Li2SO4의 가역 음이온 레독스, 고전압 LiCoO2의 화학-기계 응력 분리, 불화철 전환형 양극 등 새로운 양극 화학과 Li-O2 촉매 설계(Pt 스킨 변형 조절)도 보고되었다.",
+      "text": "기타 양극 분야는 리튬-황 전지가 대부분을 차지하며, 폴리설파이드 고정과 촉매 전환 사이의 트레이드오프 해소가 공통 과제로 다뤄졌다. 이중 리간드 Ru 착물, BaTiO3/MXene 계면 전자 비대칭, 동적 결합 전환 유기복합체, 플라즈몬 광활성 캐소드 등 다양한 촉매·계면 전략과 더불어, CNT 임계 얽힘 밀도 기반 자립형 전극, 비불소계 단일용매 전해질을 통한 광온도 구동이 제시되었다. Li-O2용 Pt-스킨 촉매, 전환형 불화철 양극, Cu 이온 주입을 통한 Li2CO3/Li2SO4 음이온 레독스, n형 유기 양극 등 새로운 활물질·반응 기구 탐색도 폭넓게 나타났다.",
       "highlights": [
         {"title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes", "url": "https://doi.org/10.1038/s41563-026-02818-w", "venue": "Nature Materials"},
-        {"title": "Dual Ligands Break Sulfur Anchoring-Catalysis Trade-Off for Li–S Batteries under Extreme Conditions", "url": "https://doi.org/10.1021/acsnano.6c20826", "venue": "ACS Nano"},
-        {"title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode", "url": "https://doi.org/10.1021/jacs.6c17232", "venue": "Journal of the American Chemical Society"}
+        {"title": "Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries", "url": "https://doi.org/10.1002/adma.76041", "venue": "Advanced Materials"},
+        {"title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C", "url": "https://doi.org/10.1002/adma.75981", "venue": "Advanced Materials"}
       ]
     },
     {
       "topic": "ncm",
       "heading": "NCM 양극",
-      "text": "초고니켈 양극(NCM811~NCM92)의 화학-기계적 열화 억제가 공통 관심사로, 표면·격자·결정립계를 아우르는 다중 스케일 개질이 주를 이뤘다. W-P 옥소음이온 비정질 계면상, Mg/Mo 화학포텐셜 차 기반 이종 도핑, Zr/Y 공동도핑과 Co계 스피넬형 결정립계 결합 등 서로 다른 원소가 벌크·표면·입계에 분담 편재하도록 설계해 격자 산소를 안정화하고 미세균열·산소 방출을 줄이는 전략이 반복되었다. 4.5~4.8V 고전압 영역과 Ah급 파우치셀에서의 용량유지율 입증이 강조되었으며, 원자 단위 모델링으로 전기-화학-역학 거동을 해석하는 연구도 병행되었다.",
+      "text": "고니켈 NCM 연구는 표면·결정립계 개질을 통한 화학-기계적 열화 억제에 집중되었다. W-P 옥소음이온 비정질 계면상, Mg/Mo 동시 도핑에 의한 표면 재구성과 격자 고정, Zr/Y 공동도핑과 Co계 스피넬형 결정립계 영역 결합 등으로 격자 산소 안정화와 미세균열·전이금속 용출 억제를 달성했다. 그 결과 4.5~4.8V 고전압에서도 반셀·파우치셀 수준의 높은 용량유지율이 보고되었으며, 원자 단위 모델링을 통한 전기-화학-역학 거동 해석도 병행되었다.",
       "highlights": [
         {"title": "Synergistic Zr‐Y Doping and Co‐Mediated Grain Boundary Engineering for 4.8 V High‐Voltage NCM Cathodes", "url": "https://doi.org/10.1002/adfm.79736", "venue": "Advanced Functional Materials"},
         {"title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries", "url": "https://doi.org/10.1021/acsnano.6c16943", "venue": "ACS Nano"}
@@ -35,10 +35,11 @@
     {
       "topic": "na-metal",
       "heading": "소듐 금속 음극",
-      "text": "고전압(4.5~5.7V급) 소듐 금속 전지를 겨냥한 전해질·계면 공학이 공통 방향으로, 음이온이 풍부한 솔베이션 구조와 무기질 위주의 얇고 치밀한 SEI 형성이 핵심 설계 원리로 제시되었다. 약배위 이온젤, 아크릴레이트 젤 고분자, CuF2 도핑 NASICON 고체전해질 등 매질은 다양했지만 Na 금속 음극과 고전압 양극 계면을 동시에 안정화하려는 목표는 일관되었다. 또한 음이온 수용체-FEC 간 비선택적 탈불소화 반응을 규명하고 붕소 중심을 차단하는 전자적 패시베이션 전략을 제시한 메커니즘 연구가 전해질 안정성 이해를 심화시켰다.",
+      "text": "소듐 금속 음극은 고전압·안전성 확보를 위한 전해질 및 계면 설계가 중심을 이루었다. 아크릴레이트 젤 고분자, 약배위 이온성액체 아이오노젤 등으로 음이온이 풍부한 솔베이션 구조와 무기질 위주의 치밀한 양쪽 계면을 형성해 4.5~4.7V 고전압 완전셀 구동과 2000시간 이상의 Na 도금/탈리 안정성을 달성했다. 또한 불소화 용매(FEC)와 음이온 수용체의 비선택적 반응에 의한 탈불소화 열화 기구를 규명하고 전자적 패시베이션으로 이를 억제하는 등, 소듐 특유의 계면 부식 화학에 대한 이해가 심화되었다.",
       "highlights": [
-        {"title": "Tuning Receptor Electrophilicity to Dictate Fluorinated Solvent Stability in Sodium Metal Battery Electrolytes", "url": "https://doi.org/10.1002/anie.7765324", "venue": "Angewandte Chemie International Edition"},
-        {"title": "Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.75923", "venue": "Advanced Materials"}
+        {"title": "Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.75923", "venue": "Advanced Materials"},
+        {"title": "Molecular Engineering of Ionogel Electrolyte Toward Safe and High‐Voltage Quasi‐Solid‐State Sodium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80145", "venue": "Advanced Functional Materials"},
+        {"title": "Tuning Receptor Electrophilicity to Dictate Fluorinated Solvent Stability in Sodium Metal Battery Electrolytes", "url": "https://doi.org/10.1002/anie.7765324", "venue": "Angewandte Chemie International Edition"}
       ]
     }
   ]

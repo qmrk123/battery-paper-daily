@@ -1,6 +1,6 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-12T10:56:47+00:00",
+  "generated_at": "2026-12-13T09:01:53+00:00",
   "count": 181,
   "papers": [
     {
@@ -319,7 +319,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80312-2/MediaObjects/41467_2026_80312_Fig1_HTML.png",
+        "cached": "img/W7250271330.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80312-2"
+      },
       "summary_ko": "기존 Li21Si5 합금 음극 호스트는 Li와 접촉 시 완전 리튬화되어 리튬친화성 사이트 밀도가 제한되는 한계가 있음을 밝히고, 이를 극복하기 위해 이종원소 치환으로 Li12Mg3Si4 삼원 프레임워크를 설계했다. 이 구조는 두 개 Li의 협동 확산을 가능하게 하여 Li21Si5보다 30배 높은 겉보기 확산도를 보였다. 3차원 Li 금속 음극은 10 mA/cm²에서 1400시간 안정적으로 작동했고, NCM811 양극과의 1.25Ah 파우치셀은 410 Wh/kg의 비에너지로 200회 이상 작동했다.",
       "relevant": true
     },
