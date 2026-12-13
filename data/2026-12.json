@@ -29,7 +29,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80177",
+        "cached": "img/W7250392565.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80177"
+      },
       "summary_ko": "W과 P 옥소음이온이 결합된 비정질 LixWO4–LyPO4 계면상을 NCM811(LiNi0.8Co0.1Mn0.1O2) 표면에 형성하여 격자 산소를 안정화하고 Li+ 수송을 촉진했다. 결과적으로 미세균열과 전이금속 용출이 억제되어 100회 사이클 후 94.1% 용량유지율과 5C에서 157.9 mAh/g의 성능을 달성했다. In situ XRD와 DFT 분석으로 산소 전자구조 조절을 통한 반응경로 균일화를 확인했다.",
       "relevant": true
     },
@@ -58,7 +64,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80231",
+        "cached": "img/W7250411783.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80231"
+      },
       "summary_ko": "가넷형 고체전해질(LLZTO) 표면에 FTO를 스퍼터링 후 용융 Li 처리로 깊이에 따라 LiF/Li2O/LixSn이 구배를 이루는 이종 계면상을 형성하여 Li 금속의 플레이팅/스트리핑 거동을 열역학적 계면에너지 차이로 조절했다. DFT 계산상 Li17Sn4가 가장 낮은 Li 계면에너지를 가져 Li 핵생성과 측면 성장을 유도함을 확인했다. 대칭셀에서 50°C, 0.2 mA/cm²로 10,000시간 이상 안정적으로 작동했다.",
       "relevant": true
     },
@@ -205,7 +217,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80187",
+        "cached": "img/W7250393242.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80187"
+      },
       "summary_ko": "Li-O2 전지에서 절연성 방전산물 Li2O2로 인한 분극과 사이클 저하 문제를 해결하기 위해 촉매 설계와 중간체 흡착 조절의 관계를 다룬 리뷰 논문이다. 촉매 설계 전략을 전자구조 공학과 공간구조 공학으로 분류하여 각각의 중간체 흡착 조절 메커니즘을 정리했다. 두 접근법의 시너지적 결합을 통한 촉매 설계 방향을 제시했다.",
       "relevant": true
     },
@@ -265,7 +283,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79736",
+        "cached": "img/W7250346840.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79736"
+      },
       "summary_ko": "초고니켈 NCM92(LiNi0.92Co0.05Mn0.03O2)에 미량 Zr/Y 공동도핑과 나노스케일 Co계 스피넬형 결정립계 영역을 결합한 이중 개질 전략을 제시했다. Zr/Y는 층상 격자를 확장하여 금속-산소 결합을 강화하고, Co계 결정립계 영역은 1차입자 간 접촉을 보강하여 산소 방출을 줄였다. 4.8V 고전압에서 100회 후 93.6% 용량유지율(기존 61.4%)을, 3.2Ah 파우치셀에서는 92.2%를 달성했다.",
       "relevant": true
     },
@@ -448,7 +472,13 @@
       "journal_id": "S4210200754",
       "journal_metric": 2.14,
       "first_seen": "2026-12-12",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/ange-26-24163",
+        "cached": "img/W7250219444.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie - https://doi.org/10.1002/ange-26-24163"
+      },
       "summary_ko": "PVDF/LATP 복합 고체전해질의 계면 상용성을 높이기 위해 불소화 고리형 실록산(TFSO)을 분자 매개체로 도입하는 전략을 제시했다. TFSO는 LATP 표면과 PVDF 양쪽에 상호작용하여 LiF/Si-O 함유 계면상을 형성하고 Li+ 수송과 국부 분극 불균일, 불균일 Li 증착 문제를 개선했다. 이 전해질은 Li+ 이전수 0.60을 보였고 Li||Li 대칭셀에서 1400시간 이상, Li||NCM811 전셀에서 300회 후 81.9%의 용량유지율을 달성했다.",
       "relevant": true
     },
