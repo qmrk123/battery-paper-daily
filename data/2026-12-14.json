@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:26:45+00:00",
+  "count": 8,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee07597e",
+      "source": "crossref",
+      "title": "Coordination reconstruction-driven spatial rearrangement of Li+ enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
+      "url": "https://doi.org/10.1039/d6ee07597e",
+      "published": "2026-12-14",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee07597e",
+      "authors": [
+        "Yuchen Wang",
+        "Xinpeng Han",
+        "Keyan Li",
+        "Jiaxin Wei",
+        "Wantao Meng",
+        "Zhi Wang"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Strong Li+-solvent coordination limits ion transport in poly(vinylidene fluoride) (PVDF)-based solid electrolytes. Existing strategies primarily tailor residual-solvent coordination to increase anion participation, while the spatial organization of near-neighbor Li+ remains...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "PVDF 기반 고체 전해질에서 강한 Li+-용매 배위가 이온 수송을 제한하는 문제를 해결하기 위해, 근접 Li+ 이온의 공간적 재배열을 유도하는 배위 재구성 전략을 제시했다. 음이온 참여를 늘리는 기존 접근과 달리 근접 Li+의 공간 배치를 조절함으로써 고전압 리튬 금속 전지의 수명을 향상시켰다.",
+      "relevant": true
+    },
+    {
+      "id": "W7251457665",
+      "source": "openalex",
+      "title": "Role of orthopyroxene in evaluating carbonate melt in the oceanic asthenosphere",
+      "url": "https://doi.org/10.1038/s41467-026-80560-2",
+      "published": "2026-12-13",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80560-2",
+      "authors": [
+        "Ziming Hu",
+        "Haiying Hu",
+        "Lidong Dai",
+        "Shun‐ichiro Karato",
+        "Yuan Li",
+        "Yu He"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Carbonate melts have been proposed as a plausible origin for high conductivity anomalies in the oceanic asthenosphere. However, previous estimates of carbonate melt fractions from electrical conductivity were largely based on simplified olivine–carbonate melt models without considering orthopyroxene (Opx). Here we experimentally measured the electrical conductivity of olivine–carbonate melt and olivine–Opx–carbonate melt systems under asthenospheric temperature–pressure conditions. Our results show that the presence of Opx significantly reduces the electrical conductivity of carbonate melt–bearing systems. Consequently, a carbonate melt fraction range of ~ 0.41–0.59 vol%, higher than previous results of ~ 0.10–0.30 vol%, is estimated to explain the anomalously high conductivity of ~ 10 –1 S/m observed at depths < 120 km in the oceanic asthenosphere. At greater depths (~150–250 km), the moderate conductivity of ~ 10 –1.5 S/m can be explained by ~ 0.10–0.14 vol% carbonate melt, broadly consistent with independent petrological and geochemical constraints.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80560-2_reference.pdf",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-14",
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80560-2/MediaObjects/41467_2026_80560_Fig1_HTML.png",
+        "cached": "img/W7251457665.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80560-2"
+      },
+      "summary_ko": "해양 연약권에서 관찰되는 높은 전기전도도 이상을 설명하기 위해 감람석-사방휘석(Opx)-탄산염 용융체 시스템의 전기전도도를 실험적으로 측정했다. Opx의 존재가 탄산염 용융체의 전도도를 크게 낮추는 것으로 나타나, 기존 추정보다 높은 탄산염 용융 분율(~0.41-0.59 vol%)이 필요함을 제시했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7251161353",
+      "source": "openalex",
+      "title": "Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+      "url": "https://doi.org/10.1021/jacs.6c16673",
+      "published": "2026-12-13",
+      "topics": [
+        "li-metal",
+        "ncm"
+      ],
+      "doi": "10.1021/jacs.6c16673",
+      "authors": [
+        "Seon Yeong Cho",
+        "Donguk Shin",
+        "Taegyu Jang",
+        "안유하",
+        "Chang Yun Son",
+        "Hye Ryung Byon"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "The solid–electrolyte interphase (SEI) in lithium (Li) metal batteries is closely tied to the Li+ solvation shell, yet solvation structures are commonly treated as static ensembles, and diluents in localized high-concentration electrolytes (LHCEs) are assumed to be noncoordinating additives that remain outside the Li+ solvation shell. Here, we report an electrolyte in which neither assumption holds. In a fluorinated ether electrolyte, bis(2,2,2-trifluoroethyl) ether (BTFE), an archetypal diluent, enters the Li+ primary solvation shell as a weakly bound and rapidly exchanging ligand, likely serving as a structurally noninnocent coordination. This coordination strengthens Li+–FSI– pairing while keeping the shell labile: ion aggregates continuously assemble and dissociate instead of forming stagnant networks, unlike the segregated, long-lived aggregates of a diluent-based LHCE. First-principles-parametrized polarizable molecular dynamics simulations, benchmarked against species-resolved transport measurements and extended to electrified interfaces under applied bias, show that this labile, anion-enriched environment persists inside the electric double layer and sustains FSI– delivery to the electrode. Extensive anion reduction follows on Li metal, generating thin and dense interphases on both the Li anode and the LiNi0.8Co0.1Mn0.1O2 cathode, suppressing inactive Li and enabling stable cycling in pouch cells (97.86% capacity retention over 100 cycles). Ligand lability therefore emerges, alongside solvation structure, as a determinant of interphase chemistry and as a practical criterion for cosolvent selection.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "리튬 금속 전지의 SEI 형성에서 희석제로 알려진 BTFE가 실제로는 Li+ 1차 용매화 셸에 약하게 결합하며 빠르게 교환되는 리간드로 작용함을 규명했다. 이 배위는 Li+-FSI- 쌍 형성을 강화하면서도 셸의 유동성을 유지해, Li 금속 및 NCM811 양극 표면에 얇고 치밀한 계면을 형성시킨다. 그 결과 파우치셀에서 100사이클 후 97.86%의 높은 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7250865719",
+      "source": "openalex",
+      "title": "Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries",
+      "url": "https://doi.org/10.1038/s41467-026-80963-1",
+      "published": "2026-12-13",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80963-1",
+      "authors": [
+        "Bing Liu",
+        "Huaxia Deng",
+        "Nana Wang",
+        "Kang Wang",
+        "Xin M. Liang",
+        "Huakun Liu"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "The global shipments of liquid-state electrolytes have continued to increase and exhibit an accelerating growth rate. Therefore, it is essential and crucial to develop alternative safe electrolytes that can be compatible with the existing liquid-state electrolyte production lines. Here we show a phase-transition electrolyte which dynamically adapts its mechanical properties under impact. The impact tests demonstrate that the proposed electrolyte exhibits the lowest voltage drop and minimal temperature rise compared with liquid and solid-state electrolytes at an initial bullet velocity of 252.72 km/h. Owing to its reversible properties, the pouch cell maintains stable operation upon impact and displays nearly no capacity decline, whereas the cell with a liquid-state electrolyte fails and loses its capacity completely. Furthermore, the proposed electrolyte presents negligible degradation in capacity and coulombic efficiency relative to a conventional liquid-state electrolyte, and sustains over 5000 cycles at 5 C with 100% depth of charge and discharge. This design, potentially compatible with existing liquid-state electrolyte manufacturing lines, offers a practical, scalable route to solid-state-level safety for liquid-based batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80963-1_reference.pdf",
+      "license": "cc-by",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-14",
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80963-1/MediaObjects/41467_2026_80963_Fig1_HTML.png",
+        "cached": "img/W7250865719.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80963-1"
+      },
+      "summary_ko": "충격 시 기계적 특성이 동적으로 변화하는 상변이 전해질을 개발하여 액체 전해질 기반 전지의 안전성을 향상시켰다. 252.72 km/h의 충돌 속도에서도 전압 강하와 온도 상승이 최소화되었으며, 5C에서 5000사이클 이상 안정적으로 구동되어 기존 액체 전해질 생산라인과 호환 가능한 고안전성 대안을 제시했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7250712098",
+      "source": "openalex",
+      "title": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
+      "url": "https://doi.org/10.1002/aenm.71950",
+      "published": "2026-12-11",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/aenm.71950",
+      "authors": [
+        "Chao He",
+        "Wenxiu He",
+        "Fanyan Zeng",
+        "Zijun Xiao",
+        "Lujia Zhang",
+        "Meilan Xie"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "To tackle the shuttle effect and sluggish conversion kinetics of lithium polysulfides (LiPSs) in lithium‐sulfur batteries, we propose a crystal‐facet‐induced spin rearrangement strategy using an iron‐based oxide heterojunction embedded in N‐doped hollow carbon spheres (Fe 3 O 4 /Co 3 O 4 @NC) as a functional separator. The Fe 3 O 4 (400)/Co 3 O 4 (400) facet pair creates a pronounced work function difference and drives directional electron transfer from Fe to Co, establishing a built‐in electric field. This charge reconstruction moderates the high‐spin state of Fe octahedral (Oh) sites and induces a low‐to‐high spin transition at Co(Oh) sites, forming spin‐matched Fe‐Co dual active centers. Such spin rearrangement lowers the barriers for Li 2 S 2 decomposition, Li 2 S dissociation, and Li + diffusion, thus accelerating solid‐liquid‐solid bidirectional conversion. The heterointerface combines moderate LiPS adsorption at Fe sites with spin‐regulated catalysis at Co sites, helping optimize adsorption, catalysis, and desorption. The modified separator delivers a high capacity of 753 mAh g −1 at 5C, and retains only 0.023% decay per cycle over 1000 cycles, while achieving 4.9 mAh cm −2 areal capacity under high sulfur loading and lean electrolyte. This work provides insight into how crystal‐facet induction and spin regulation at heterojunctions catalyze bidirectional LiPS conversion and offers guidance for advanced separator design.",
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71950",
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "리튬-황 전지의 셔틀 효과와 느린 전환 반응속도를 해결하기 위해 Fe3O4/Co3O4 이종접합을 N-도핑 중공 탄소구에 결합한 분리막을 제안했다. 결정면 유도 스핀 재배열을 통해 Fe-Co 이중 활성점을 형성하여 다황화리튬의 흡착·촉매·탈착을 최적화했다. 그 결과 5C에서 753 mAh g-1의 높은 용량과 1000사이클 동안 사이클당 0.023%의 낮은 용량 감쇠율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7250722464",
+      "source": "openalex",
+      "title": "A Two‐Stage Graphene Oxide Composite Membrane System for Recycling Lithium From Spent Lithium Iron Phosphate",
+      "url": "https://doi.org/10.1002/adfm.79729",
+      "published": "2026-12-11",
+      "topics": [],
+      "doi": "10.1002/adfm.79729",
+      "authors": [
+        "Juncheng Wang",
+        "Kou Yang",
+        "Yanju Luan",
+        "Xueli Bi",
+        "曹阳飞",
+        "Tiefeng Liu"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "The exponential consumption growth of lithium iron phosphate (LiFePO 4, LFP) in the lithium‐ion batteries (LIBs) industry necessitates sustainable lithium recovery from spent LFP. In this work, a graphene oxide/sodium alginate (GO/SA) composite membrane and a graphene oxide/calcium alginate (GO/CA) membrane are developed to enable selective Li + separation. Upon Ca 2+ stimulation, the GO/SA and GO/CA membranes are drastically different in nanochannel geometry, mechanical robustness, and interfacial chemistry, leading to contrasting separation behaviors. Specifically, the GO/SA membrane allows fast Li + permeation and efficient Fe 3+ retention, whereas the transformed GO/CA membrane permits Fe 3+ passage but blocks Li +. Mechanistic studies reveal that ion selectivity is governed collectively by fixed charge, hydration energy, and nanoconfinement effects. To achieve high‐performance selective Li + /Fe 3+ separation, a two‐stage system comprising the first stage of the GO/SA membrane and the second stage of the GO/CA membrane is developed. An outstanding Li + /Fe 3+ selectivity of up to 425 (sample 2) could be achieved in real LFP leachate supplied from multiple new energy companies, significantly surpassing commercial benchmark membranes. The proposed graphene‐based membrane system offers a tunable strategy for selective lithium extraction from lithium‐bearing leachates, supporting the development of a closed‐loop economy for LFP‐based LIBs.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "폐 리튬인산철(LFP) 침출액에서 Li+를 선택적으로 분리하기 위해 산화그래핀 기반 2단계 복합막 시스템을 개발했다. GO/알긴산나트륨(SA) 막과 Ca2+로 변환된 GO/알긴산칼슘(CA) 막을 조합해 Li+는 투과시키고 Fe3+는 차단함으로써 상용 막 대비 우수한 Li+/Fe3+ 선택도(최대 425)를 달성했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7250712251",
+      "source": "openalex",
+      "title": "Radial Acceptor-Donor Configuration in Li+-Solvation Shell to Influence Interphase Construction and Li+-Transfer in Lithium-Ion Batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105711",
+      "published": "2026-12-01",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105711",
+      "authors": [
+        "Po‐Wei Huang",
+        "Yu-Chang Lin",
+        "Che-Yang Yen",
+        "Van‐Can Nguyen",
+        "Wei‐Tsung Chuang",
+        "Chia‐Wei Tsai"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "리튬이온전지에서 Li+ 용매화 셸 내 방사형 수용체-공여체 배치가 계면 형성과 Li+ 전달에 미치는 영향을 다룬 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
+      "id": "W7250728613",
+      "source": "openalex",
+      "title": "Quantity–Structure Synergy Strategy: A Versatile Electrolyte Design Paradigm for Stable Sodium Metal Batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105730",
+      "published": "2026-12-01",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1016/j.ensm.2026.105730",
+      "authors": [
+        "Yuan Qin",
+        "Wei Li",
+        "Fei Wang",
+        "Xing Chen",
+        "Zhibin Lin",
+        "Tao Fu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-14",
+      "image": null,
+      "summary_ko": "소듐 금속 전지의 안정성을 높이기 위해 첨가제의 양과 구조적 요소를 함께 고려하는 전해질 설계 전략을 제안한 것으로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    }
+  ]
+}
