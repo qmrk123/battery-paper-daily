@@ -334,7 +334,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-14",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71950",
+        "cached": "img/W7250712098.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71950"
+      },
       "summary_ko": "리튬-황 전지의 셔틀 효과와 느린 전환 반응속도를 해결하기 위해 Fe3O4/Co3O4 이종접합을 N-도핑 중공 탄소구에 결합한 분리막을 제안했다. 결정면 유도 스핀 재배열을 통해 Fe-Co 이중 활성점을 형성하여 다황화리튬의 흡착·촉매·탈착을 최적화했다. 그 결과 5C에서 753 mAh g-1의 높은 용량과 1000사이클 동안 사이클당 0.023%의 낮은 용량 감쇠율을 달성했다.",
       "relevant": true
     },
