@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T15:21:08+00:00",
+  "count": 16,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee08371d",
+      "source": "crossref",
+      "title": "Solvation-to-Interface Observables for Sodium Metal Reversibility",
+      "url": "https://doi.org/10.1039/d6ee08371d",
+      "published": "2026-12-15",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1039/d6ee08371d",
+      "authors": [
+        "Srija Ghosh",
+        "Md. Arif Faisal",
+        "Dhananjay Gupta",
+        "Ashutosh Rana",
+        "Animesh Khaund",
+        "Ritesh Kumar"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Anode-free sodium (Na) metal batteries offer a pathway to high-energy-density storage by eliminating excess Na from the cell architecture. Although ether-based electrolytes are widely reported to outperform carbonate systems, the...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 소듐 금속전지에서 에테르계 전해질이 카보네이트계보다 가역성이 우수한 것으로 알려져 있으나, 그 근본 원인을 용매화 구조에서 계면 형성까지 연속적인 관측 지표(solvation-to-interface observables)로 분석했다. 이를 통해 소듐 금속의 가역적 석출/용해 거동에 영향을 미치는 핵심 요인을 규명한다.",
+      "relevant": true
+    },
+    {
+      "id": "crossref:10.1039/d6ee06572d",
+      "source": "crossref",
+      "title": "Positive-to-negative electrode cross-talk in lithium-ion batteries",
+      "url": "https://doi.org/10.1039/d6ee06572d",
+      "published": "2026-12-15",
+      "topics": [],
+      "doi": "10.1039/d6ee06572d",
+      "authors": [
+        "Bernardine L. D. Rinkel",
+        "Bryan D. McCloskey"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Preventing interfacial electrode-electrolyte reactivity is essential for extending the lifetime of lithium-ion batteries. While parasitic reactions at the graphite electrode are the primary source for loss of cyclable lithium inventory,...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "리튬이온전지에서 양극-음극 간 계면 부반응에 의한 상호 간섭(cross-talk) 현상을 분석했다. 흑연 음극의 기생 반응이 가용 리튬 손실의 주요 원인으로 알려져 있지만, 이 연구는 양극과 음극 사이 양방향 상호작용 경로에 초점을 맞춘다.",
+      "relevant": false
+    },
+    {
+      "id": "crossref:10.1039/d6ee05142a",
+      "source": "crossref",
+      "title": "Crystalline water retention enables ultra-stable cycling of Prussian blue cathodes in NaPF6 -based electrolytes",
+      "url": "https://doi.org/10.1039/d6ee05142a",
+      "published": "2026-12-15",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1039/d6ee05142a",
+      "authors": [
+        "Jing Ning",
+        "Yunmao Wang",
+        "Xin He",
+        "Ting Zhang",
+        "Zidong Zhang",
+        "Tianqi Wang"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Crystalline-water-containing Prussian blue analogues (PBAs) are among the most promising cathodes for practical sodium-ion batteries because of their low cost and scalable manufacturing. However, their compatibility with commercially viable NaPF6...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "결정수를 포함한 프러시안 블루 유사체(PBA)는 저비용·확장성 덕분에 유망한 소듐이온전지 양극 소재이지만, 상용 NaPF6 전해질과의 호환성이 문제였다. 결정수를 유지시키는 전략을 통해 PBA 양극의 초장기 안정적 사이클 특성을 구현했다.",
+      "relevant": true
+    },
+    {
+      "id": "crossref:10.1039/d6ee05706c",
+      "source": "crossref",
+      "title": "Coordinating Solvation-to-Deposition Kinetics through Molecular Asymmetry and Interphase Engineering for Lithium-Metal Pouch Cells at −40°C",
+      "url": "https://doi.org/10.1039/d6ee05706c",
+      "published": "2026-12-15",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee05706c",
+      "authors": [
+        "Xiao Zhang",
+        "Zhe Chen",
+        "Hailong Wan",
+        "Baokang Zhang",
+        "Fangfang Tao",
+        "Jingjing Su"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "High specific energy, high-rate capability, and reliable operation at −40°C are critical requirements for next-generation unmanned aerial vehicles. However, sluggish Li+ transport, desolvation, and interfacial kinetics under extreme cold severely...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "무인기(UAV)용 차세대 전지에 필요한 −40°C 극저온 환경에서 리튬 금속 전지를 구동하기 위해, 분자 비대칭성과 계면 엔지니어링을 결합해 용매화 구조와 리튬 석출 반응속도론을 제어했다. 이를 통해 극저온에서도 안정적인 리튬 금속 파우치셀 구동을 구현했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252247963",
+      "source": "openalex",
+      "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+      "url": "https://doi.org/10.1021/acsnano.6c16732",
+      "published": "2026-12-14",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1021/acsnano.6c16732",
+      "authors": [
+        "Ling Li",
+        "Zihao Li",
+        "Zhen Li",
+        "Yixuan Wang",
+        "Yu Yao",
+        "Guihong Mao"
+      ],
+      "venue": "ACS Nano",
+      "abstract_en": "Expanding the operating voltage window significantly boosts the specific capacity of Na2/3Ni1/3Mn2/3O2; however, the severe P2–O2 phase transition at high voltages leads to rapid performance degradation due to massive volume fluctuations and uncontrolled anionic redox reactions. This study proposes a dual-modification strategy that employs interlayer Li+ pillars in conjunction with a highly covalent sodium-salt interfacial modification. Within the bulk structure, the Coulombic attraction of interlayer Li+ reinforces the lattice stability and effectively suppresses the gliding of transition-metal layers. This modification transforms the drastic P2–O2 transition into a highly reversible, low-strain Z-phase transition, thereby preserving structural integrity. At the interface, the highly covalent modification layer enhances the confinement of lattice oxygen through orbital hybridization, converting disordered anionic redox into ordered peroxide-like species (O22–) redox. Benefiting from this synergistic bulk-interface stabilization mechanism, the modified cathode significantly mitigates lattice distortion and structural pulverization. Consequently, it achieves a high reversible capacity of 142.6 mAh g–1 and maintains a capacity retention of 78% after 1000 cycles at 10 C.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S145476921",
+      "journal_metric": 16.67,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "Na2/3Ni1/3Mn2/3O2 P2형 층상 소듐 양극재는 고전압에서 P2-O2 상전이로 인한 급격한 성능 저하를 겪는다. 층간 Li+ 필러와 공유결합성 계면 개질을 결합한 이중 개질 전략으로 급격한 상전이를 가역적인 Z-상전이로 전환시켜, 142.6 mAh g-1의 가역 용량과 1000사이클 후 78%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252306236",
+      "source": "openalex",
+      "title": "Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics",
+      "url": "https://doi.org/10.1038/s41467-026-80842-9",
+      "published": "2026-12-14",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80842-9",
+      "authors": [
+        "Tiefeng Yang",
+        "Manyan Xie",
+        "Heyuan Guan",
+        "Ziliang Fang",
+        "Fang Zhong",
+        "Hanrong Xie"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Heterogeneous integration with two-dimensional materials offers a compelling route towards efficient opto-to-electric conversion in lithium niobate (LiNbO 3 ). However, scalable implementations are still hindered by process-induced contamination and limited integration scalability. Here, we achieve 4-inch LiNbO 3 /Bi 2 Se 3 heterostructures via van der Waals epitaxy, and subsequently fabricate a wafer-scale 256 × 256 device array using conventional alignment ultraviolet photolithography. The resulting high-quality interfaces enable efficient light–matter interaction, leading to a 242.9-fold enhancement in pyroelectric charge transport owing to the high conductivity of Bi 2 Se 3 . Concurrently, pyroelectric doping from LiNbO 3 modulates the Seebeck coefficient of Bi 2 Se 3 and boosts the bias-sensitive photoresponse by 122.8-fold. This complementary integration allows room-temperature broadband detection from solar-blind ultraviolet to long-wave infrared (255 nm – 9.7 μm) and thermally reversible photocurrent polarity, with detectivity surpassing that of state-of-the-art thermal detectors, resulting in robust imaging capabilities against adverse weather conditions, as well as vector in sensor logic operations. Based on the broadband detection and position sensitive logic functions, an intelligent emergency warning and obstacle-avoidance system was innovated. This work establishes a wafer-scale complementary integration paradigm for LiNbO 3 and intelligent optoelectronics.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80842-9_reference.pdf",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "반데르발스 에피택시를 이용해 LiNbO3/Bi2Se3 이종구조를 4인치 웨이퍼 스케일로 제작하고 256×256 소자 어레이를 구현했다. Bi2Se3의 높은 전도도를 통해 초전 전하 수송이 크게 증가했으며, 자외선부터 장파장 적외선까지 광대역의 상온 광검출이 가능함을 보였다.",
+      "relevant": false
+    },
+    {
+      "id": "W7252264075",
+      "source": "openalex",
+      "title": "Overcoming size effects in all-solid-state batteries with micron-sized single-crystal Li-rich Mn-based oxide positive electrodes",
+      "url": "https://doi.org/10.1038/s41467-026-80201-8",
+      "published": "2026-12-14",
+      "topics": [
+        "li-rich"
+      ],
+      "doi": "10.1038/s41467-026-80201-8",
+      "authors": [
+        "Ximing Geng",
+        "Jiayi Wang",
+        "Xiaoping Hu",
+        "Yulong Zhu",
+        "Yixin Chen",
+        "Pengyu Li"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "All-solid-state batteries offer a promising route toward safer, next-generation energy storage with high energy density. Single crystal Li-rich Mn-based oxide positive electrodes have emerged as attractive positive electrode candidates due to the cationic and anionic redox behaviors. However, the anionic redox suffers from severe limits in all-solid-state systems, and the influence of positive electrode particle size on this process requires further understanding. Here we show that enlarging single-crystal particle size from the nanoscale (0.2 μm) to the microscale (1 μm) boosts the electrochemical performance. Contrary to liquid-electrolyte systems where smaller particles reduce Li diffusion distances, micron-sized particles establish continuous, long-range pathways for ion transport across the solid-state composite positive electrodes, effectively activating anionic redox behaviors. Consequently, without any additional bulk or surface modifications, the optimized positive electrodes deliver a discharge capacity of 200.2 mAh g −1 (10 mA g −1) at 30 °C with an 80 wt% active material ratio and a mass loading of 15.9 mg cm −2, maintaining robust operation from −20 °C to 60 °C. These findings decouple the size effects of single crystal Li-rich Mn-based oxide positive electrodes and provide practical design principles for advancing high-energy all-solid-state batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80201-8_reference.pdf",
+      "license": "cc-by",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "전고체전지에서 단결정 Li-rich Mn계 양극재의 입자 크기가 음이온 산화환원 거동에 미치는 영향을 분석했다. 액체 전해질계와 달리 전고체계에서는 입자 크기를 나노(0.2 μm)에서 마이크론(1 μm) 스케일로 키울수록 연속적인 이온 수송 경로가 형성되어 음이온 산화환원이 활성화되고, 30°C에서 200.2 mAh g-1의 방전 용량을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "crossref:10.1039/d6ee06481g",
+      "source": "crossref",
+      "title": "Nitrate-derived oxygen vacancy-rich submicron single-crystal cathodes for enhanced structural stability",
+      "url": "https://doi.org/10.1039/d6ee06481g",
+      "published": "2026-12-14",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1039/d6ee06481g",
+      "authors": [
+        "Yi Wang",
+        "Qiuyue Chen",
+        "Jianhua Chen",
+        "Yifan Dou",
+        "Luchao Yue",
+        "Fang Wan"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "A facile nitrate-precursor approach enables ultrahigh-nickel single-crystal cathodes with abundant oxygen vacancies and submicron sizes, promoting uniform Li-ion diffusion, alleviating strain and mechanochemical degradation.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "질산염 전구체 공정을 통해 산소 공공이 풍부한 서브마이크론 단결정 초고니켈 양극재를 제조했다. 균일한 리튬이온 확산을 촉진하고 변형 및 기계화학적 열화를 완화하여 구조 안정성을 향상시켰다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252123257",
+      "source": "openalex",
+      "title": "Lewis Base Solvent‐Induced Modulation of Sulfur Redox Chemistry and Zinc Stability in Zn–S Battery",
+      "url": "https://doi.org/10.1002/advs.78606",
+      "published": "2026-12-14",
+      "topics": [],
+      "doi": "10.1002/advs.78606",
+      "authors": [
+        "Dinesh Patel",
+        "Abhiruchi Sharma",
+        "Ashu Choudhary",
+        "Ashwini Kumar Sharma",
+        "Xiaolei Wang"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "The aqueous Zn─S battery (AZSB) is an emerging candidate for next-generation energy storage technology owing to its higher safety, sustainability, and lower cost. However, its development is still at a nascent stage and is constrained by sluggish sulfur redox kinetics, limited reversibility, and Zn anode instability. Here, we introduced a Lewis base solvent-induced modulation of the zinc triflate electrolyte that enables the simultaneous improvement in sulfur redox chemistry and Zn anode stability. The presence of an unshared electron pair of the Lewis base interacts with Zn2 + ions, alters the primary solvation structure, and promotes coordination of triflate anions, thus enabling a bilayer organic-inorganic interphase to form at the Zn anode. Additionally, Lewis base enhances sulfur redox kinetics by accelerating the formation of intermediate polysulfides, enabling the Zn─S cell to deliver a low overpotential of 0.59 V and a specific capacity of 1449 mAh g- 1 at 0.2 A g- 1. XANES and EXAFS analyses reveal improved sulfur cathode reversibility along with strong interactions between the discharge product and the Lewis base. Consequently, the Zn─S cell shows long-term cycling stability over 500 cycles, achieving an initial capacity of 632 mAh g- 1 and 46% retention at 3 A g- 1. This study emphasizes the need to address issues at both electrodes in Zn─S batteries to unlock their full potential.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.78606",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "루이스 염기 용매로 아연 트리플레이트 전해질의 1차 용매화 구조를 조절하여, 아연-황(Zn-S) 전지의 황 산화환원 반응속도론과 아연 음극 안정성을 동시에 개선했다. 0.59 V의 낮은 과전압과 0.2 A g-1에서 1449 mAh g-1의 비용량을 달성했으며, 500사이클 동안 양호한 장기 안정성을 보였다.",
+      "relevant": false
+    },
+    {
+      "id": "W7251571793",
+      "source": "openalex",
+      "title": "Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
+      "url": "https://doi.org/10.1002/adma.76129",
+      "published": "2026-12-14",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1002/adma.76129",
+      "authors": [
+        "Zehao Cui",
+        "Chen Liu",
+        "Andrei Dolocan",
+        "Arumugam Manthiram"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Crossover effect is a fundamental degradation mechanism in sodium (Na)-ion batteries. However, a quantitative, comprehensive understanding of how transition-metal (TM) ions and electrolyte decomposition species affect the interphase chemistry has not been established. Here, we employ a hard carbon | NaNi1/3Fe1/3Mn1/3O2 full cell as a model system and prepare electrolytes contaminated with TM ions and electrode-derived decomposition products to investigate the two-way crossover effect. In contrast to Li-ion systems, Ni causes the largest capacity loss from HC, followed by Fe and Mn. A specially designed partially desodiated Na3V2(PO4)3 | HC configuration quantitatively reveals that Ni and Fe predominantly suppress the pore-filling capacity, while the insertion process remains largely unaffected. Gas evolution and interphase analyses unveil that reduced TM species catalyze electrolyte decomposition, promote CO2 and H2 evolution, and induce thicker and more chemically heterogeneous solid-electrolyte interphases, with Ni showing the strongest effect. Furthermore, electrochemical analysis, nuclear magnetic resonance spectroscopy, and interfacial characterization reveal that soluble anode-derived decomposition products can migrate to the cathode, aggravating nonuniform interfacial reactions, particle cracking, and active-material loss. These results demonstrate that both cathode-to-anode and anode-to-cathode crossover critically contribute to Na-ion full-cell degradation and provide a mechanistic framework for understanding and mitigating two-way crossover in Na-ion batteries.",
+      "oa_status": "hybrid",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.76129",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "하드카본 음극과 NaNi1/3Fe1/3Mn1/3O2(NFM111) 양극을 사용한 소듐이온 완전셀을 모델로, 전이금속 이온 및 전해질 분해 산물에 의한 양방향 크로스오버 현상을 정량적으로 분석했다. Ni이 하드카본의 용량 손실을 가장 크게 유발하며, 음극 유래 분해 산물이 양극으로 이동해 비균일 계면 반응과 활물질 손실을 가속화함을 밝혔다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252007981",
+      "source": "openalex",
+      "title": "Unveiling the Exceptional Atomic and Electronic Structure of Alkali‐Metal‐Sulfide‐Intercalated 1T’‐Phase‐Pure MoS 2 for High‐Capacity and Durable Li–S Batteries",
+      "url": "https://doi.org/10.1002/advs.79132",
+      "published": "2026-12-13",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/advs.79132",
+      "authors": [
+        "Zongliang Guo",
+        "Di Wang",
+        "Haifa Qiu",
+        "Md. Nahian Al Subri Ivan",
+        "Tawsif Ibne Alam",
+        "Sumaiya Umme Hani"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Lithium-sulfur (Li-S) batteries are promising energy storage devices due to high theoretical energy density but suffer from sluggish kinetics and the shuttle effect. To overcome these challenges, attention is increasingly focused on the utilization of 1T-phase transition metal dichalcogenides. However, the 1T' phase, with a distorted octahedral coordinated structure and interesting anisotropic properties, has rarely been reported for Li-S batteries due to its inherent structural instability and difficulty in phase-pure synthesis. Leveraging the successful synthesis of near-100% phase-pure 1T' MoS2 together with stabilization through self-intercalation of alkali metal sulfides, 1T' MoS2 is employed in Li-S batteries. The Mo atom clusters in the characteristic zigzag chain of the 1T' phase structure lead to strong bonding orbital overlaps and better electronic connectivity, enhancing charge transfer between metal atoms and adsorbed lithium polysulfides and yielding excellent electrocatalytic activity. Moreover, the intercalation expands the van der Waals gap and modulates the surface electronic structure, achieving faster lithium-ion diffusion kinetics. As a result, the prepared Li-S batteries exhibit a high discharge specific capacity of 1514 mAh g-1 at 0.1C, and show a capacity retention of 83% after 800 cycles at 2C. This work could reveal the novel electrochemical properties of pure 1T' phase TMDs for Li-S batteries application.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79132",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "1T' 상이 순수한 MoS2에 알칼리 금속 황화물을 자가 삽입시켜 구조적으로 안정화하고, 이를 리튬-황 전지에 적용했다. 지그재그 사슬 구조의 Mo 원자 클러스터가 강한 결합 궤도 중첩을 통해 전하 전달과 리튬 폴리설파이드 흡착을 촉진하여, 0.1C에서 1514 mAh g-1의 높은 방전 비용량과 2C에서 800사이클 후 83%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252157276",
+      "source": "openalex",
+      "title": "Potassium‐Stabilized Medium‐Entropy Prussian Blue Analogues for Ultralong Cycle Life and Wide‐Temperature Sodium‐Ion Batteries",
+      "url": "https://doi.org/10.1002/advs.79307",
+      "published": "2026-12-13",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1002/advs.79307",
+      "authors": [
+        "Jiaqi Sun",
+        "Yang Zhang",
+        "Yuzong Gu"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Developing cathodes with high power capability, long cycle life, and broad operating temperatures remains a challenge for non-lithium alkali-ion batteries. Here, we report a dual-stabilization strategy that synergistically combines medium-entropy multi-cation engineering with interstitial K+ pillar doping to produce a structurally robust Prussian blue analogue cathode (K-MEPBA-5). In situ X-ray diffraction and density functional theory calculations reveal that K+ -pillars suppress lattice strain during cycling, with a volume change of ∼8.0%, and promote a reversible phase transition. The Na+ migration barrier is also reduced from 0.62 to 0.49 eV, indicating improved Na+ transport kinetics. When paired with a hard carbon (HC) anode, the K-MEPBA-5||HC full cell delivers a reversible capacity of 147.76 mAh g- 1 at 0.2 C, and retains 74.8% of its initial capacity after 33200 cycles at 5 C and -20°C. The cell also operates across a broad temperature range from -30 to 60°C. Notably, it maintains 85.5% of its initial capacity after 1200 cycles at 1 C under -20°C. These results demonstrate that K+ incorporation can enhance the structural stability and Na+ transport kinetics of medium-entropy PBA cathodes, enabling high-rate and wide-temperature sodium-ion batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79307",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "중엔트로피 다중 양이온 설계와 칼륨 이온 층간 삽입을 결합한 이중 안정화 전략으로 프러시안 블루 유사체(K-MEPBA-5) 양극을 구현했다. K+ 필러가 사이클 중 격자 변형을 억제하고 Na+ 이동 장벽을 0.62에서 0.49 eV로 낮추어, 0.2C에서 147.76 mAh g-1의 용량과 -20°C, 5C 조건의 장기 사이클 후에도 74.8%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252108814",
+      "source": "openalex",
+      "title": "Hidden Dynamics‐Aware Inverse Design of Composition Gradient Ni‐Rich Cathode Precursors with Physics‐Informed AI",
+      "url": "https://doi.org/10.1002/advs.79224",
+      "published": "2026-12-13",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1002/advs.79224",
+      "authors": [
+        "Junyoung Seo",
+        "Youngmin Moon",
+        "Taekyeong Kim",
+        "Kyung－Hwan Kim",
+        "Jina Bang",
+        "Waunsoo Kim"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Ni-rich layered cathodes offer high energy density for next-generation lithium-ion batteries, but their industrial synthesis lacks a systematic way to design precursor composition gradients. Producing a Ni-rich core and Mn-enriched shell requires a continuously varying reagent-feeding schedule over an 18-h synthesis, which makes the design a high-dimensional inverse problem. Sparse process data, hidden concentration lag in the premixer, and unmonitored NH4OH chelation complicate this task. Here, we present PINN-FCG (Physics-Informed Neural Network for Full Concentration Gradient), an inverse-design framework that predicts industrial feeding schedules from target particle properties and a composition grade. PINN-FCG embeds a differentiable premixer model to recover hidden concentration histories, monitors the NH4OH-to-metal supply ratio to flag chelation-related supply deficits, uses an architectural gate for the core-to-shell transition, and adopts two-phase curriculum training to learn robustly from limited data. The investigated domain covers N83 and N88 grades with particle sizes of 5.8-15.8 µm. In independent operating cohorts evaluated under the same quality-control criterion, requiring both acceptable morphology and EDS-verified radial gradient fidelity, PINN-FCG achieved a batch pass rate of 97.1% (34/35), compared with 72.0% (36/50) for empirical operation, without hardware modification. By incorporating hidden process dynamics into optimization, PINN-FCG connects material targets with executable production-scale schedules.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79224",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "니켈리치 층상 양극재의 산업적 합성에 필요한 조성 구배 전구체 공급 스케줄을 예측하는 물리 정보 기반 신경망 PINN-FCG를 제안했다. 프리믹서의 숨겨진 농도 이력과 NH4OH 킬레이션 부족을 모델링하여, N83/N88 등급에서 경험적 공정(72.0%) 대비 높은 배치 합격률(97.1%)을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252188996",
+      "source": "openalex",
+      "title": "HOF‐Templated Defect‐Engineered Ag–Carbon Architectures Stabilize Conversion Chemistry for Capacitive Deionization",
+      "url": "https://doi.org/10.1002/advs.79311",
+      "published": "2026-12-13",
+      "topics": [],
+      "doi": "10.1002/advs.79311",
+      "authors": [
+        "Rongfang Feng",
+        "Xingyan Zhang",
+        "Fei Ye",
+        "M. Göthelid",
+        "Joydeep Dutta"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Conversion-type electrodes, such as Ag/AgCl system, enable high ion-storage capacities for capacitive deionization, fundamentally limited by structural instability, sluggish charge transport, and poor cycling stability arising from repeated phase transformations and volume fluctuations. Here, we report a generalized framework to stabilize conversion-type systems by embedding active materials within a hierarchically structured, conductive, defect-engineered carbon scaffold derived from hydrogen-bonded organic frameworks (HOF). A trimesic acid-melamine HOF is assembled and transformed into AgMOF nanorods via a temperature-controlled HOF-to-MOF transformation, followed by pyrolysis, to yield ultrafine Ag nanoparticles uniformly anchored within a porous N-doped carbon matrix (Ag@NGR-150). This architecture buffers volumetric strain, suppresses nanoparticle aggregation, and maintains continuous electron/ion transport pathways, overcoming intrinsic limitations of conversion chemistries. Consequently, Ag@NGR-150 delivers a high salt adsorption capacity (SAC) of 25.8 mg g- 1 with a rapid ion removal rate of 9.02 mg g- 1 min- 1 and a low energy consumption of 0.53 kWh kgNaCl -1. Coupled with high-entropy Prussian blue analogue, HEPBA//Ag@NGR-150 cell achieves an enhanced SAC of 46.6 mg g- 1 with 86% capacity retention over 120 cycles. This work demonstrates how rational structural design can transform inherently unstable conversion-type electrodes into durable, high-performance CDI electrodes and establishes a versatile HOF-templated strategy for next-generation faradaic desalination systems.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79311",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "트리메스산-멜라민 기반 수소결합 유기 골격체(HOF)를 MOF로 전환한 뒤 열분해하여 질소 도핑 탄소 기지에 초미세 은 나노입자를 고르게 분산시킨 Ag@NGR-150 전극을 개발했다. 이 구조는 전환형 전극의 부피 변화를 완충하여 축전식 탈염(CDI)에서 25.8 mg g-1의 염 흡착 용량과 9.02 mg g-1 min-1의 빠른 이온 제거 속도를 달성했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7151592220",
+      "source": "openalex",
+      "title": "From Data to Design: Physics‐Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries",
+      "url": "https://doi.org/10.1002/advs.79179",
+      "published": "2026-12-13",
+      "topics": [],
+      "doi": "10.1002/advs.79179",
+      "authors": [
+        "Mohsen Sotoudeh",
+        "Udaykumar Gajera",
+        "Axel Groß"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Large, high-quality datasets are essential for accelerating materials discovery. However, challenges related to data accessibility and analysis often prevent these datasets from having full impact. Here, we introduce DISCOVER, an open-source descriptor analysis framework designed to facilitate systematic data exploration and descriptor identification for desired or undesired material functions. Using this framework, descriptors can be identified even for complex materials properties, enabling interpretable and data-driven optimization of targeted materials. Alongside the framework, we present an open-access database containing 765 spinel compounds that are relevant to battery applications. These compounds were derived from periodic density functional theory (DFT) simulations, which provide the structural, electronic, and electrochemical properties necessary for understanding and optimizing spinel materials for use in energy storage technologies. Applying this database together with DISCOVER, we uncover a universal, physics-informed descriptor for ionic mobility across oxide, sulfide, and selenide spinels. Specifically, we demonstrate that the migration barrier is fundamentally governed by a direct competition between the thermodynamic site preference and the geometric anion positional parameter. By providing this open-access resource coupled with analytical tools, we aim to promote reproducibility and accelerate the data-driven design of high-performance energy storage materials.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79179",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "스피넬 화합물의 이온 이동도 디스크립터를 발굴하기 위한 오픈소스 프레임워크 DISCOVER와 765개 스피넬 화합물의 DFT 기반 개방형 데이터베이스를 공개했다. 분석 결과 이동 장벽은 열역학적 자리 선호도와 기하학적 음이온 위치 매개변수 간의 경쟁으로 설명되는 보편적 물리 기반 디스크립터로 나타났다.",
+      "relevant": false
+    },
+    {
+      "id": "W7251987565",
+      "source": "openalex",
+      "title": "Chemical Regulation of the Cathode–Electrolyte Interphase in High‐Voltage LiNi 0.5 Mn 1.5 O 4 by an Amine‐Functionalized Metal–Organic Framework Additive",
+      "url": "https://doi.org/10.1002/advs.79225",
+      "published": "2026-12-13",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/advs.79225",
+      "authors": [
+        "Siyeon Lee",
+        "Jeongha Yun",
+        "Sojin Lee",
+        "Sang‐Gil Lee",
+        "Heejin Kim",
+        "Kwan Woo Nam"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "The spinel-structured LiNi0.5Mn1.5O4 (LNMO) cathode has attracted considerable attention as a promising candidate for next-generation lithium-ion batteries (LIBs) owing to its cobalt-free composition and high voltage. However, challenges in its practical deployment arise from severe electrolyte-induced interfacial degradation and subsequent transition-metal dissolution. Herein, we introduce an amine-functionalized UiO-66-NH2 (U-MOF) as an additive, effectively suppressing cathode-electrolyte interphase (CEI) degradation and transition-metal dissolution. As a result, the addition of U-MOF enhances capacity retention of LNMO by 7.8 and 55.7 percentage points at 30°C and 55°C, respectively, after 200 cycles, and also reduces voltage polarization. Mechanistic analyses reveal that the amine groups of U-MOF exhibit strong affinity toward hydrofluoric acid (HF) resulting from the hydrolysis of LiPF6, thereby reshaping the chemical composition of the CEI, shifting it from a LiF- and LixPFyOz-dominated interphase toward a compact, carbonate-rich one. Rather than acting as a passive physical barrier, the U-MOF chemically regulates the CEI through selective HF capture at its amine sites. This work establishes a novel interfacial engineering strategy in which a chemically active metal-organic framework additive regulates the interphase chemistry of high-voltage LIBs.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79225",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-16",
+      "image": null,
+      "summary_ko": "코발트 프리 고전압 LiNi0.5Mn1.5O4(LNMO) 스피넬 양극의 전해질-계면(CEI) 열화를 억제하기 위해 아민기로 기능화된 UiO-66-NH2 금속-유기 골격체(MOF) 첨가제를 도입했다. 아민기가 LiPF6 가수분해로 생성되는 HF를 선택적으로 포획하여 CEI를 LiF 중심에서 카보네이트 중심 구조로 전환시켰고, 30°C와 55°C에서 각각 7.8%p, 55.7%p의 용량 유지율 개선을 달성했다.",
+      "relevant": true
+    }
+  ]
+}
