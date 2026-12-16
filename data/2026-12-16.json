@@ -286,7 +286,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76129",
+        "cached": "img/W7251571793.jpg",
+        "tdm": true,
+        "license": "cc-by-nc-nd",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76129"
+      },
       "summary_ko": "하드카본 음극과 NaNi1/3Fe1/3Mn1/3O2(NFM111) 양극을 사용한 소듐이온 완전셀을 모델로, 전이금속 이온 및 전해질 분해 산물에 의한 양방향 크로스오버 현상을 정량적으로 분석했다. Ni이 하드카본의 용량 손실을 가장 크게 유발하며, 음극 유래 분해 산물이 양극으로 이동해 비균일 계면 반응과 활물질 손실을 가속화함을 밝혔다.",
       "relevant": true
     },
@@ -316,7 +322,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79132",
+        "cached": "img/W7252007981.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79132"
+      },
       "summary_ko": "1T' 상이 순수한 MoS2에 알칼리 금속 황화물을 자가 삽입시켜 구조적으로 안정화하고, 이를 리튬-황 전지에 적용했다. 지그재그 사슬 구조의 Mo 원자 클러스터가 강한 결합 궤도 중첩을 통해 전하 전달과 리튬 폴리설파이드 흡착을 촉진하여, 0.1C에서 1514 mAh g-1의 높은 방전 비용량과 2C에서 800사이클 후 83%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -343,7 +355,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79307",
+        "cached": "img/W7252157276.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79307"
+      },
       "summary_ko": "중엔트로피 다중 양이온 설계와 칼륨 이온 층간 삽입을 결합한 이중 안정화 전략으로 프러시안 블루 유사체(K-MEPBA-5) 양극을 구현했다. K+ 필러가 사이클 중 격자 변형을 억제하고 Na+ 이동 장벽을 0.62에서 0.49 eV로 낮추어, 0.2C에서 147.76 mAh g-1의 용량과 -20°C, 5C 조건의 장기 사이클 후에도 74.8%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -373,7 +391,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79224",
+        "cached": "img/W7252108814.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79224"
+      },
       "summary_ko": "니켈리치 층상 양극재의 산업적 합성에 필요한 조성 구배 전구체 공급 스케줄을 예측하는 물리 정보 기반 신경망 PINN-FCG를 제안했다. 프리믹서의 숨겨진 농도 이력과 NH4OH 킬레이션 부족을 모델링하여, N83/N88 등급에서 경험적 공정(72.0%) 대비 높은 배치 합격률(97.1%)을 달성했다.",
       "relevant": true
     },
@@ -455,7 +479,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79225",
+        "cached": "img/W7251987565.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79225"
+      },
       "summary_ko": "코발트 프리 고전압 LiNi0.5Mn1.5O4(LNMO) 스피넬 양극의 전해질-계면(CEI) 열화를 억제하기 위해 아민기로 기능화된 UiO-66-NH2 금속-유기 골격체(MOF) 첨가제를 도입했다. 아민기가 LiPF6 가수분해로 생성되는 HF를 선택적으로 포획하여 CEI를 LiF 중심에서 카보네이트 중심 구조로 전환시켰고, 30°C와 55°C에서 각각 7.8%p, 55.7%p의 용량 유지율 개선을 달성했다.",
       "relevant": true
     }
