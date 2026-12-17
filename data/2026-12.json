@@ -1,6 +1,6 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-16T09:30:32+00:00",
+  "generated_at": "2026-12-17T01:43:54+00:00",
   "count": 220,
   "papers": [
     {
@@ -57,7 +57,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81092-5/MediaObjects/41467_2026_81092_Fig1_HTML.png",
+        "cached": "img/W7252455356.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81092-5"
+      },
       "summary_ko": "TiO2-C3N4@Chitin 복합소재를 이용해 태양광 조사 하에서 미세플라스틱을 흡착·분해·회수하는 폐루프 수처리 플랫폼을 제시한 연구로, 배터리 소재와는 무관하다.",
       "relevant": false
     },
@@ -115,7 +120,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80344-8/MediaObjects/41467_2026_80344_Fig1_HTML.png",
+        "cached": "img/W7252404863.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80344-8"
+      },
       "summary_ko": "리튬 시약 없이 상온에서 B,N 다중공명 발광체를 합성하는 분자 설계 전략을 보고했으며, 디스플레이용 녹색 발광 OLED 소재 연구로 배터리 분야와는 무관하다.",
       "relevant": false
     },
@@ -580,7 +590,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80842-9/MediaObjects/41467_2026_80842_Fig1_HTML.png",
+        "cached": "img/W7252306236.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80842-9"
+      },
       "summary_ko": "반데르발스 에피택시를 이용해 LiNbO3/Bi2Se3 이종구조를 4인치 웨이퍼 스케일로 제작하고 256×256 소자 어레이를 구현했다. Bi2Se3의 높은 전도도를 통해 초전 전하 수송이 크게 증가했으며, 자외선부터 장파장 적외선까지 광대역의 상온 광검출이 가능함을 보였다.",
       "relevant": false
     },
@@ -638,7 +653,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80201-8/MediaObjects/41467_2026_80201_Fig1_HTML.png",
+        "cached": "img/W7252264075.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80201-8"
+      },
       "summary_ko": "전고체전지에서 단결정 Li-rich Mn계 양극재의 입자 크기가 음이온 산화환원 거동에 미치는 영향을 분석했다. 액체 전해질계와 달리 전고체계에서는 입자 크기를 나노(0.2 μm)에서 마이크론(1 μm) 스케일로 키울수록 연속적인 이온 수송 경로가 형성되어 음이온 산화환원이 활성화되고, 30°C에서 200.2 mAh g-1의 방전 용량을 달성했다.",
       "relevant": true
     },
