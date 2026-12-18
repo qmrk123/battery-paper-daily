@@ -113,7 +113,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-18",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79745",
+        "cached": "img/W7252597788.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79745"
+      },
       "summary_ko": "철이 풍부한 비화학양론적 Na4-2xFe3+x(PO4)2P2O7 소듐이온전지 양극재를 제안하였다. 과잉 Fe가 Na4 자리를 차지하며 Na3 공공을 유도해 Fe-O 국소 환경과 전자구조를 변화시키고 밴드갭을 좁힌다. Na 공공은 Na+ 이동 장벽을 낮추고 [FeO6] 팔면체가 탈소듐화 시 격자 변형을 억제(부피 변화 4.18%→3.89%)하여, 20C에서 85.9 mAh/g의 속도 특성과 7000사이클 후 80.6%의 용량 유지율을 달성하였다.",
       "relevant": true
     },
@@ -552,7 +558,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.75793",
+        "cached": "img/W7252419474.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.75793"
+      },
       "summary_ko": "리튬-황전지에서 다황화물 전환을 촉진하기 위해 CrO2에 Ru을 도입한 이종금속 Ru-Cr 이중 자리 촉매를 설계했다. t2g 오비탈 상호작용을 통해 다황화물과의 전자구조 결합을 강화하여 반응장벽을 낮추고 전환 반응을 가속화했다. Cr0.85Ru0.15O2 촉매는 높은 용량과 우수한 사이클 안정성을 보였으며, 산화-환원 반응 속도론 개선과 셔틀 효과 억제가 확인되었다.",
       "relevant": true
     },
@@ -643,7 +655,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.4649970",
+        "cached": "img/W7252488845.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.4649970"
+      },
       "summary_ko": "광보조 리튬-산소전지에서 계면 전자구조를 조절한 바인더리스 광음극을 구현했다. 산소공공으로 조절된 쇼트키 접합과 국소 플라즈몬 공명 중심을 도입해 광생성 캐리어의 분리와 전달을 촉진하고 가역적인 Li2O2 생성·분해 반응을 유도했다. 그 결과 95%의 방전-충전 효율비, 2.89V의 낮은 충전전위, 600시간의 우수한 사이클 안정성을 달성했다.",
       "relevant": true
     },
@@ -673,7 +691,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80270",
+        "cached": "img/W7252426023.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80270"
+      },
       "summary_ko": "Cu 집전체 위에 비스무트 기반 위상절연체(Bi2Se3/Bi2Te3)를 코팅해 리튬 금속과 접촉 시 자발적으로 구배 계면층이 형성되는 전략을 제시했다. 이 계면은 전자/리튬이온 플럭스를 균일화하고 핵생성 장벽을 낮춰 평면형 리튬 증착을 유도하며, 전해질 유래 LiF와 결합해 견고한 보호층을 형성한다. 대칭셀은 3000시간 안정적으로 구동되었고, LiFePO4 및 NCM811 완전셀에서 각각 1000, 300사이클 후 93.5%, 90.2%의 용량 유지율을 보였다.",
       "relevant": true
     },
