@@ -118,7 +118,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-19",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71996",
+        "cached": "img/W7252722061.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71996"
+      },
       "summary_ko": "리튬금속전지의 탄산염 전해질-리튬 음극 계면 불안정성을 해결하기 위해 3차원 비평면 이온성 첨가제를 이용한 분자 설계 전략을 제시한 연구. 입체장애가 큰 양이온은 외부 헬름홀츠층에서 Li+ 플럭스를 조절하고 작은 음이온은 내부 헬름홀츠층에 침투해 무기질 중심 SEI를 형성하는 이중 메커니즘을 제안했다. FPB 첨가제 적용 시 Li||Li 대칭전지는 1500시간 이상, Li||NCM811 완전전지는 1C에서 400사이클 이상 안정적으로 구동되었다.",
       "relevant": true
     },
@@ -237,7 +243,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-19",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76151",
+        "cached": "img/W7252736720.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76151"
+      },
       "summary_ko": "Mn 기반 층상 산화물 나트륨이온 양극재의 Jahn-Teller 왜곡과 비가역적 산소 산화환원 문제를 해결하기 위해 국소 쌍정 결함 공학을 적용한 연구. Mg/B 치환으로 Na0.67Mg0.03Mn0.94B0.06O2에 P2 기반 3층 재구성 쌍정 영역(Y3)을 형성해 격자 변형을 완화하고 산소 골격을 안정화했다. 그 결과 192 mAh/g 용량과 1000사이클 후 90% 용량 유지율, 사이클 후 0.024%의 매우 작은 격자 부피 변화를 달성했다.",
       "relevant": true
     },
@@ -267,7 +279,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-19",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76150",
+        "cached": "img/W7252678497.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76150"
+      },
       "summary_ko": "고전압 LiCoO2(LCO) 양극의 바인더 설계를 위해 1-피렌메틸아민을 폴리아크릴산(PAA)에 그래프팅한 양쪽성 PPy 바인더를 개발한 연구. PAA는 수소결합으로 LCO와, 피렌기는 π-π 스태킹으로 도전재(Super P)와 결합해 균일한 전극 분산과 얇고 치밀한 CEI층 형성을 유도한다. 이 바인더를 적용한 LCO는 4.6V 고전압에서 50사이클 후 225 mAh/g을 유지했고, 1.2Ah 파우치셀에서는 1000사이클 후 79.4%의 용량 유지율을 보였다.",
       "relevant": true
     },
@@ -297,7 +315,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-19",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.3424244",
+        "cached": "img/W7252734867.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.3424244"
+      },
       "summary_ko": "음극-프리 전고체 나트륨금속전지의 Na/고체전해질 계면 불안정성을 해결하기 위해 NASICON 전해질 표면에 진공 유도 용융 함침으로 3차원 입계 부동태화층을 형성한 연구. SbF3 전구체가 나트륨 금속과 반응해 NaF와 Na3Sb로 구성된 복합 계면을 형성, NaF는 전자 전달과 수지상 성장을 차단하고 Na3Sb는 이온 수송과 균일 핵생성을 유도한다. 대칭전지는 12.0 mA/cm²의 임계전류밀도와 0.5 mA/cm²에서 6000시간의 장기 안정성을 보였고, 음극-프리 전지는 16.17 mg/cm² 고로딩에서 50사이클 후 60%의 용량 유지율을 달성했다.",
       "relevant": true
     },

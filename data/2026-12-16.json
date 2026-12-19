@@ -29,7 +29,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-16",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71969",
+        "cached": "img/W7252487230.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71969"
+      },
       "summary_ko": "리튬 손실 보상용 희생 첨가제인 Li5FeO4(LFO)를 층별 3D 프린팅 기법으로 NCM811 양극의 중간층에 정밀 배치하는 전략을 제시했다. 중간층에 LFO를 위치시켜 대기 노출 시에도 24시간 후 용량 감소가 7.5%에 그쳐 표면 도포 대비(34% 감소) 안정성이 크게 향상되었다. 구조 분석 결과 입자 균열과 비가역적 상전이가 억제되었으며, 흑연 음극과 결합한 완전지에서도 향상된 율속 특성과 사이클 안정성을 보였다.",
       "relevant": true
     },
