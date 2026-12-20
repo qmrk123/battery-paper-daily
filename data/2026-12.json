@@ -88,7 +88,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71825",
+        "cached": "img/W7252859588.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71825"
+      },
       "summary_ko": "입체장애가 큰 비용매화 불소화 에테르(TTE)를 도입해 Li+ 용매화 구조를 압축함으로써 고전압 Li-rich 망간산화물 기반 리튬금속전지의 계면 안정성과 급속충전 특성을 동시에 개선했다. 압축된 용매화 구조는 음이온이 풍부한 계면을 형성해 LiF/B 함유 무기 계면층을 유도하고 부반응과 덴드라이트 성장을 억제한다. 이를 통해 광범위한 온도 영역, 고속 충전, 4.8V 고전압 사이클링이 가능한 전해질을 구현했다.",
       "relevant": true
     },
@@ -118,7 +124,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80363",
+        "cached": "img/W7252889526.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80363"
+      },
       "summary_ko": "퍼플루오로부틸 아이오다이드 단일 전구체를 이용한 요오드 트리거 기상화학으로 리튬 금속 표면에 LiF/LiI 무기층과 불소탄소 유기층으로 구성된 경사형 인공 SEI를 형성했다. 이 계면은 전자 누설과 전해질 환원을 억제하면서 탈용매화와 이온 이동을 촉진해 균일한 리튬 증착을 유도한다. NCM811 양극과 결합한 파우치셀에서 향상된 용량 유지율을 달성해 실용적인 리튬 금속전지로의 확장 가능성을 보였다.",
       "relevant": true
     },
@@ -178,7 +190,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71864",
+        "cached": "img/W7252916475.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71864"
+      },
       "summary_ko": "리튬-황 전지의 산화환원 반응을 가속하는 레독스 공매개체(coRM) 발굴을 위해 분자 수준 기술자와 셀 수준 특성을 결합한 데이터 기반 프레임워크를 제시했다. 유기 디칼코게나이드 화합물 3225종을 탐색해 디에틸디셀레나이드와 메틸퍼퍼릴 다이설파이드를 후보로 선정하고 실험적으로 검증했다. 이 분자들은 황 산화환원 반응 전반의 반응속도를 향상시켜 대용량 파우치셀에서 높은 에너지 밀도를 구현하는 데 기여했다.",
       "relevant": true
     },
@@ -236,7 +254,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80235",
+        "cached": "img/W7252924558.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80235"
+      },
       "summary_ko": "전도성 극성 호스트인 Ti2O3 표면에 40-60nm 두께의 초박막 황 필름을 용융확산법으로 형성하여 전고체 리튬-황 전지의 고체-고체 반응 속도를 가속하는 전략을 제시했다. 불완전한 황 피복은 추가적인 전자 전달 경로를 확보하고, Ti-S 계면의 강한 상호작용이 전하이동과 리튬황화물 흡착을 촉진해 반응 에너지 장벽을 낮춘다. 이를 통해 50°C 및 상온 모두에서 높은 가역용량과 장기 사이클 안정성을 달성했다.",
       "relevant": true
     },
@@ -266,7 +290,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.79441",
+        "cached": "img/W7252889469.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.79441"
+      },
       "summary_ko": "전해질/전극 계면에서 화학적 포텐셜 구배와 음이온 분해를 결합한 현장 열촉매 표면개질 전략으로 불소가 풍부한 경사형 계면을 구축해 나트륨 금속전지의 불균일 증착과 덴드라이트 성장을 억제했다. 이 계면은 Na+ 흐름을 균질화하고 계면 전하이동 저항을 크게 낮춘다. 대칭셀과 Na3V2(PO4)3 완전셀에서 고율·장기 사이클 안정성, 저온(-20°C) 성능까지 우수함을 확인했다.",
       "relevant": true
     },
@@ -326,7 +356,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-20",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80311",
+        "cached": "img/W7252948443.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80311"
+      },
       "summary_ko": "하이드록실기가 풍부한 압전성 NaNbO3 나노입자를 충전제로 활용해 PVDF의 극성 β상을 유도한 이중 압전 복합 고체전해질(DPC)을 개발했다. 압전성과 계면 분극이 나트륨 덴드라이트 성장을 억제하고 염 해리 및 Na+ 수송을 촉진하며, 직접잉크쓰기(DIW) 3D 프린팅 과정의 전단력이 β상 함량을 추가로 높인다. Na 대칭셀과 Na3V2(PO4)3 완전셀 모두에서 우수한 장기 사이클 안정성을 달성했다.",
       "relevant": true
     },
@@ -1416,11 +1452,11 @@
       "journal_metric": 14.89,
       "first_seen": "2026-12-16",
       "image": {
-        "src": "https://doi.org/10.1002/anie.4649970",
+        "src": "https://doi.org/10.1002/ange.4649970",
         "cached": "img/W7252488845.jpg",
         "tdm": true,
         "license": null,
-        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.4649970"
+        "attribution": "Angewandte Chemie - https://doi.org/10.1002/ange.4649970"
       },
       "summary_ko": "산소공공이 조절된 쇼트키 접합과 국소 플라즈몬 공명 중심을 갖는 바인더 없는 광음극을 설계해 광보조 리튬-산소 전지의 계면 전하수송과 가시광 흡수를 개선했다. 이를 통해 광생성 캐리어의 분리와 이동을 촉진하여 가역적인 Li2O2 생성/분해 반응을 유도했다. 결과적으로 높은 방전-충전 효율, 낮은 충전전위, 우수한 사이클 안정성을 달성했다.",
       "relevant": true
