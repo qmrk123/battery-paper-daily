@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T01:10:41+00:00",
+  "count": 15,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee05704g",
+      "source": "crossref",
+      "title": "Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries",
+      "url": "https://doi.org/10.1039/d6ee05704g",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1039/d6ee05704g",
+      "authors": [
+        "Yuejiu Zheng",
+        "Kunjie Lu",
+        "Shiying Li",
+        "Rui Mu",
+        "Fei Chen",
+        "Yuedong Sun"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Asymmetric pulsed heating applies a periodic one-sided thermal field after electrolyte injection, shortening wetting from 24 h to 4 h in pouch cells and halving it in 91.5 Ah and 104 Ah prismatic cells.",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "전해액 주입 후 한쪽 면에만 주기적인 펄스 가열을 가하는 비대칭 동적 열장을 적용하여 전해액 습윤 시간을 크게 단축하는 방법을 제시했다. 파우치 셀에서는 습윤 시간을 24시간에서 4시간으로, 91.5Ah 및 104Ah 각형 셀에서는 절반으로 줄였다.",
+      "relevant": false
+    },
+    {
+      "id": "W4410640127",
+      "source": "openalex",
+      "title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02977",
+      "published": "2026-12-21",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1021/acsenergylett.6c02977",
+      "authors": [
+        "Zoya Sadighi",
+        "Ramesh Chandra Sahoo",
+        "Emma Magee",
+        "Aiman Quadiri",
+        "Kevin J. Sanders",
+        "Jing Gao"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "This work represents the first investigation that simultaneously uses both operando 7Li nuclear magnetic resonance (NMR) spectroscopy and a three-electrode (3E) electrochemical analysis in real time to observe anodes experiencing lithium plating during fast charge. NMR has the unparalleled ability to distinguish plated lithium metal, alloyed lithium-silicon, or intercalated lithium-graphite compounds. The newly designed 3E cartridge cell optimized for our parallel-plate resonator adds a new experimental dimension to operando NMR reported to date. Establishing correlation between lithium detected in various forms by NMR and anode potential is valuable to the development of battery management systems. The operando 7Li NMR results shown here validate the GM-patented 3E method and provide additional insight into the speciation of lithium after plating has occurred, allowing for a clear analysis of the fraction of lithium metal that is spontaneously re-dissolved and taken up by the anode (reversible lithium plating).",
+      "oa_status": "green",
+      "oa_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/6827763050018ac7c58c6726/original/quantitative-investigation-of-lithium-metal-plating-via-operando-7li-nmr-spectroscopy-of-a-unique-three-electrode-lithium-ion-battery.pdf",
+      "license": "cc-by-nc",
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "오퍼랜도 3전극 7Li NMR 분광법과 3전극 전기화학 분석을 동시에 사용해 급속 충전 중 음극의 리튬 도금 현상을 실시간으로 관찰했다. 이 기법으로 도금된 리튬 금속, 리튬-실리콘 합금, 리튬-흑연 삽입 화합물을 구분할 수 있으며, 음극 전위만으로는 알 수 없는 리튬 도금 정보를 제공한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253855592",
+      "source": "openalex",
+      "title": "Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c01820",
+      "published": "2026-12-21",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1021/acsenergylett.6c01820",
+      "authors": [
+        "Shomaz Ul Haq",
+        "Shawn K. Reeves",
+        "Andrew M. Ullman",
+        "Md Salman Rabbi Limon",
+        "Muhammad Zain Sarwar",
+        "Robert Lee Sacci"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "Lithium (Li) metal is promising as an anode to increase the energy density of all solid-state batteries. However, during cycling, Li anodes lose contact with the solid electrolyte (SE), forming electrochemically inactive voids and accelerating dendritic shorts. This work systematically investigates the role of Ag additions to lithium anodes on void suppression with Li6.6La3Zr1.6Ta0.4O12 SE at room temperature (20 °C) and <0.1 MPa of stack pressure. Unidirectional Li stripping shows that runaway void formation occurs at 0.5 mA/cm2 in Li symmetric cells but is suppressed until 0.8 mA/cm2 and 1.2 mA/cm2 for Li20Ag and Li10Ag asymmetric cells, respectively. Cross-sectional cryogenic plasma focused ion beam/scanning electron microscopy (cryo-PFIB/SEM) along with 7Li pulsed field gradient nuclear magnetic resonance spectroscopy reveals that higher Li diffusion coefficients in LixAg alloys and the presence of a Ag-rich phase at the interface enable LixAg alloys to mitigate interfacial contact loss at SE|Li interfaces.",
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1021/acsenergylett.6c01820",
+      "license": "cc-by",
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "전고체전지에서 리튬 음극과 고체 전해질 사이의 계면 접촉 손실을 억제하기 위해 리튬-은(Ag) 합금을 적용한 연구이다. Li6.6La3Zr1.6Ta0.4O12 고체 전해질과 상온, 저압 조건에서 은 첨가가 보이드 형성과 덴드라이트성 단락을 억제하는 효과를 체계적으로 분석했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253852708",
+      "source": "openalex",
+      "title": "Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes",
+      "url": "https://doi.org/10.1021/jacs.6c20135",
+      "published": "2026-12-21",
+      "topics": [
+        "li-rich"
+      ],
+      "doi": "10.1021/jacs.6c20135",
+      "authors": [
+        "Xinyu Zhu",
+        "Yongjian Li",
+        "Yuefeng Su",
+        "Yinghao Xia",
+        "Siyuan Ma",
+        "Yihong Wang"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "Layered lithium-rich oxide (LLRO) cathodes are promising high-energy cathodes that suffer from severe voltage decay, predominantly originating from TM migration via Jahn-Teller-active high-spin Mn3+. Here, we propose to regulate the spin state of Mn3+ and interrupt the order of the LiMn6 superlattice in LLROs, thus mitigating the TM migration to achieve voltage-stable LLROs. Neutron diffraction, PDF, as well as STEM analyses reveal a clear disruption of short-range order, while HERFD-XAS/XES directly verifies the spin-state transition from high-spin to low-spin Mn3+. The as-designed cathode exhibits a markedly low-voltage decay of 0.17 mV/cycle at 1 C over 500 cycles, together with high-capacity retention, high operating voltage, and excellent rate capability. The suppressed Jahn-Teller distortion of the LLROs is systematically verified to regulate transition-metal migration and structural disorder during cycling. This work has established a Jahn-Teller effect regulating strategy via spin-state engineering and local chemical ordering to address voltage decay in Mn-based cathodes for high-energy batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "리튬 과잉 층상 산화물(LLRO) 양극재의 전압 감쇠 문제를 해결하기 위해 Mn3+의 스핀 상태를 조절하고 LiMn6 초격자 질서를 교란시켜 전이금속 이동을 억제하는 전략을 제시했다. 중성자 회절, PDF, STEM, HERFD-XAS/XES 분석을 통해 단범위 질서 붕괴를 확인하고 전압 안정성이 향상된 LLRO를 구현했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253883566",
+      "source": "openalex",
+      "title": "Rheb trafficking along the endosome-to-lysosome network mediates Group I mGluR activation of mTORC1 in neuronal dendrites",
+      "url": "https://doi.org/10.1038/s41467-026-81171-7",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1038/s41467-026-81171-7",
+      "authors": [
+        "Alexander J. Platero",
+        "Alex Maya-Romero",
+        "Shuo Li",
+        "Kyungdo Kim",
+        "Snehal Raskar",
+        "Santosh Renuse"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Memory and other forms of neuronal plasticity depend on activity-dependent protein synthesis that is regulated, in part, by mechanistic target of rapamycin complex 1 (mTORC1). Current models, derived primarily from non-neuronal cells, propose that mTORC1 activation is controlled by nutrient-dependent recruitment of mTORC1 to lysosomes, where it encounters the small GTPase Rheb, which is thought to reside constitutively on lysosomal membranes while its GTP-bound state is regulated by the Akt–TSC pathway. Here, we examine mTORC1 activation in neurons during group I metabotropic glutamate receptor (mGluR)-dependent synaptic depression and identify a distinct activity-dependent mechanism. We find that Rheb associates with endosomal and synaptic proteins and undergoes regulated trafficking from early endosomes to late endosomes and lysosomes together with internalized synaptic cargo. In contrast, lysosomal localization of mTOR remains largely unchanged during neuronal activation. Pharmacological inhibition of endocytosis prevents both Rheb redistribution and mTORC1 activation, even in the presence of amino acids and growth factors that support canonical mTOR lysosomal localization. These findings identify activity-dependent trafficking of Rheb, rather than regulated recruitment of mTOR, as a critical control point for neuronal mTORC1 activation and provide a mechanism linking synaptic endocytosis to local protein synthesis during synaptic plasticity.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-81171-7",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81171-7/MediaObjects/41467_2026_81171_Fig1_HTML.png",
+        "cached": "img/W7253883566.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81171-7"
+      },
+      "summary_ko": "신경세포 수지상돌기에서 Rheb가 엔도솜-라이소좀 경로를 따라 이동하는 과정이 Group I mGluR에 의한 mTORC1 활성화를 매개한다는 사실을 밝힌 신경생물학 연구이다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253808814",
+      "source": "openalex",
+      "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+      "url": "https://doi.org/10.1038/s41563-026-02814-0",
+      "published": "2026-12-21",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1038/s41563-026-02814-0",
+      "authors": [
+        "Zeyi Wang",
+        "Tengrui Wang",
+        "Yijie Liu",
+        "Hongchang Hao",
+        "Nan Zhang",
+        "Pei R. Li"
+      ],
+      "venue": "Nature Materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S103895331",
+      "journal_metric": 22.23,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02814-0/MediaObjects/41563_2026_2814_Fig1_HTML.png",
+        "cached": "img/W7253808814.jpg",
+        "license": null,
+        "attribution": "Nature Materials — https://doi.org/10.1038/s41563-026-02814-0"
+      },
+      "summary_ko": "전고체 리튬 금속 전지용 흑연계(graphitic) 양극에서 가역적인 불소 화학을 활용하는 연구로 보인다 (제목 기반 추정).",
+      "relevant": true
+    },
+    {
+      "id": "W7253862474",
+      "source": "openalex",
+      "title": "Resolving Polysulfide Dynamics in Lithium-Sulfur Pouch Cells Using Integrated Fiber-Optic Evanescent Wave Sensors",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02572",
+      "published": "2026-12-21",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1021/acsenergylett.6c02572",
+      "authors": [
+        "Laurin Rademacher",
+        "Vivek Kathiriya",
+        "Philipp Dörle",
+        "K. Andreas Friedrich",
+        "Maryam Nojabaee"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "Lithium−sulfur batteries offer high theoretical energy density but face significant challenges when transitioning toward practical, lean-electrolyte cell configurations, where polysulfide dissolution and transport strongly influence performance. Understanding dissolved-polysulfide dynamics under these conditions is therefore critical. Here, we integrate coreless fiber-optic evanescent-wave sensors (FOEWS) into lithium−sulfur pouch cells for real-time operando monitoring of local polysulfide dynamics. Calibration against conventional UV−Vis spectroscopy, combined with principal component analysis/regression (PCA/PCR), enables the quantitative tracking of effective concentration changes relative to the equilibrated OCV state. Complementary ex-situ high-performance liquid chromatography (HPLC) provides semi-quantitative, species-resolved bulk information. FOEWS and HPLC show good agreement in the major trends of dissolved-polysulfide evolution, while FOEWS additionally resolve transient local changes. In particular, the non-monotonic local evolution reveals a dynamic balance between the generation and consumption of dissolved species, establishing FOEWS as an operando diagnostic for lithium−sulfur pouch cells.",
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1021/acsenergylett.6c02572",
+      "license": "cc-by",
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "코어리스 광섬유 소산파 센서(FOEWS)를 리튬-황 파우치 셀에 통합하여 린(lean) 전해질 조건에서 용해된 폴리설파이드의 동적 거동을 실시간 오퍼랜도로 모니터링했다. 이를 통해 폴리설파이드 용해 및 이동이 전지 성능에 미치는 영향을 국소적으로 분석할 수 있는 플랫폼을 제시했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253853184",
+      "source": "openalex",
+      "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
+      "url": "https://doi.org/10.1038/s41467-026-80381-3",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80381-3",
+      "authors": [
+        "Haiting Xu",
+        "Menghang Zu",
+        "Yingui Cao",
+        "Ya Ma",
+        "Kun Yang",
+        "Bozhao Li"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Colon cancer (CC) arises at the intestinal mucosa, yet current vaccines predominantly elicit systemic rather than mucosal immunity. Oral vaccines can harness the extensive gut-associated lymphoid tissues to elicit mucosal immunity. However, oral adjuvants that simultaneously orchestrate mucosal and systemic immune responses remain lacking. Here we develop a naturally derived particulate adjuvant, the silk fibroin/sericin (SF/SS) complex, which activates both mucosal and systemic immunity. When incorporated into dendritic cell (DC)-targeting mulberry lipid nanoparticles that facilitate intestinal lymphatic transport after oral administration, SF/SS complexes activate DC innate immunity through TLR2 via MAPK and NF-κB pathways, promoting antigen-specific immune responses. Co-administration with tumour antigens promotes IgA⁺ plasma-cell homing to the colon and secretory IgA (sIgA) production. sIgA further binds gut microbiota, modulates bacterial compositions and metabolites, and enhances systemic antitumour surveillance, suppressing primary tumours and distant metastases. This oral vaccine provides a strategy for coordinated mucosal and systemic immunity against CC.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80381-3_reference.pdf",
+      "license": "cc-by",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80381-3/MediaObjects/41467_2026_80381_Fig1_HTML.png",
+        "cached": "img/W7253853184.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80381-3"
+      },
+      "summary_ko": "대장암에 대한 점막 면역과 전신 면역을 동시에 활성화하는 경구용 실크 단백질 보조제 나노백신을 개발한 면역항암 연구이다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253812219",
+      "source": "openalex",
+      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
+      "url": "https://doi.org/10.1038/s41467-026-81318-6",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1038/s41467-026-81318-6",
+      "authors": [
+        "Tao Feng",
+        "Zishuai Zhang",
+        "Yili Guo",
+        "Lin Wang",
+        "Kefeng Ouyang",
+        "Yanhong Yang"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Aqueous Zn | |I 2 batteries based on the six-electron I – /I 2 /IO 3 − cascade redox chemistry are promising candidates for safe, high-energy-density storage. However, severe polarization and sluggish kinetics of the I 2 /IO 3 – conversion hinder their further development. Herein, we propose a halide-additive-free cosolvent strategy by incorporating N-methyl formamide, which features a high dielectric constant and a high donor number, into a 3 mol L −1 ZnSO 4 aqueous electrolyte. This strategy enables high reversibility and fast reaction kinetics of the I – /I 2 /IO 3 – cascade conversion. Unlike conventional [Zn(H 2 O) 6 ] 2+ , the reshaped solvation complex reduces the energy gap and lowers the Gibbs free energy barrier at the electrode−electrolyte interface, accelerating interfacial charge transfer and redox kinetics. Consequently, Zn | |I 2 coin cells achieve a high specific capacity of 708.9 mAh g −1 at 10 A g −1 , a capacity of 361.1 mAh g −1 at a high rate of 50 A g −1 , and a long cycle life of 10,500 cycles at 30 A g −1 with 81.4% capacity retention at 25 ± 1 °C. This work provides insights into developing halide-additive-free and multi-electron battery systems.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-81318-6_reference.pdf",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81318-6/MediaObjects/41467_2026_81318_Fig1_HTML.png",
+        "cached": "img/W7253812219.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81318-6"
+      },
+      "summary_ko": "6전자 I−/I2/IO3− 산화환원 화학을 기반으로 한 수계 아연-요오드(Zn||I2) 전지의 성능을 향상시키기 위해 할로겐 첨가제 없이 N-메틸포름아미드를 공용매로 사용하는 전해질 설계를 제안했다. 이 전략으로 ZnSO4 수계 전해질에서 분극과 I2/IO3− 전환 반응의 느린 반응속도 문제를 개선했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253862446",
+      "source": "openalex",
+      "title": "Gap-intercalated contacts enable high-gain two-dimensional analog transistors",
+      "url": "https://doi.org/10.1038/s41467-026-81301-1",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1038/s41467-026-81301-1",
+      "authors": [
+        "Zhihong Cao",
+        "Huihui Yu",
+        "Yanzhe Zhang",
+        "Shucao Lu",
+        "Jinsen Shang",
+        "Hang Zhao"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": null,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-81301-1",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81301-1/MediaObjects/41467_2026_81301_Fig1_HTML.png",
+        "cached": "img/W7253862446.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81301-1"
+      },
+      "summary_ko": "갭 삽입형(gap-intercalated) 접촉을 이용해 고이득 2차원 아날로그 트랜지스터를 구현하는 반도체 소자 연구로 보인다 (제목 기반 추정).",
+      "relevant": false
+    },
+    {
+      "id": "W7253836969",
+      "source": "openalex",
+      "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
+      "url": "https://doi.org/10.1038/s41467-026-80020-x",
+      "published": "2026-12-21",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1038/s41467-026-80020-x",
+      "authors": [
+        "Haldrian Iriawan",
+        "Louis Ah",
+        "Antonia Herzog",
+        "Sunmoon Yu",
+        "Alexander Nitsche",
+        "Daniel Jia Zheng"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Lithium-mediated N 2 reduction offers a route to low-carbon ammonia, but extending it beyond ether electrolytes requires understanding how solid-electrolyte interphase (SEI) composition regulates reactant transport and lithium metal (Li) corrosion. Here we show, by comparing Li plating/stripping and ammonia production across diverse aprotic solvents and using ethanol as the proton donor, that weaker Li + ion solvation promotes more reversible Li plating/stripping and higher ammonia Faradaic efficiencies at ambient pressure with 1% ethanol. N,N -dimethyltrifluoromethanesulfonamide (DMTMSA) and diglyme achieve ammonia Faradaic efficiency above 90% at 15 bar N 2 when ethanol concentration is adjusted to balance N 2 and H + transport, whereby the dissolution of ethanol-soluble components (e.g. Li 2 S) restructures the SEI. Conversely, Fluoroethylene carbonate produces ≤ 2.0% ammonia Faradaic efficiency despite high Li plating/stripping ( > 99%) because its LiF- and Li 2 O-rich SEI resists ethanol-induced transformation, restricting N 2 and H + access to Li. By mechanistically resolving how electrolyte identity governs SEI composition, we establish proton-donor-induced SEI transformation as a strategy for balancing reactant transport, limiting Li corrosion, and enabling ammonia synthesis across broader electrolyte classes.",
+      "oa_status": "gold",
+      "oa_url": "https://www.nature.com/articles/s41467-026-80020-x.pdf",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-23",
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-80020-x/MediaObjects/41467_2026_80020_Fig1_HTML.png",
+        "cached": "img/W7253836969.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80020-x"
+      },
+      "summary_ko": "리튬 매개 질소 환원을 에테르 전해질을 넘어 확장하기 위해 고체 전해질 계면상(SEI) 조성이 반응물 수송과 리튬 금속 부식을 어떻게 조절하는지 규명했다. 다양한 비양성자성 용매에서 에탄올을 양성자 공여체로 사용해 리튬 도금/스트리핑과 암모니아 생성을 비교한 결과, 약한 리튬 이온 용매화가 더 가역적인 리튬 도금/스트리핑과 높은 암모니아 패러데이 효율을 촉진함을 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253836504",
+      "source": "openalex",
+      "title": "Multipolar Functional Group Engineering Promotes Synergistic Ion Transport in Solid Polymer Electrolytes for High‐Voltage Sodium Metal Batteries",
+      "url": "https://doi.org/10.1002/adma.76214",
+      "published": "2026-12-20",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1002/adma.76214",
+      "authors": [
+        "Changxing Han",
+        "Borui Li",
+        "Xin Jin",
+        "Shuo Zhuo",
+        "Chang Su",
+        "Wenkai Song"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Polymer solid electrolytes are attractive for sodium metal batteries because of their inherent safety and processability. However, their practical application remains limited by insufficient sodium salt dissociation, sluggish Na+ transport, and unstable electrode-electrolyte interfaces. Here, we report a multipolar functional-group engineering strategy for synergistic ion transport by blending poly(2-methoxyethyl 2-cyanoacrylate) (PMECA), poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP), and sodium bis(fluorosulfonyl)imide (NaFSI). The cyano, ester, and ether groups with distinct polarities in PMECA promote sodium salt dissociation while facilitating Na+ migration across different coordination environments. As a result, the PMECA-based blend solid polymer electrolyte (PMECA-SPE) delivers an ionic conductivity of 0.541 mS cm- 1 at 30°C and promotes the formation of inorganic-rich interphases, thereby enabling stable interfaces toward both sodium metal anodes and high-voltage cathodes. Consequently, the Na||Na symmetric cell sustains stable cycling for over 4000 h, while the Na3V2(PO4)3 (NVP)||Na cell retains 97% capacity after 1600 cycles at 2 C and maintains stable long-term operation over 5000 h. Even with the high-voltage Na3V2(PO4)2F3 (NVPF) cathode at 4.3 V, the PMECA-SPE maintains excellent cycling stability. This work provides an effective molecular design strategy for developing high-performance polymer solid electrolytes for sodium metal batteries.",
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.76214",
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "고전압 소듐 금속 전지용 고체 고분자 전해질에서 나트륨염 해리 부족, 느린 Na+ 수송, 불안정한 전극-전해질 계면 문제를 해결하기 위해 다극성 작용기 엔지니어링 전략을 제시했다. PMECA와 PVDF-HFP 등을 블렌딩하여 상호 협력적인 이온 수송을 구현했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253870989",
+      "source": "openalex",
+      "title": "Lithium‐Deficient Amorphous ZrCl 4 – x Li 2 O Solid Electrolytes Enabling All‐Solid‐State Batteries Beyond 4.5 V",
+      "url": "https://doi.org/10.1002/adma.76177",
+      "published": "2026-12-20",
+      "topics": [],
+      "doi": "10.1002/adma.76177",
+      "authors": [
+        "Bing Li",
+        "Ting‐Ting Wu",
+        "Wenbo Ma",
+        "Cheng Chen",
+        "Yue Jiang",
+        "Sijie Guo"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Solid-state electrolytes are central to realizing high-performance all-solid-state batteries (ASSBs), requiring high ionic conductivity, a wide electrochemical stability window, and effective cathode interfacial contact. Here, we report a lithium-deficient amorphous zirconium oxychloride electrolyte, ZrCl4-0.7Li2O, with a room-temperature ionic conductivity of 2.23 mS cm-1 and an activation energy of 0.22 eV. Detailed structural characterization reveals that the conductivity maximum at Li/Zr = 1.4 is associated with a homogeneous Li+ population (∼100%), favoring rapid Li+ transport over that in lithium-richer ZrCl4-Li2O. Suppression of LiCl precipitation preserves favorable Cl--rich Li+ hopping environments and minimizes insulating domains that may increase interfacial current inhomogeneity and drive oxygen-triggered oxidative degradation. ASSBs with LiNi0.92Co0.04Mn0.04O2 deliver 211.69 mAh g-1 at 4.5 V and 0.1 C, retaining 83.97% after 2000 cycles at 5 C. LiCoO2-based cells maintain 85.07% after 100 cycles at 4.8 V. These results establish lithium-deficient composition control as an effective and mechanistically grounded strategy for high-voltage amorphous oxyhalide SSEs.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "4.5V 이상의 전고체전지를 구현하기 위한 리튬-결핍 비정질 ZrCl4-xLi2O 고체 전해질을 보고했다. Li/Zr 비율 조절을 통해 상온 이온전도도 2.23 mS/cm, 활성화 에너지 0.22 eV를 달성했으며, 넓은 전기화학적 안정성 창과 우수한 양극 계면 접촉 특성을 확인했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253822719",
+      "source": "openalex",
+      "title": "Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries",
+      "url": "https://doi.org/10.1002/adma.76200",
+      "published": "2026-12-20",
+      "topics": [
+        "li-metal",
+        "lfp",
+        "ncm"
+      ],
+      "doi": "10.1002/adma.76200",
+      "authors": [
+        "Kunchi Xie",
+        "Yimu Zhang",
+        "Wenjie Lin",
+        "Qiang Gao",
+        "Jie Zhao",
+        "Zhenyu Huang"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Solid-state lithium-metal batteries (SSLMBs) hold promise owing to the compatibility of solid-state polymer electrolytes (SHPE) with high-specific-capacity electrode materials. However, their practical deployment is hindered by interfacial damage and ion-transport failure caused by the periodic volume expansion of high-capacity electrodes during (de)lithiation. This study presents a self-healing poly(thiourea)-based SHPE constructed via dynamic bond chemistry regulation. Introducing dynamic covalent bonds (thiourea and disulfide) and non-covalent hydrogen bonds into the molecular backbone achieves efficient, room-temperature self-healing of multiple interfaces and electrolyte recycling. Crosslinking the linear version (L-SHPE) with a multi-amino crosslinker yields a three-dimensional (3D) crosslinked network (C-SHPE). This structure significantly enhances the mechanical stiffness (Young's modulus = 15 GPa). Moreover, the highly polar thiourea bonds enable the C-SHPE to achieve a high ionic conductivity of 0.58 mS cm-1. Consequently, the Li||LiFePO4 cell (LFP, 10 mg cm-2) maintained stable operation for over 1000 cycles. Benefiting from an oxidation onset potential of 4.85 V, Li||LiNi0.8Co0.1Mn0.1O2 (NCM811, 12 mg cm-2) cells cycled at 4.3 and 4.5 V retained 80.7% and 78.6% of their initial capacities after 400 and 300 cycles, respectively. Furthermore, the 1.5 Ah Li||NCM811 pouch cell retained 90.3% capacity after 80 cycles and successfully passed the nail penetration abuse test.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "전고체 리튬 금속 전지용 자가치유형 폴리(티오요소) 고분자 전해질을 동적 결합 화학 기반으로 개발했다. 티오요소·이황화 결합과 수소 결합을 도입해 상온에서 다중 계면의 자가치유와 전해질 재활용이 가능하며, 가교 구조(C-SHPE)는 15 GPa의 영률과 0.58 mS/cm의 이온전도도를 보였다. Li||LFP 셀은 1000회 이상, Li||NCM811 셀은 4.3V 및 4.5V에서 각각 400회·300회 후 80.7%·78.6%의 용량 유지율을 보였고, 1.5Ah 파우치셀은 못 관통 시험을 통과했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7252682102",
+      "source": "openalex",
+      "title": "Fundamental principles of metal-based interfacial engineering in anode-free sodium batteries",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112718",
+      "published": "2026-12-17",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1016/j.nanoen.2026.112718",
+      "authors": [
+        "Binkai Chen",
+        "Dengjing Yu",
+        "Hehe Zhang",
+        "Haiyan Wang",
+        "Yanjiao Ma"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-23",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 소듐 전지에서 금속 기반 계면 엔지니어링의 기본 원리를 다룬 연구로 보인다 (제목 기반 추정).",
+      "relevant": true
+    }
+  ]
+}
