@@ -378,7 +378,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76214",
+        "cached": "img/W7253836504.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76214"
+      },
       "summary_ko": "고전압 소듐 금속 전지용 고체 고분자 전해질에서 나트륨염 해리 부족, 느린 Na+ 수송, 불안정한 전극-전해질 계면 문제를 해결하기 위해 다극성 작용기 엔지니어링 전략을 제시했다. PMECA와 PVDF-HFP 등을 블렌딩하여 상호 협력적인 이온 수송을 구현했다.",
       "relevant": true
     },
@@ -438,7 +444,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76200",
+        "cached": "img/W7253822719.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76200"
+      },
       "summary_ko": "전고체 리튬 금속 전지용 자가치유형 폴리(티오요소) 고분자 전해질을 동적 결합 화학 기반으로 개발했다. 티오요소·이황화 결합과 수소 결합을 도입해 상온에서 다중 계면의 자가치유와 전해질 재활용이 가능하며, 가교 구조(C-SHPE)는 15 GPa의 영률과 0.58 mS/cm의 이온전도도를 보였다. Li||LFP 셀은 1000회 이상, Li||NCM811 셀은 4.3V 및 4.5V에서 각각 400회·300회 후 80.7%·78.6%의 용량 유지율을 보였고, 1.5Ah 파우치셀은 못 관통 시험을 통과했다.",
       "relevant": true
     },
