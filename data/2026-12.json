@@ -445,7 +445,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-24",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80412",
+        "cached": "img/W7254008630.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80412"
+      },
       "summary_ko": "전고체 리튬-황전지에서 전기화학적으로 활성인 CoS2 도메인을 Li2S와 결합한 산화환원 결합형 황화물 이종계면을 구성해, Li2S의 낮은 이온/전자전도도와 높은 활성화 분극 문제를 해소했다. 이 계면 설계로 Li2S 활성화를 가속하고 전환 반응의 분극을 억제하여, 최적화된 복합 양극이 0.05C에서 1014.5 mAh/g의 용량과 2C 2500사이클 후 91.2%의 용량 유지율을 달성했다.",
       "relevant": true
     },
