@@ -1,8 +1,209 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-23T01:08:00+00:00",
-  "count": 273,
+  "generated_at": "2026-12-24T01:16:01+00:00",
+  "count": 287,
   "papers": [
+    {
+      "id": "crossref:10.1039/d6ee06799a",
+      "source": "crossref",
+      "title": "Asymmetric Electrolyte Design for Lithium Metal Batteries: From Molecular/Ionic Asymmetry to Topological Asymmetry",
+      "url": "https://doi.org/10.1039/d6ee06799a",
+      "published": "2026-12-23",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1039/d6ee06799a",
+      "authors": [
+        "Qi Zhang",
+        "Tengfei Bian",
+        "Yabo He",
+        "Xiaoying Hu",
+        "Wei Wei",
+        "Yong Zhao"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Lithium metal batteries (LMBs) leveraging the ultrahigh theoretical specific capacity and lowest redox potential of lithium metal anodes, are critical for breaking through the energy density ceiling of conventional lithium-ion...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "리튬 금속 전지(LMB)의 전해질을 분자/이온 수준의 비대칭성에서 위상학적 비대칭성까지 체계적으로 설계하는 전략을 다룬 리뷰다. 리튬 금속 음극의 높은 이론 용량과 낮은 산화환원 전위를 활용해 기존 리튬이온전지의 에너지밀도 한계를 돌파하기 위한 전해질 화학적 접근을 정리한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253994073",
+      "source": "openalex",
+      "title": "Probiotic Lactobacillus xujianguonis alleviates experimental colitis via restoration of vitamin B6 and γ-linolenic acid metabolism",
+      "url": "https://doi.org/10.1038/s41467-026-80848-3",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80848-3",
+      "authors": [
+        "Xiaoying Lin",
+        "Mingchao Xu",
+        "Na Wang",
+        "Zheyu Yuan",
+        "Xiaohui Zhou",
+        "Ruiting Lan"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Higher abundance of gut Lactobacillus correlates with milder ulcerative colitis (UC) symptoms, yet the mediating metabolites and mechanisms remain poorly defined. Here we show that administration of Lactobacillus xujianguonis strains HT111-2 or 06-2 alleviates disease severity and restores inflammatory cytokine balance in dextran sulfate sodium (DSS)-induced colitis and humanized fecal microbiota transplantation (FMT) mice, with improved intestinal barrier integrity in the DSS model, accompanied by modulation of inflammation-related transcriptional pathways and partial restoration of gut microbiota composition. Cecal metabolomics shows that L. xujianguonis restores vitamin B6 (VB6) metabolism. Integrated colonic transcriptomics and serum metabolomics further reveals that the intervention also restores colonic FADS2-driven n-6 PUFA metabolism and is accompanied by higher circulating γ-linolenic acid (GLA). Supplementation with VB6 or GLA, or pharmacological ERK inhibition, independently recapitulates key protective effects, associated with increased pyridoxal kinase (PDXK) expression, reduced ERK phosphorylation and IL-33. Serum profiling of UC patients shows significantly reduced 4-pyridoxic acid (4-PA) and PDXK levels, along with elevated IL-33, whereas GLA levels show a stepwise decline across healthy controls, non-severe UC and severe UC. Together, these findings support metabolite-associated modulation of PDXK-ERK-IL-33 signaling and identify L. xujianguonis as a candidate microbiota-targeted probiotic for UC.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-80848-3",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "배터리와 무관한 생명과학 논문으로, 프로바이오틱 균주 Lactobacillus xujianguonis가 비타민 B6 및 감마리놀렌산 대사 회복을 통해 궤양성 대장염 모델에서 염증을 완화함을 보고한다. PDXK-ERK-IL-33 신호 경로 조절이 핵심 보호 기전으로 제시된다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253995785",
+      "source": "openalex",
+      "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
+      "url": "https://doi.org/10.1021/jacs.6c17573",
+      "published": "2026-12-22",
+      "topics": [
+        "li-metal",
+        "ncm"
+      ],
+      "doi": "10.1021/jacs.6c17573",
+      "authors": [
+        "Yifeng An",
+        "Chi Fang",
+        "Wenchao Hu",
+        "Hsingkai Chu",
+        "Zhenrong Mai",
+        "Yang Yang"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "The pursuit of high-energy-density batteries requires coupling lithium metal with high-voltage positive electrodes, yet their strongly reducing and oxidizing interfaces impose conflicting requirements on electrolyte chemistry. In conventional carbonate electrolytes, passive ion redistribution during electrode polarization can leave the electric double layer (EDL) dominated by solvent and progressively depleted of interphase-forming anions, thereby favoring unstable solvent-derived interphases. Here, we use the multivalent Lewis-acidic In3+ as a multiscale EDL regulator to convert this passive response into a potential-responsive, multiscale anionic interfacial reconstruction. Preferential interfacial accumulation of the multiscale EDL regulator promotes functional-anion organization within the compact region, whereas In3+-induced partial ring-opening polymerization of propylene carbonate restricts long-range free-anion migration while preserving Li+-coupled transport through the diffuse region. The coordinated regulation of compact-region adsorption and diffuse-region transport establishes an EDL that reversibly reconstructs with electrode polarization while sustaining anionic availability near the reaction interface. The resulting EDL chemistry forms an inorganic-rich solid-electrolyte interphase on the lithium metal electrode. Consequently, the Coulombic efficiency of lithium plating/stripping increases from 76.4% to 99.1%, while 4.2 Ah Li||NCM92 pouch cells deliver an energy density of 511.5 Wh kg-1. This work establishes the coupling of potential-responsive compact-region adsorption and diffuse-region ion transport as an EDL-design principle for high-energy lithium-metal batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "다가 루이스산 양이온 In3+을 전기이중층(EDL) 조절제로 활용해 전극 분극에 따라 가역적으로 재구성되는 전위 반응형 음이온 계면을 구현했다. 조밀층 흡착과 확산층 이온수송을 동시에 제어함으로써 무기물이 풍부한 SEI를 형성하여, 리튬 탈삽입 쿨롱효율을 76.4%에서 99.1%로 높이고 Li||NCM92 파우치셀에서 511.5 Wh/kg의 에너지밀도를 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253952546",
+      "source": "openalex",
+      "title": "Mechanism of human NTCP inhibition by high-affinity inhibitor",
+      "url": "https://doi.org/10.1038/s41467-026-80910-0",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80910-0",
+      "authors": [
+        "Jiaxuan Xu",
+        "Haowen Zhang",
+        "Miao Wei",
+        "Yuliang Tang",
+        "Xianhe Zhang",
+        "Xiaoguang Lei"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "The sodium taurocholate co-transporting polypeptide (NTCP) is a key hepatic bile acid transporter. It also serves as the functional receptor for hepatitis B and D virus (HBV/HDV) entry, making it an important target for antiviral and metabolic disease therapy. However, the structural basis for small-molecule inhibition of NTCP remains unclear. Here, we report the cryo‑EM structure of human NTCP in complex with a high‑affinity benzothiadiazepine‑based inhibitor, NTCPi‑1, at 2.90 Å overall resolution. NTCPi‑1 binds at the interface between the core and panel domains of NTCP, stabilizing the transporter in an inward‑facing conformation. This binding sterically occludes the bile acid‑translocation pathway and disrupts the viral preS1-binding site, thereby inhibiting both bile acid transport and HBV/HDV preS1-NTCP engagement. Structural and mutagenesis analyses reveal key residues that contribute to the high selectivity of NTCPi-1 over the closely related apical sodium‑dependent bile acid transporter (ASBT). Furthermore, structure‑guided modifications of NTCPi‑1 led to optimized inhibitors with improved potency. Here, our findings elucidate a selective, conformation‑trapping mechanism of NTCP inhibition and provide a structural framework for the rational development of oral therapeutics targeting NTCP in liver diseases and viral hepatitis.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-80910-0",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "배터리와 무관한 구조생물학 논문으로, 인간 담즙산 수송체 NTCP와 고친화도 저해제 NTCPi-1의 cryo-EM 복합체 구조를 2.90 Å 해상도로 규명했다. 이 저해제는 담즙산 수송 경로와 B형/D형 간염 바이러스의 preS1 결합 부위를 동시에 차단하는 기전을 가지며, 구조 기반 개량을 통해 활성이 향상된 유도체도 제시했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253940506",
+      "source": "openalex",
+      "title": "Ion-modulated transport in functionalized vermiculite membranes for selective lithium extraction",
+      "url": "https://doi.org/10.1038/s41467-026-80315-z",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1038/s41467-026-80315-z",
+      "authors": [
+        "Yining Liu",
+        "Shelvey Swett",
+        "Bratin Sengupta",
+        "Yuqin Wang",
+        "Min A Kim",
+        "Rameshwar L. Kumawat"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "Two-dimensional (2D) laminar membranes are promising for selective lithium extraction from aqueous resources owing to their tunable subnanometer transport channels that enable precise ion separation. However, realistic lithium separation is often complicated by coexisting ions at much higher concentrations, which are typically regarded as interferents, yet their interactions with membranes can dynamically reshape local structural and chemical environments, providing an underexploited opportunity to regulate transport. Here we report phosphoryl-functionalized vermiculite membranes that leverage coexisting ions to modulate transport, achieving Li + /Mg 2+ selectivity of 282.5 in diffusion dialysis and Li⁺/Na⁺ selectivity of 11.8 in electrodialysis. We demonstrate that monovalent alkali metal cations can effectively lock interlayers to significantly reduce multivalent cations partitioning with larger hydrated sizes, leading to sorption-dominated Li + /Mg 2+ separation in both diffusion dialysis and electrodialysis. Further direct experimental interaction studies reveal distinct monovalent cation binding strengths with the phosphoryl functional groups, which differentiate electrophoretic mobility and enable Li + /Na + and Li + /K + separation in electrodialysis. Highly selective lithium separation against both multivalent and monovalent cations is achieved simultaneously through ion-modulated transport, establishing a mechanistic handle for tuning ion separation and guiding the design of next-generation ion-selective membranes.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-80315-z",
+      "license": "cc-by",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "인산기로 기능화된 버미큘라이트 2차원 라미네이트 막에서 공존 이온이 층간 구조를 재편하도록 유도해 선택적 리튬 추출을 달성한 연구다. Li+/Mg2+ 및 Li+/Na+ 선택도를 동시에 높이는 이온변조 수송 메커니즘을 제시했으나, 전극 소재가 아닌 수계 자원으로부터의 리튬 분리·추출 공정을 다룬다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253925981",
+      "source": "openalex",
+      "title": "Harnessing dipole interactions in imine-based COF-modified PP separators for stable potassium metal batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105750",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105750",
+      "authors": [
+        "Jianlu Sun",
+        "Yichen Du",
+        "Yuehua Man",
+        "Mengran Tan",
+        "Shiang Chen",
+        "Haijie Qi"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "이민 기반 공유결합성유기골격체(COF)로 개질한 폴리프로필렌 분리막의 쌍극자 상호작용을 활용해 칼륨 금속 전지의 안정성을 향상시킨 연구다. 리튬이나 나트륨이 아닌 칼륨 금속 전지를 대상으로 한다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253994129",
+      "source": "openalex",
+      "title": "Electric vehicles accelerate pavement damage but deliver net climate and cost benefits",
+      "url": "https://doi.org/10.1038/s41467-026-79087-3",
+      "published": "2026-12-22",
+      "topics": [],
+      "doi": "10.1038/s41467-026-79087-3",
+      "authors": [
+        "Jin Li",
+        "Wentao He",
+        "João Santos",
+        "Qian Xiang",
+        "Xiaowei Chen",
+        "Huailei Cheng"
+      ],
+      "venue": "Nature Communications",
+      "abstract_en": "The transition to electric vehicles (EVs) is central to transport decarbonization but introduces an overlooked trade-off in the infrastructure-vehicle system. EVs, especially battery-electric trucks, impose higher axle loads, accelerating pavement damage, yet deliver superior energy efficiency and lower well-to-wheel emissions. Using large-scale pavement performance data, survival analysis, and machine learning within a life-cycle framework, we show that full-fleet electrification increases deterioration risks across all pavement types, with probabilities exceeding 90% for concrete faulting under high battery-weight scenarios. However, life-cycle analyses under the modeled system boundary reveal that EV adoption reduces greenhouse gas emissions and system costs with 79-89% and >96% probability, respectively, depending on pavement type and electricity grid mix. On average, emissions and costs attributable to pavement-vehicle interactions decrease by up to 26.3% and 50.3%. These findings highlight the duality of EV adoption, straining infrastructure while enhancing climate and economic outcomes, and point to battery weight reduction as a key strategy for sustainable transport electrification.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79087-3",
+      "license": "cc-by-nc-nd",
+      "journal_id": "S64187185",
+      "journal_metric": 16.94,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "배터리 소재가 아닌 인프라/정책 분석 논문으로, 전기차(특히 배터리 전기트럭)의 높은 축하중이 포장 손상을 가속화하지만 수명주기 관점에서는 온실가스 배출과 비용을 순감소시킨다는 트레이드오프를 대규모 포장성능 데이터와 생존분석, 머신러닝으로 정량화했다.",
+      "relevant": false
+    },
     {
       "id": "crossref:10.1039/d6ee05704g",
       "source": "crossref",
@@ -145,7 +346,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81171-7/MediaObjects/41467_2026_81171_Fig1_HTML.png",
+        "cached": "img/W7253883566.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81171-7"
+      },
       "summary_ko": "신경세포 수지상돌기에서 Rheb가 엔도솜-라이소좀 경로를 따라 이동하는 과정이 Group I mGluR에 의한 mTORC1 활성화를 매개한다는 사실을 밝힌 신경생물학 연구이다.",
       "relevant": false
     },
@@ -175,7 +381,12 @@
       "journal_id": "S103895331",
       "journal_metric": 22.23,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02814-0/MediaObjects/41563_2026_2814_Fig1_HTML.png",
+        "cached": "img/W7253808814.jpg",
+        "license": null,
+        "attribution": "Nature Materials — https://doi.org/10.1038/s41563-026-02814-0"
+      },
       "summary_ko": "전고체 리튬 금속 전지용 흑연계(graphitic) 양극에서 가역적인 불소 화학을 활용하는 연구로 보인다 (제목 기반 추정).",
       "relevant": true
     },
@@ -209,6 +420,36 @@
       "relevant": true
     },
     {
+      "id": "W7254008630",
+      "source": "openalex",
+      "title": "Redox‐Coupled Li 2 S–CoS 2 Heterointerfaces Enable Fast and Durable Sulfur Conversion in All‐Solid‐State Lithium–Sulfur Batteries",
+      "url": "https://doi.org/10.1002/adfm.80412",
+      "published": "2026-12-21",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/adfm.80412",
+      "authors": [
+        "Yuan Gao",
+        "Yue Wu",
+        "Yuan Liu",
+        "Mingyu Zhang",
+        "Huiqiang Qi",
+        "Xijie Liu"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "All‐solid‐state lithium–sulfur batteries (ASSLSBs) offer a promising route toward safe and high‐energy‐density storage, but their performance is limited by sluggish solid‐state sulfur conversion and inefficient phase contact within composite cathodes. Li 2 S is an attractive prelithiated sulfur cathode material, yet its low intrinsic Li + /e − conductivities, coupled with high activation polarization, limit its electrochemical accessibility and slow its conversion in sulfide composite cathodes. Here, a redox‐coupled sulfide heterointerface is constructed by integrating electrochemically active CoS 2 domains with Li 2 S. Microscopic characterization reveals intimate contact between CoS 2 ‐rich domains and the Li 2 S‐rich matrix, providing a nanoscale framework for coupled sulfur conversion. Electrochemical, spectroscopic, and theoretical analyses reveal that this interfacial design accelerates Li 2 S activation, suppresses conversion‐related polarization, and facilitates reversible sulfur‐species evolution. Consequently, the optimized LSC90 cathode delivers a high capacity of 1014.5 mAh g −1 at 0.05 C and retains 91.2% of the post‐activation capacity after 2500 cycles at 2 C, together with sustained high‐loading operation. This work highlights redox‐coupled sulfide heterointerfaces as an effective strategy for facilitating durable solid‐state sulfur conversion.",
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.80412",
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "전고체 리튬-황전지에서 전기화학적으로 활성인 CoS2 도메인을 Li2S와 결합한 산화환원 결합형 황화물 이종계면을 구성해, Li2S의 낮은 이온/전자전도도와 높은 활성화 분극 문제를 해소했다. 이 계면 설계로 Li2S 활성화를 가속하고 전환 반응의 분극을 억제하여, 최적화된 복합 양극이 0.05C에서 1014.5 mAh/g의 용량과 2C 2500사이클 후 91.2%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
       "id": "W7253853184",
       "source": "openalex",
       "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
@@ -232,8 +473,41 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80381-3/MediaObjects/41467_2026_80381_Fig1_HTML.png",
+        "cached": "img/W7253853184.jpg",
+        "license": "cc-by",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80381-3"
+      },
       "summary_ko": "대장암에 대한 점막 면역과 전신 면역을 동시에 활성화하는 경구용 실크 단백질 보조제 나노백신을 개발한 면역항암 연구이다.",
+      "relevant": false
+    },
+    {
+      "id": "W7253814646",
+      "source": "openalex",
+      "title": "Ligand-exchange-driven heterophase solid electrolyte for fast-charging and ultra-stable all-solid-state batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105742",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105742",
+      "authors": [
+        "Wenjin Li",
+        "Shiming Huang",
+        "Qingmei Xiao",
+        "Ruonan Zhang",
+        "Hong Yu",
+        "Guangliang Gary Liu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "리간드 교환을 통해 형성된 이종상 고체전해질을 이용하여 급속충전이 가능하고 장기 안정성을 갖는 전고체전지를 구현하는 연구로 보인다. (제목 기반 추정)",
       "relevant": false
     },
     {
@@ -260,7 +534,12 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81318-6/MediaObjects/41467_2026_81318_Fig1_HTML.png",
+        "cached": "img/W7253812219.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81318-6"
+      },
       "summary_ko": "6전자 I−/I2/IO3− 산화환원 화학을 기반으로 한 수계 아연-요오드(Zn||I2) 전지의 성능을 향상시키기 위해 할로겐 첨가제 없이 N-메틸포름아미드를 공용매로 사용하는 전해질 설계를 제안했다. 이 전략으로 ZnSO4 수계 전해질에서 분극과 I2/IO3− 전환 반응의 느린 반응속도 문제를 개선했다.",
       "relevant": false
     },
@@ -288,8 +567,71 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-81301-1/MediaObjects/41467_2026_81301_Fig1_HTML.png",
+        "cached": "img/W7253862446.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-81301-1"
+      },
       "summary_ko": "갭 삽입형(gap-intercalated) 접촉을 이용해 고이득 2차원 아날로그 트랜지스터를 구현하는 반도체 소자 연구로 보인다 (제목 기반 추정).",
+      "relevant": false
+    },
+    {
+      "id": "W7253972902",
+      "source": "openalex",
+      "title": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
+      "url": "https://doi.org/10.1021/jacs.6c22322",
+      "published": "2026-12-21",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1021/jacs.6c22322",
+      "authors": [
+        "Fang Dong",
+        "Minwen Yang",
+        "Yi Pei",
+        "Dongzhi Li",
+        "Dongyang Chen",
+        "Qingwei Zhang"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate how interfacial hydration initiates and drives the structural degradation of Na2+2δFe2-δ(SO4)3 (NFS) cathode. Atmosphere-decoupling experiments identify H2O, rather than O2 or CO2, as the dominant degradation trigger. Time-resolved structural characterization and atomistic simulations reveal that interfacial hydration initially perturbs the local Na coordination environment near the surface, induces rearrangement of the Na sublattice, and is accompanied by a progressive loss of local Fe-O coordination order. As hydration proceeds, these localized perturbations further trigger Na/Fe redistribution and multiphase reconstruction, leading to the formation of Na2Fe(SO4)2·4H2O, Na6Fe(SO4)4, and related products. The resulting multiphase structure and interfacial disorder jointly impede ionic and electronic transport, ultimately leading to irreversible structural and electrochemical degradation. These results suggest that stabilizing the hydration-sensitive near-surface coordination environment could interrupt degradation at its origin. We therefore use redox-inactive Zn2+ as an isovalent Fe-site modifier and introduce it preferentially into this region by ion exchange, establishing a surface-enriched compositional gradient while largely preserving the Fe-redox-active bulk framework. The Zn gradient regulates localized interfacial hydration, suppresses multiphase reconstruction, and markedly enhances electrochemical durability, enabling 86.6% capacity retention after 4000 cycles at 5 C and preserving the alluaudite phase after 96 h, even at 60% relative humidity. These findings show that selectively stabilizing the regions where moisture-induced degradation originates offers an effective strategy for improving the environmental stability of polyanionic electrodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "알루아우다이트형 나트륨철황산염(Na2+2δFe2-δ(SO4)3) 양극의 수분 유발 열화 기구를 규명했으며, H2O가 O2나 CO2보다 지배적인 열화 트리거임을 확인했다. 계면 수화가 Na 배위환경 교란과 Fe-O 배위질서 저하를 유발해 다상 재구성으로 이어지며, Zn2+을 표면에 농화된 등가 치환 원소로 도입해 열화를 억제함으로써 5C에서 4000사이클 후 86.6%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253892058",
+      "source": "openalex",
+      "title": "Dynamic coordination-field relay enables ultra-wide-temperature (-40 ∼ 80°C) fast-charging sodium-ion batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105741",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105741",
+      "authors": [
+        "Fuqiang Li",
+        "Zhichao Li",
+        "Yanyu Sun",
+        "Mushun Chen",
+        "Cheng Yang",
+        "Yu Liu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "동적 배위장 릴레이 개념을 통해 -40~80°C의 초광범위 온도 범위에서 급속충전이 가능한 나트륨이온전지를 구현하는 연구로 보인다. (제목 기반 추정)",
       "relevant": false
     },
     {
@@ -318,8 +660,43 @@
       "journal_id": "S64187185",
       "journal_metric": 16.94,
       "first_seen": "2026-12-23",
-      "image": null,
+      "image": {
+        "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-80020-x/MediaObjects/41467_2026_80020_Fig1_HTML.png",
+        "cached": "img/W7253836969.jpg",
+        "license": "cc-by-nc-nd",
+        "attribution": "Nature Communications — https://doi.org/10.1038/s41467-026-80020-x"
+      },
       "summary_ko": "리튬 매개 질소 환원을 에테르 전해질을 넘어 확장하기 위해 고체 전해질 계면상(SEI) 조성이 반응물 수송과 리튬 금속 부식을 어떻게 조절하는지 규명했다. 다양한 비양성자성 용매에서 에탄올을 양성자 공여체로 사용해 리튬 도금/스트리핑과 암모니아 생성을 비교한 결과, 약한 리튬 이온 용매화가 더 가역적인 리튬 도금/스트리핑과 높은 암모니아 패러데이 효율을 촉진함을 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253841637",
+      "source": "openalex",
+      "title": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105747",
+      "published": "2026-12-21",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1016/j.ensm.2026.105747",
+      "authors": [
+        "Byeong Guk Kim",
+        "So‐Jeong Im",
+        "Young-Oh Kim",
+        "Chul-Ho Lee",
+        "Ji-Hyun Yu",
+        "Hye Jung Lee"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "황화물계 전고체전지에서 실리콘-그래핀 이중기능 계면 구조를 도입해 리튬 금속 음극과 고체전해질 사이의 안정적인 계면을 형성하는 전략을 제시하는 연구로 보인다. (제목 기반 추정)",
       "relevant": true
     },
     {
@@ -481,6 +858,36 @@
       "image": null,
       "summary_ko": "폴리아크릴산, 폴리에틸렌옥사이드, 리그노설폰산나트륨의 복합화를 통해 가역적 가교 구조를 갖는 내충격 엘라스토머를 개발했다. 충격 시 먼저 강성화되어 하중을 넓게 분산시킨 뒤 동적 수소결합 교환과 나노입자 변형을 통해 에너지를 소산시킨다. 이를 통해 기존 실리콘 고무 대비 우수한 내충격 성능을 보였다.",
       "relevant": false
+    },
+    {
+      "id": "W7252837935",
+      "source": "openalex",
+      "title": "Structurally compatible surface-to-bulk gradient architecture for stabilizing ultrahigh-nickel layered oxide cathodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105740",
+      "published": "2026-12-18",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1016/j.ensm.2026.105740",
+      "authors": [
+        "Meng Yao",
+        "Yiyang Peng",
+        "Shucheng Liu",
+        "Chen Li",
+        "Linlin Xue",
+        "Kuiming Liu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "구조적으로 양립 가능한 표면-벌크 구배 구조를 설계하여 초고니켈 층상산화물 양극의 안정성을 향상시키는 연구로 보인다. (제목 기반 추정)",
+      "relevant": true
     },
     {
       "id": "W7252859588",
@@ -993,6 +1400,34 @@
       },
       "summary_ko": "리튬금속전지의 탄산염 전해질-리튬 음극 계면 불안정성을 해결하기 위해 3차원 비평면 이온성 첨가제를 이용한 분자 설계 전략을 제시한 연구. 입체장애가 큰 양이온은 외부 헬름홀츠층에서 Li+ 플럭스를 조절하고 작은 음이온은 내부 헬름홀츠층에 침투해 무기질 중심 SEI를 형성하는 이중 메커니즘을 제안했다. FPB 첨가제 적용 시 Li||Li 대칭전지는 1500시간 이상, Li||NCM811 완전전지는 1C에서 400사이클 이상 안정적으로 구동되었다.",
       "relevant": true
+    },
+    {
+      "id": "W7252737574",
+      "source": "openalex",
+      "title": "Molecular bridge design of coupling Zn2+ solvation and interfacial electron transfer for extreme-temperature zinc batteries",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112720",
+      "published": "2026-12-17",
+      "topics": [],
+      "doi": "10.1016/j.nanoen.2026.112720",
+      "authors": [
+        "Jiali Wang",
+        "Helong Jiang",
+        "Jiawei Mu",
+        "Xuri Wang",
+        "Miao Yu",
+        "Yan Dai"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-24",
+      "image": null,
+      "summary_ko": "Zn2+ 용매화 구조와 계면 전자전달을 결합하는 분자 브릿지 설계를 통해 극한 온도 환경에서도 작동 가능한 아연전지를 구현하는 연구로 보인다. (제목 기반 추정)",
+      "relevant": false
     },
     {
       "id": "W7252665990",
