@@ -58,7 +58,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80471",
+        "cached": "img/W7254168594.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80471"
+      },
       "summary_ko": "극한 온도에서 작동하는 리튬 금속 전지를 위해 음이온이 풍부하고 느슨한 용매화 구조를 갖는 전해질 전략을 제안한다. DTF를 희석제로 도입하여 Li+ 탈용매화를 촉진하고 LiF/LiBxOy가 풍부한 양극/음극 계면을 형성함으로써, Li||NCM94 전지가 영하 60도에서 60도까지 4.7V 고전압에서 안정적으로 구동하며 영하 60도에서 160사이클 후 84.6%, 60도에서 130사이클 후 80.2%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -177,7 +183,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80424",
+        "cached": "img/W7254209435.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80424"
+      },
       "summary_ko": "애노드-프리 소듐 금속 전지의 고전압 양극 및 애노드-프리 계면 안정화를 위해 음이온이 풍부한 용매화 구조 설계 전략을 제시한다. 약한 용매 배위와 고농도 NaPF6(3.0M, DME/DEE 용매)를 결합하여 PF6- 음이온의 Na+ 용매화 쉘 참여를 증대시켰으며, Na||NFM 전지는 200사이클 후 84.1%, 애노드-프리 NFM||C@Al 전지는 100사이클 후 80%의 용량을 유지했다.",
       "relevant": true
     },
@@ -364,7 +376,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.71998",
+        "cached": "img/W7254205726.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.71998"
+      },
       "summary_ko": "소듐 금속 음극의 비균일한 이온 수송과 불안정한 계면 증착 문제를 해결하기 위해 계면상 생성 분리막을 개발한 연구이다. 폴리프로필렌 분리막에 WS2 층을 코팅하여 Na 금속과 접촉 시 자발적으로 Na2S/W 복합 계면층을 형성시킴으로써 덴드라이트 성장을 균일한 증착으로 전환시켰으며, Na‖Na 대칭 전지에서 2 mA/cm²로 1000시간 이상 안정적으로 작동하고 해수 전지 수명을 약 180시간에서 1000시간으로 연장시켰다.",
       "relevant": true
     },
@@ -395,7 +413,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76216",
+        "cached": "img/W7254172003.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76216"
+      },
       "summary_ko": "저온 고체 리튬 금속 전지의 느린 이온 전달 속도론 문제를 금속 황화물을 이용한 계면상 재구성으로 해결한 연구이다. Li 금속과 고체 전해질 사이에 리튬화된 LixWS2 계면층을 형성하여 1.48×10-3 S/cm의 높은 이온전도도와 0.66의 Li+ 이동수를 달성했으며, Li/LiNi0.8Co0.1Mn0.1O2 전지가 상온에서 영하 40도까지 77%의 용량을 유지했다.",
       "relevant": true
     },
@@ -425,7 +449,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76199",
+        "cached": "img/W7254192078.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76199"
+      },
       "summary_ko": "용융염 이온교환 합성에서 염이 완전히 녹기 전에 발생하는 premelting 이온교환이 O2형 LiCoO2 양극의 구조적 불균일성과 결함 형성에 미치는 영향을 규명한 연구이다. 가열 속도를 조절하여 premelting 반응 구간을 단축함으로써 보다 균일한 액상 매개 이온교환을 유도하였고, 이를 통해 4.65V에서 우수한 사이클 안정성과 율속 특성을 갖는 준안정 층상 양극을 구현했다.",
       "relevant": true
     },
@@ -545,7 +575,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-25",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72010",
+        "cached": "img/W7254196682.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72010"
+      },
       "summary_ko": "고전압 준고체 리튬 금속 전지를 위해 분자 클램프형 가교제를 적용한 폴리-DOL 전해질(DGEDC-PDOL)을 개발한 연구이다. 가교제의 에스터 작용기가 국부 이온 배위 환경을 조절하여 높은 Li+ 이동수와 균일한 리튬 증착 및 안정적인 SEI 형성을 유도했으며, Li||NCM811 전지가 4.5V 컷오프 전압에서 0.5C로 300사이클 후 92%, 1C로 600사이클 후 81%의 용량을 유지했다.",
       "relevant": true
     },
