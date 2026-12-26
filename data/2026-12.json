@@ -29,7 +29,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72008",
+        "cached": "img/W7253869291.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72008"
+      },
       "summary_ko": "Mn-Cu-Fe계 층상 산화물은 Ni-free 소듐이온전지 양극재로, Mn4+/Mn3+ 레독스를 배제해 안정성은 높지만 용량이 제한된다. 본 연구는 Na7/9Mn6/9-xCu2/9Fe1/9+xO2에서 Mn-Fe 비율에 따른 상 형성과 양이온 배열 변화를 X선/중성자 회절 및 PDF 분석으로 규명했다. Fe 함량이 높은 조성(MCF423)은 국소 구조가 평균 O3 모델과 어긋나며, 형태 제어 후 세 조성 중 가장 우수한 완전셀 성능을 보였다.",
       "relevant": true
     },
@@ -59,7 +65,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80415",
+        "cached": "img/W7254302330.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80415"
+      },
       "summary_ko": "하이니켈(Ni≥90%) 단결정 LiNi0.9Mn0.05Co0.05O2(NMC90)는 고온에서 열화학적 불안정성으로 인한 안전 문제가 있다. 본 연구는 100°C 이하에서 시작되는 계면 열화 및 전해질 분해 가스(H2, C2H4, CO2)에 의한 크로스토크 현상을 규명하고, Al계 및 B계 코팅으로 열화학적 안정 온도를 각각 60°C, 80°C까지 끌어올렸다. B계 코팅 NMC90은 단열 반응 열량 측정과 60°C 저장 실험에서 파우치셀 성능이 크게 향상됨을 보여, 고에너지 LIB를 위한 표면 설계 전략을 제시했다.",
       "relevant": true
     },
@@ -89,7 +101,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72004",
+        "cached": "img/W7254293346.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72004"
+      },
       "summary_ko": "리튬 금속 음극은 덴드라이트 성장과 불안정한 SEI로 인해 실용화에 어려움을 겪고 있다. 본 연구는 질소 도핑된 다공성 탄소 나노섬유 골격을 전기방사로 제작하여 리튬 친화성을 부여하고, 피리딘/피롤 질소가 리튬과 반응해 Li3N 계면층이 제자리 형성되도록 했다. 이 구조는 Li+ 플럭스를 균일화하고 부피 변화를 완충하여 대칭셀에서 1 mA cm-2 조건으로 2800시간, LiFePO4 완전셀에서 2C로 1600사이클의 안정적 구동을 달성했다.",
       "relevant": true
     },
@@ -119,7 +137,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80166",
+        "cached": "img/W7254298204.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80166"
+      },
       "summary_ko": "본 리뷰는 액체 전해질 기반 리튬 금속 음극에서 이온 공급, 계면 통과, 공간적 증착의 세 단계를 구분하는 단계별 분석 프레임워크를 제시한다. 저자들은 형태 관찰, 수송/동역학 지표, 전기화학적 결과를 서로 다른 증거 수준으로 분리하며, 낮은 점도가 반드시 Li+ 공급을 개선하지 않고 안정적 계면이 과도한 통과 저항을 유발할 수 있음을 지적한다. 이를 통해 전해질·계면·호스트 설계가 실제 셀 성능으로 이어지는지 판단하는 기준을 제공한다.",
       "relevant": true
     },
@@ -149,7 +173,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80449",
+        "cached": "img/W7254309146.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80449"
+      },
       "summary_ko": "불소 치환 P2형 소듐 층상 양극(NaMCZN-LTOF)에서 격자 호흡(lattice breathing)과 고전압 엔드포인트 구조 회복을 연속 사이클 오퍼란도 XRD로 구분하여 분석했다. 불소 미치환 조성(NaMCZN-LTO)보다 격자 변화 폭은 크지만 고전압 엔드포인트 부피 잔류율은 더 작았으며(0.389% vs 0.985%), DFT 계산도 이러한 국소 구조 회복 경향을 뒷받침했다. 이는 격자 변형 폭과 엔드포인트 회복성이 P2형 소듐 양극의 구조적 가역성을 평가하는 상호 보완적 지표임을 보여준다.",
       "relevant": true
     },
@@ -267,7 +297,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.6833307",
+        "cached": "img/W7254325068.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.6833307"
+      },
       "summary_ko": "황화물 기반 전고체 리튬 금속전지의 계면 불안정성을 해결하기 위해, 강성의 Li6PS5Cl 골격과 유연한 calix@PANI 초분자 음이온 체(sieve), TTE/DME 국소 고농도 전해질을 결합한 3원 복합 전해질을 제안했다. calix@PANI는 DFOB-와 TFSI-를 선택적으로 인식해 Li+ 선택적 전달 경로를 형성하고, 농축된 DFOB-가 계면에서 붕소 함유 가교 네트워크를 형성해 자가치유 기능을 부여한다. 이 전해질은 1.009×10-3 S cm-1의 이온전도도를 보이며 대칭셀은 14000시간 이상, 완전셀은 240사이클 후 94.4%의 용량을 유지했다.",
       "relevant": true
     },
@@ -363,7 +399,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-26",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76250",
+        "cached": "img/W7254302287.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76250"
+      },
       "summary_ko": "준고체 리튬 금속전지에서 NCM90 고전압 양극과 짝지을 때 용출된 Ni2+가 잔류 용매 분해를 유발해 두꺼운 계면층을 형성하는 문제를 해결하기 위해, 불소 작용기를 도입한 COF 기반 젤 고분자 전해질(PyCOF-F)을 합성했다. 불소기가 Ni2+를 포획해 얇고 치밀한 계면을 형성하는 동시에 Li+ 수송 채널을 제공하여 Li+ 수송율 0.82, 이온전도도 9.5×10-4 S cm-1을 달성했다. Li 대칭셀은 3000시간, Li|NCM90 완전셀은 4.6 V에서 200사이클 후 86%의 용량 유지율을 보였으며 -10°C에서도 안정적으로 구동되었다.",
       "relevant": true
     },
