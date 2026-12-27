@@ -1,8 +1,128 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-26T01:01:10+00:00",
-  "count": 311,
+  "generated_at": "2026-12-27T00:26:40+00:00",
+  "count": 320,
   "papers": [
+    {
+      "id": "W7254598137",
+      "source": "openalex",
+      "title": "Noninvasive Redox Redirection Enables High‐Voltage Upcycling of Spent Ni‐Rich Cathodes",
+      "url": "https://doi.org/10.1002/adfm.80472",
+      "published": "2026-12-25",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1002/adfm.80472",
+      "authors": [
+        "Chuanyong Niu",
+        "Jinyu Hu",
+        "Jiang Zhong",
+        "Xinyu Hu",
+        "Lu Yang",
+        "Qing Pan"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "Growing quantities of spent Ni‐rich cathodes are being generated, and recycling strategies are required for material‐value preservation and functional upgrading. Although spent polycrystalline LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM) cathodes undergo structural restoration through direct regeneration, the high‐voltage instability induced by deep delithiation remains unresolved by structural recovery alone. Here, the Li‐deficient character of spent NCM is exploited as a structural opportunity to address this instability during molten‐salt‐assisted upcycling, with Ta preferentially incorporated into the Li layer to enable noninvasive redox redirection. Ta‐modified regenerated single‐crystal NCM (RNCM‐T) is obtained with replenished Li content and recovered layered ordering, without apparent disruption of the transition‐metal slab. Through Ta–O coupling, excessive activation of oxygen‐derived frontier states is attenuated, charge compensation is redirected toward more reversible Ni‐centered redox, and oxygen participation is retained but moderated. Consequently, enhanced high‐voltage stability is achieved, as evidenced by suppressed irreversible oxygen loss and attenuated lattice changes associated with the H2–H3 transition. At 4.5 V, 78.7% of the initial capacity is retained after 400 cycles at 1 C, compared with 57.3% for directly regenerated NCM. A 1.5 Ah RNCM‐T||graphite pouch cell retains 94.1% of its initial capacity after 200 cycles at 0.5 C. These findings support Li‐site electronic mediation for high‐voltage upcycling.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "폐 Ni-rich NCM(LiNi0.8Co0.1Mn0.1O2) 양극재의 직접 재생 과정에서 Li층에 Ta를 선택적으로 도입해 고전압 불안정성을 해결하는 업사이클링 전략을 제시했다. Ta-O 결합을 통해 산소 산화환원 활성을 완화하고 전하 보상을 Ni 중심의 가역적 산화환원으로 유도함으로써 비가역적 산소 손실과 격자 변형을 억제했다. 4.5V, 1C 조건에서 400사이클 후 78.7%의 용량 유지율을 달성해 기존 직접 재생 NCM(57.3%) 대비 크게 향상되었으며, 1.5Ah 파우치셀에서도 200사이클 후 94.1%의 용량 유지율을 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254478418",
+      "source": "openalex",
+      "title": "Molecularly Coupled Interfacial and Thermal Regulation for High‐Voltage LiCoO 2 ||Graphite Pouch Cells",
+      "url": "https://doi.org/10.1002/adfm.80446",
+      "published": "2026-12-25",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/adfm.80446",
+      "authors": [
+        "Hai Wang",
+        "Jiaxin Chen",
+        "Yaqian Deng",
+        "Zixiang Li",
+        "Guoqiang He",
+        "Shuai Chen"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "Designing electrolyte additives that simultaneously mitigate high‐voltage degradation and thermal hazards remains challenging for lithium‐ion batteries (LIBs). Herein, tris(2‐cyanoethyl) phosphine oxide (TCPO), a phosphorus‐containing nitrile additive, is introduced to couple cathode interfacial regulation with combustion‐chain suppression. Theoretical calculations show that TCPO possesses a low highest occupied molecular orbital (HOMO) energy, high adiabatic ionization energy (AIE), and strong Co 3+ binding affinity, favoring interaction with highly delithiated LiCoO 2 (LCO) while resisting oxidation. This coordination promotes the formation of a thin, homogeneous, LiF‐rich cathode electrolyte interphase, suppressing electrolyte oxidation, Co dissolution, surface reconstruction, and gas evolution. Accordingly, a 4.58 V LCO||graphite pouch cell containing 2% TCPO retains 70% of its initial capacity after 490 cycles, whereas the cell containing the base electrolyte reaches this level after only 186 cycles. Meanwhile, phosphorus‐containing species derived from TCPO scavenge H· radicals and interrupt combustion‐chain branching. The electrolyte flash point increases from 28.4°C to 38.5°C; the thermal‐runaway trigger temperature (T 2) rises from 136°C to 143°C, and the maximum temperature (T 3) falls from 536°C to 522°C. The TCPO‐containing pouch cell also passes the 130°C/30 min thermal‐abuse test specified in GB 31241–2022. This work demonstrates a single‐molecule strategy for integrating cathode stabilization and combustion suppression toward safer, high‐energy LIBs.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "고전압 LiCoO2||흑연 파우치셀의 열 안전성과 계면 안정성을 동시에 개선하기 위해 인 함유 니트릴계 전해질 첨가제인 tris(2-cyanoethyl) phosphine oxide(TCPO)를 도입했다. 이론 계산을 통해 TCPO가 낮은 HOMO 에너지와 높은 단열 이온화 에너지를 가져 양극 계면을 안정화하는 동시에 연쇄 연소 반응을 억제함을 보였다. 이를 통해 양극 계면 조절과 열폭주 억제를 분자 수준에서 결합한 첨가제 설계 전략을 제안했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254542240",
+      "source": "openalex",
+      "title": "Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries",
+      "url": "https://doi.org/10.1002/advs.79438",
+      "published": "2026-12-25",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/advs.79438",
+      "authors": [
+        "Arghya Dutta",
+        "Takashi Kameda",
+        "Anna Myojin",
+        "Minako Nishioka",
+        "Junji Takada",
+        "Yuuka Nakajima"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Lithium–oxygen (Li–O 2) batteries offer high theoretical energy density, but practical realization requires cathodes combining high energy density with stable cycling under lean‐electrolyte conditions. Identifying structural descriptors for cathodes remains challenging because surface area, pore volume, and pore‐size distribution are strongly correlated. We establish the mesopore‐to‐macropore volume ratio as a descriptor using an electrode family with comparable surface area, total pore volume, porosity, and mesopore size, while varying this ratio. Electrochemical analyses, electrochemically accessible surface area (ECSA) measurements, and multiphysics‐simulation show that discharge capacity correlates more strongly with mesopore volume than with ECSA. Mesopore‐rich electrodes deliver higher capacity per unit ECSA, indicating that mesopores favor Li 2 O 2 accommodation, whereas macropores sustain gas‐phase O 2 transport. This benefit of mesoporosity, however, comes with a higher electrolyte requirement. Under lean‐electrolyte conditions, partial pore filling reduces inactive mass while preserving O 2 pathways, but mesopore‐rich structures become more susceptible to ionic depletion and cycling degradation. Thus, the mesopore‐to‐macropore ratio must be balanced with electrolyte inventory to provide Li 2 O 2 storage, O 2 transport, and ionic conduction. This coupled optimization delivers a first‐discharge cell‐level specific energy (pre‐discharge cell mass basis) of 1225 Wh kg −1 with stable capacity‐limited cycling, providing a framework for designing high‐energy, lean‐electrolyte Li–O 2 batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1002/advs.79438",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "리튬-산소(Li-O2) 전지에서 묽은 전해질 조건 하에서도 안정적인 사이클링을 가능케 하는 양극 구조 인자로서 메조기공 대 매크로기공 부피비를 구조적 서술자로 제시했다. 표면적, 기공 부피, 기공 크기 분포가 서로 강하게 연관되어 있어 구조 인자 규명이 어려웠던 문제를, 유사한 표면적과 총 기공 부피를 갖는 전극군을 이용해 해결했다. 이를 통해 고에너지밀도와 안정적 사이클 특성을 동시에 만족하는 양극 설계 지침을 제공했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254665536",
+      "source": "openalex",
+      "title": "Lewis Base‐Type Interfacial Activation Effect at the Surface S 2− Sites: From Activation by FSI − Anions to the Formation of a Stable SEI",
+      "url": "https://doi.org/10.1002/adfm.80529",
+      "published": "2026-12-25",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/adfm.80529",
+      "authors": [
+        "Yurui Zhao",
+        "Yichen Cao",
+        "Hongxing Wang",
+        "Jiajia Ji",
+        "Xueming Niu",
+        "Chunbo Jiang"
+      ],
+      "venue": "Advanced Functional Materials",
+      "abstract_en": "Lithium metal batteries (LMBs) offer a pathway toward high‐energy storage, yet their practical application is hindered by unstable Li deposition and persistent interfacial reactions. Here, we develop a Cu 2 S‐decorated polyimide‐derived carbon host that enables simultaneous regulation of Li nucleation and interphase chemistry. The hierarchical lamellar carbon framework provides 3D space for Li accommodation, while Cu 2 S nanoparticles introduce active sites for preferential Li deposition. Beyond conventional lithiophilicity, surface S 2− sites on Cu 2 S function as Lewis‐base‐like catalytic centers that activate electrolyte anions by lowering the barriers for N─S and S─F bond cleavage in FSI −. This selective interfacial activation drives the formation of an inorganic‐rich Li 2 S/Li 3 N/LiF interphase, combining rapid Li + transport with electronic passivation. Consequently, the Cu 2 S‐decorated host enables highly reversible Li plating/stripping with a low nucleation overpotential of 16 mV and stable symmetric‐cell operation for over 1300 h at 1.0 mA cm −2. Paired with a LiFePO 4 cathode, the full cell retains nearly 100% of its capacity after 260 cycles at 2 C. This work establishes surface‐anion activation as a strategy for chemically regulating interphase formation toward durable lithium metal anodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S135204980",
+      "journal_metric": 14.9,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "리튬 금속 전지의 불안정한 Li 증착과 계면 반응 문제를 해결하기 위해 Cu2S로 장식된 폴리이미드 유래 탄소 호스트를 개발했다. 계층적 라멜라 탄소 골격이 Li 수용을 위한 3차원 공간을 제공하고, Cu2S 나노입자가 Li 핵생성을 위한 활성 자리를 제공하며 FSI- 음이온의 활성화를 통해 표면 S2- 자리에서 루이스 염기형 계면 활성화 효과를 유도해 안정적인 SEI 형성을 촉진한다. 이를 통해 Li 핵생성 제어와 계면 화학을 동시에 조절하는 전략을 제시했다.",
+      "relevant": true
+    },
     {
       "id": "W7253869291",
       "source": "openalex",
@@ -74,6 +194,34 @@
       },
       "summary_ko": "하이니켈(Ni≥90%) 단결정 LiNi0.9Mn0.05Co0.05O2(NMC90)는 고온에서 열화학적 불안정성으로 인한 안전 문제가 있다. 본 연구는 100°C 이하에서 시작되는 계면 열화 및 전해질 분해 가스(H2, C2H4, CO2)에 의한 크로스토크 현상을 규명하고, Al계 및 B계 코팅으로 열화학적 안정 온도를 각각 60°C, 80°C까지 끌어올렸다. B계 코팅 NMC90은 단열 반응 열량 측정과 60°C 저장 실험에서 파우치셀 성능이 크게 향상됨을 보여, 고에너지 LIB를 위한 표면 설계 전략을 제시했다.",
       "relevant": true
+    },
+    {
+      "id": "W7254465989",
+      "source": "openalex",
+      "title": "Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries",
+      "url": "https://doi.org/10.1002/anie.9510340",
+      "published": "2026-12-24",
+      "topics": [],
+      "doi": "10.1002/anie.9510340",
+      "authors": [
+        "Jian Gao",
+        "Congying Song",
+        "Ailing Jiang",
+        "Zhongqiang Wang",
+        "Huang Xiao",
+        "Wenjing Zhang"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "abstract_en": "The application of poly(ethylene oxide)-based solid polymer electrolytes (PEO-based SPEs) is hindered by sluggish lithium-ion (Li+) transport and low Li+ transference number, arising from strong Li+-ether oxygen (EO(O)) coordination and insufficient lithium (Li) salt dissociation. Here, we propose an amphoteric ionic ligand capable of simultaneously modulating the coordination environments of both cations and anions and creating localized high-concentration micro-domains (LHCMs) to enable efficient Li+ transport. As a proof-of-concept, a perfluorinated covalent triazine framework (CTF-TF) featuring alternating tetrafluorobenzene and triazine units is adopted as the amphoteric ionic ligand, which provides periodic amphoteric ionic interaction sites, wherein the electron-deficient tetrafluorobenzene rings immobilize anions via anion-π interactions, while the polar N/F sites competitively coordinate with Li+ to weaken Li+-EO(O) binding, thereby forming LHCMs that promote salt dissociation and accelerate Li+ hopping. Consequently, the CTF-TF-based SPEs achieve a high ionic conductivity of 5.72 × 10-4 S cm-1 at 55°C and a Li+ transference number of 0.68. The Li||LiFePO4 full cells deliver a high capacity of 127 mAh g-1 and maintain stable operation for over 600 cycles at 4 C (1 C = 170 mAh g-1) with a capacity retention of 80%, validating the efficiency of LHCM engineering achieved by the amphoteric ionic ligand.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S67393510",
+      "journal_metric": 14.89,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "PEO 기반 고체 고분자 전해질의 느린 Li+ 이동과 낮은 전이수 문제를 해결하기 위해 양쪽성 이온 리간드를 이용한 국소 고농도 미세 도메인(LHCM) 설계를 제안했다. 불소화 공유 트리아진 골격(CTF-TF)을 이용해 양이온과 음이온의 배위 환경을 동시에 조절함으로써 염 해리를 촉진하고 Li+ 홉핑을 가속화했다. 55도에서 5.72×10^-4 S/cm의 이온전도도와 0.68의 Li+ 전이수를 달성했으며, Li||LFP 완전셀은 4C, 600사이클 이상에서 80%의 용량 유지율을 보였다.",
+      "relevant": false
     },
     {
       "id": "W7254293346",
@@ -181,6 +329,36 @@
         "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80449"
       },
       "summary_ko": "불소 치환 P2형 소듐 층상 양극(NaMCZN-LTOF)에서 격자 호흡(lattice breathing)과 고전압 엔드포인트 구조 회복을 연속 사이클 오퍼란도 XRD로 구분하여 분석했다. 불소 미치환 조성(NaMCZN-LTO)보다 격자 변화 폭은 크지만 고전압 엔드포인트 부피 잔류율은 더 작았으며(0.389% vs 0.985%), DFT 계산도 이러한 국소 구조 회복 경향을 뒷받침했다. 이는 격자 변형 폭과 엔드포인트 회복성이 P2형 소듐 양극의 구조적 가역성을 평가하는 상호 보완적 지표임을 보여준다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254548776",
+      "source": "openalex",
+      "title": "Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries",
+      "url": "https://doi.org/10.1002/anie.5887846",
+      "published": "2026-12-24",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/anie.5887846",
+      "authors": [
+        "Mingyu Yin",
+        "Shenzhen Guan",
+        "Yali Liang",
+        "Li Cheng",
+        "Han Zhang",
+        "Jiaxuan Liu"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "abstract_en": "At low temperatures, sluggish solid-electrolyte-interphase (SEI) formation suppresses the generation of ion-conductive phases, limiting the cycling stability and rate capability of solid-state lithium metal batteries. Here, an SnF2-mediated interfacial catalytic strategy is developed to reprogram low-temperature SEI formation in a quasi-solid-state polymer electrolyte. Sn2+ species derived from SnF2 coordinate with NO3 - and N─O-containing intermediates through Lewis acid-base interactions, polarizing, and weakening N─O bonds to facilitate nitrate reduction. LixSn sites generated through interfacial reduction and alloying with Li further catalyze electron transfer, sustaining deep nitrate reduction toward Li3N. Concurrently, SnF2 regulates Li+ solvation and DOL polymerization, enabling a robust, ion-conductive hybrid SEI comprising Li3N, LiF, and LixSn. After cycling at -30°C, the apparent activation energy for Li+ transport across the SEI decreases by approximately 28%. LiFePO4||Li full cells sustain over 10 000 cycles at -10°C and 2 C with 84.5% capacity retention, together with competitive performance over a broad temperature range. This work establishes catalytic regulation of interphase-forming reactions as an effective strategy for low-temperature lithium metal batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S67393510",
+      "journal_metric": 14.89,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "저온에서 고체 전해질 계면(SEI) 형성이 느려 준고체 리튬 금속 전지의 사이클 안정성과 율속 특성이 제한되는 문제를 해결하기 위해 SnF2 매개 계면 촉매 전략을 개발했다. SnF2에서 유래한 Sn2+ 종이 NO3- 및 N-O 함유 중간체와 배위 결합해 질산염 환원 반응을 촉매적으로 유도함으로써 저온에서의 SEI 형성 경로를 재프로그래밍한다. 이를 통해 준고체 고분자 전해질 기반 저온 리튬 금속 전지의 성능을 향상시켰다.",
       "relevant": true
     },
     {
@@ -532,6 +710,36 @@
         "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80424"
       },
       "summary_ko": "애노드-프리 소듐 금속 전지의 고전압 양극 및 애노드-프리 계면 안정화를 위해 음이온이 풍부한 용매화 구조 설계 전략을 제시한다. 약한 용매 배위와 고농도 NaPF6(3.0M, DME/DEE 용매)를 결합하여 PF6- 음이온의 Na+ 용매화 쉘 참여를 증대시켰으며, Na||NFM 전지는 200사이클 후 84.1%, 애노드-프리 NFM||C@Al 전지는 100사이클 후 80%의 용량을 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7253949434",
+      "source": "openalex",
+      "title": "What limits solid-state sodium metal batteries: Electrolyte transport, interfacial stability, or full cell integration?",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105752",
+      "published": "2026-12-22",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1016/j.ensm.2026.105752",
+      "authors": [
+        "Nico Zamperlin",
+        "Lorenzo Fallarino",
+        "Mohamed Yahia",
+        "Roman Mysyk",
+        "Débora Ruiz-Martínez",
+        "Moises Camara Diaz"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "고체상 소듐 금속 전지의 성능을 제한하는 핵심 요인을 전해질 이온수송, 계면 안정성, 완전셀 통합 관점에서 고찰한 리뷰/관점 논문이다. (제목 기반 추정)",
       "relevant": true
     },
     {
@@ -1180,6 +1388,35 @@
       "relevant": true
     },
     {
+      "id": "W7253901907",
+      "source": "openalex",
+      "title": "Pore-wall fluorination of ultranarrow-pore vinylene-linked covalent organic frameworks for stable lithium metal anodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105749",
+      "published": "2026-12-21",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1016/j.ensm.2026.105749",
+      "authors": [
+        "Hao Wei",
+        "Huming Shen",
+        "Cheng Qian Song",
+        "Zi Wang",
+        "Yang Wu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "극미세 기공을 가진 비닐렌 연결 공유결합 유기 골격체(COF)의 기공벽을 불소화하여 안정적인 리튬 금속 음극을 구현하는 연구이다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
       "id": "W7253853184",
       "source": "openalex",
       "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
@@ -1425,6 +1662,34 @@
       },
       "summary_ko": "리튬 매개 질소 환원을 에테르 전해질을 넘어 확장하기 위해 고체 전해질 계면상(SEI) 조성이 반응물 수송과 리튬 금속 부식을 어떻게 조절하는지 규명했다. 다양한 비양성자성 용매에서 에탄올을 양성자 공여체로 사용해 리튬 도금/스트리핑과 암모니아 생성을 비교한 결과, 약한 리튬 이온 용매화가 더 가역적인 리튬 도금/스트리핑과 높은 암모니아 패러데이 효율을 촉진함을 보였다.",
       "relevant": true
+    },
+    {
+      "id": "W7253847767",
+      "source": "openalex",
+      "title": "Biotechnology-assisted recovery of critical metals from spent batteries",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112731",
+      "published": "2026-12-21",
+      "topics": [],
+      "doi": "10.1016/j.nanoen.2026.112731",
+      "authors": [
+        "Vishal Bellie Subramani",
+        "Sohil Ganesh Babu",
+        "Pratheep Kumar Annamalai",
+        "Polly Burey",
+        "Rohit Ranganathan Gaddam",
+        "Kothandaraman Ramanujam"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": "The accelerating deployment of lithium-ion batteries (LIBs) is creating unprecedented demand for critical metals while generating growing volumes of end-of-life battery waste. Biotechnology-assisted recycling has emerged as a promising alternative to conventional metallurgical processes because it can selectively recover metals, use less chemical input, and reduce environmental impact. However, the field remains dominated by studies reporting metal extraction efficiencies under simplified laboratory conditions, offering limited insight into industrial applicability. This review critically evaluates biotechnology-assisted recovery of critical metals from spent batteries through a feedstock-to-product framework that links black-mass characteristics, biological metal mobilisation, reactor engineering, selective recovery, product quality, and process integration. We examine how feed heterogeneity, graphite-rich matrices, fluorinated components, and preprocessing strategies affect biological accessibility and recovery performance. Beyond bioleaching, we assess emerging recovery platforms, including biosorption, bioprecipitation, bioelectrochemical systems, and hybrid biological-metallurgical processes, in terms of selectivity, productivity, scalability, and product value retention. The review places particular emphasis on shifting from metal-dissolution metrics to producing battery-grade materials within circular manufacturing systems. Finally, it identifies key scientific and engineering bottlenecks and outlines future directions in process intensification, synthetic biology, digital optimisation, and integrated recycling flowsheets. This perspective positions biotechnology as a complementary component of next-generation circular battery recycling rather than a standalone extraction technology.",
+      "oa_status": "hybrid",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2211285526010359/pdf",
+      "license": "cc-by",
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-27",
+      "image": null,
+      "summary_ko": "리튬이온전지 수요 증가로 발생하는 폐전지에서 생명공학 기반 기술을 이용해 핵심 금속을 회수하는 방법을 다룬 리뷰이다. 기존 금속공정 대비 화학물질 사용을 줄이고 환경 영향을 낮추면서 선택적으로 금속을 회수할 수 있는 대안으로 소개되지만, 아직 단순화된 실험실 조건에서의 연구가 주를 이룬다.",
+      "relevant": false
     },
     {
       "id": "W7253841637",

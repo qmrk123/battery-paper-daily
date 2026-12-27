@@ -1,50 +1,52 @@
 {
-  "title": "최근 2주 논문 브리핑 (12/18–12/24)",
-  "range": "2026-12-18 ~ 2026-12-24",
-  "overall": "리튬·소듐 금속 음극에서는 전해질 용매화 구조 조절과 인공 계면상(SEI)·고체전해질 계면 안정화가 가장 지배적인 흐름이며, 하이니켈 양극에서는 열화학적 안정성과 구조적 가역성 확보가 공통 과제로 부각된다. 고전압·극한온도 구동과 전고체화를 겨냥한 계면 엔지니어링이 전반을 관통한다.",
+  "title": "최근 2주 논문 브리핑 (12/18–12/25)",
+  "range": "2026-12-18 ~ 2026-12-25",
+  "overall": "이번 2주간 연구는 리튬·소듐 금속 음극의 계면 제어와 고전압 양극 안정화가 핵심 축을 이뤘으며, 용매화 구조 조절·고체/준고체 전해질 설계·인공 SEI 형성을 통해 덴드라이트 억제와 극한 조건 구동을 겨냥한 접근이 두드러졌다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "전해질 용매화 구조 조절이 핵심 전략으로, 음이온이 풍부하고 느슨한 용매화 또는 선택적 용매화를 통해 무기물이 풍부한 SEI를 유도하고 고전압·극한온도 구동을 달성하려는 연구가 다수를 이뤘다. 전고체전지에서는 Li-Ag 합금, 금속 황화물(LixWS2) 계면 재구성, Si-그래핀 이중기능 구조 등으로 황화물·산화물 전해질과의 접촉 손실과 저온 이온전달 속도론을 개선하려는 흐름이 뚜렷하다. 자가치유 고분자 전해질과 기상화학 기반 경사형 인공 SEI 등 계면상 설계가 다양화되고, 오퍼란도 3전극 7Li NMR 같은 진단 기법으로 리튬 도금 거동을 직접 규명하려는 시도도 이어졌다.",
+      "text": "리튬 금속 음극 연구는 용매화 구조 조절과 계면 화학 설계로 수렴하고 있다. 음이온이 풍부하고 느슨한 용매화 구조, 선택적 용매화, 비대칭 전해질 설계 등을 통해 LiF가 풍부한 무기 SEI를 유도하는 전략이 광범위하게 등장했으며, 기상화학·루이스 염기 활성화·전기이중층 조절 등으로 인공 SEI를 정밀하게 형성하는 접근도 활발하다. 전고체·준고체 방향에서는 황화물/산화물 전해질과 리튬 계면의 접촉 손실을 억제하기 위해 금속 황화물 계면상 재구성, Li-Ag 합금, 자가치유 고분자 전해질, 저적층압 공설계 등이 제시되었고, 오퍼란도 NMR 등 진단 기법과 단계별 분석 프레임워크로 메커니즘 규명을 강화하는 흐름도 함께 나타났다.",
       "highlights": [
-        {"title": "High‐Voltage Electrolyte With Anion‐Rich Loosened Solvation Structure for Wide‐Temperature Nickel‐Rich Cathode‐Based Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/adfm.80471", "venue": "Advanced Functional Materials"},
-        {"title": "Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries", "url": "https://doi.org/10.1002/anie.6833307", "venue": "Angewandte Chemie International Edition"},
-        {"title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries", "url": "https://doi.org/10.1021/acsenergylett.6c02977", "venue": "ACS Energy Letters"}
+        {"title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries", "url": "https://doi.org/10.1021/jacs.6c17573", "venue": "Journal of the American Chemical Society"},
+        {"title": "Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion‐Transfer Kinetics in Low‐Temperature Solid‐State Li Metal Batteries", "url": "https://doi.org/10.1002/adma.76216", "venue": "Advanced Materials"},
+        {"title": "From Ion Supply to Spatial Deposition: A Stage‐Resolved Framework for Liquid‐Electrolyte Lithium Metal Anodes", "url": "https://doi.org/10.1002/adfm.80166", "venue": "Advanced Functional Materials"}
       ]
     },
     {
       "topic": "ncm",
       "heading": "NCM 양극",
-      "text": "니켈 함량 90% 이상 하이니켈 양극의 열화학적·구조적 불안정성을 완화하는 표면·벌크 설계가 중심을 이뤘다. 산화물(Al계·B계) 코팅으로 계면 열화와 가스 발생에 의한 크로스토크를 억제하거나, 표면-벌크 구배 구조 및 Mg 벌크 도핑과 W/Mo 표면 공도핑으로 단결정 입자 내 리튬 분포를 균질화해 응력 축적과 균열을 줄이는 접근이 보고됐다. 동시에 고전압 리튬 금속 전지에서 NCM과 짝지을 때의 전해질·계면 설계가 반복적으로 다뤄져, 양극 안정화와 음극측 계면 화학이 긴밀히 연계되는 양상이다.",
+      "text": "하이니켈 NCM 양극은 고전압 구동과 열화학적 안정성 확보가 공통 과제로, 표면 코팅(Al/B계)과 폐양극 업사이클링 과정의 선택적 도핑(Ta)을 통해 계면 열화와 산소 손실, 크로스토크를 억제하는 연구가 보고되었다. 다수의 연구가 NCM811~94 고전압 양극을 준고체·고체 전해질과 짝지어 실증하며, Ni 용출 포획과 LiF 계면층 형성을 통해 4.5~4.7V 영역의 장수명 구동을 겨냥했다. 극한 온도(-60~60°C)에서의 안정적 고전압 사이클링을 입증한 사례도 등장해 실용 셀 수준의 검증이 강화되는 추세다.",
       "highlights": [
+        {"title": "Noninvasive Redox Redirection Enables High‐Voltage Upcycling of Spent Ni‐Rich Cathodes", "url": "https://doi.org/10.1002/adfm.80472", "venue": "Advanced Functional Materials"},
         {"title": "Mechanistic Deciphering the Oxide Coating to Suppress Thermochemical Interfacial Degradation and Crosstalk Effects for Promoting the Thermochemical Stability of LiNi 0.9 Mn 0.05 Co 0.05 O 2", "url": "https://doi.org/10.1002/adfm.80415", "venue": "Advanced Functional Materials"},
-        {"title": "High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries", "url": "https://doi.org/10.1038/s41467-026-80682-7", "venue": "Nature Communications"}
+        {"title": "High‐Voltage Electrolyte With Anion‐Rich Loosened Solvation Structure for Wide‐Temperature Nickel‐Rich Cathode‐Based Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/adfm.80471", "venue": "Advanced Functional Materials"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "리튬-황 전지 분야에서 황화물 이종계면(Li2S-CoS2)과 극성 호스트 상 초박막 황 필름 등 전환 반응 속도론을 가속하는 계면 설계가 두드러졌고, 데이터 기반 레독스 공매개체 발굴과 광섬유 소산파 센서를 통한 폴리설파이드 실시간 모니터링 등 탐색·진단 접근도 함께 등장했다. 또한 가열 속도 조절을 통한 O2형 LiCoO2의 이온교환 균일성 제어, 전고체용 흑연계 양극의 가역적 불소 화학 등 준안정 고전압 양극과 신개념 양극 화학 연구가 확인된다.",
+      "text": "기타 양극 연구는 Li-S, Li-O2, LiCoO2 등 다양한 화학에서 계면·기공 구조 설계와 오퍼란도 진단에 초점을 맞췄다. Li-S계에서는 산화환원 결합형 황화물 이종계면으로 Li2S 전환을 가속하거나 광섬유 센서로 폴리설파이드 거동을 실시간 관찰하는 접근이, Li-O2계에서는 메조/매크로 기공 비율을 구조 서술자로 제시하는 연구가 나왔다. 고전압 LiCoO2에서는 가열속도 조절 이온교환과 분자 수준 전해질 첨가제로 계면·열 안정성을 동시에 겨냥했으며, 전고체용 흑연계 양극의 가역적 불소 화학도 보고되었다.",
       "highlights": [
         {"title": "Redox‐Coupled Li 2 S–CoS 2 Heterointerfaces Enable Fast and Durable Sulfur Conversion in All‐Solid‐State Lithium–Sulfur Batteries", "url": "https://doi.org/10.1002/adfm.80412", "venue": "Advanced Functional Materials"},
-        {"title": "Navigating Chemical Space for Redox Comediators: A Data‐Driven Approach towards High‐Rate Lithium‐Sulfur Batteries", "url": "https://doi.org/10.1002/aenm.71864", "venue": "Advanced Energy Materials"},
+        {"title": "Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries", "url": "https://doi.org/10.1002/advs.79438", "venue": "Advanced Science"},
         {"title": "Heating‐Rate‐Modulated Ion‐Exchange Homogeneity for Durable O2‐LiCoO 2 Cathodes", "url": "https://doi.org/10.1002/adma.76199", "venue": "Advanced Materials"}
       ]
     },
     {
       "topic": "na-metal",
       "heading": "소듐 금속 음극",
-      "text": "소듐 금속의 덴드라이트 성장과 불균일 증착을 억제하기 위한 계면·전해질 설계가 공통 주제로, 계면상 생성 분리막(Na2S/W)이나 불소가 풍부한 경사형 계면을 현장에서 형성해 균일 증착과 낮은 계면 저항을 구현했다. 고체 고분자 전해질 측에서는 다극성 작용기 엔지니어링과 압전성 NaNbO3 기반 이중 압전 복합 전해질로 염 해리와 Na+ 수송을 촉진하는 접근이 보고됐으며, 다수 연구가 Na3V2(PO4)3 완전셀과 저온 구동에서 안정성을 검증했다.",
+      "text": "소듐 금속 음극은 균일한 증착 유도와 고전압 양극과의 매칭이 중심 주제로, 분리막에 WS2를 도입해 자발적으로 Na2S/W 계면상을 형성하거나 다극성 작용기 고분자 전해질로 Na+ 수송을 개선하는 전략이 제시되었다. 애노드-프리 구성에서는 음이온이 풍부한 용매화 화학으로 4.3V 층상 산화물 양극과의 안정적 계면을 구현했다. 아울러 고체상 소듐 금속 전지의 성능 한계를 전해질 수송·계면 안정성·완전셀 통합 관점에서 종합한 고찰도 등장했다.",
       "highlights": [
         {"title": "Interphase‐Generating Separators Enable Interface‐Controlled Sodium Metal Growth via Spontaneous Na 2 S/W Formation", "url": "https://doi.org/10.1002/aenm.71998", "venue": "Advanced Energy Materials"},
-        {"title": "Dual‐Piezoelectric Electrolyte With Printing‐Induced Polar Phase for Stable Solid State Sodium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80311", "venue": "Advanced Functional Materials"}
+        {"title": "Anion‐Enriched Solvation Chemistry Enables Stable 4.3 V Layered‐Oxide Anode‐Free Sodium Batteries", "url": "https://doi.org/10.1002/adfm.80424", "venue": "Advanced Functional Materials"},
+        {"title": "Multipolar Functional Group Engineering Promotes Synergistic Ion Transport in Solid Polymer Electrolytes for High‐Voltage Sodium Metal Batteries", "url": "https://doi.org/10.1002/adma.76214", "venue": "Advanced Materials"}
       ]
     },
     {
       "topic": "li-rich",
       "heading": "Li-rich(리튬 과잉) 양극",
-      "text": "리튬 과잉 층상 산화물의 고질적 전압 감쇠를 전이금속 이동 억제 관점에서 접근한 연구가 이어졌다. Mn3+의 스핀 상태를 조절하고 LiMn6 초격자 질서를 교란해 단범위 질서 붕괴를 유도함으로써 전이금속 이동을 완화하는 전략과, 비용매화 불소화 에테르로 용매화 구조를 압축해 4.8V 고전압·급속충전을 가능케 한 계면 설계가 대표적이다.",
+      "text": "리튬 과잉 층상 산화물 양극은 산소 산화환원에 수반되는 전압 감쇠와 전이금속 이동 억제가 핵심 과제로 다뤄졌다. Mn3+ 스핀 상태 조절과 LiMn6 초격자 질서 교란을 통해 단범위 질서 붕괴를 유도함으로써 전이금속 이동을 억제한 연구가 보고되었으며, 비용매화 불소화 에테르로 용매화 구조를 압축해 4.8V 고전압·급속충전 구동을 가능케 한 전해질 설계도 제시되었다.",
       "highlights": [
         {"title": "Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes", "url": "https://doi.org/10.1021/jacs.6c20135", "venue": "Journal of the American Chemical Society"},
         {"title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries", "url": "https://doi.org/10.1002/aenm.71825", "venue": "Advanced Energy Materials"}
@@ -53,7 +55,7 @@
     {
       "topic": "lfp",
       "heading": "LFP/올리빈",
-      "text": "LFP는 주로 고체·준고체 전해질 연구의 검증용 완전셀 양극으로 활용되며, 저강성 산화물 고체전해질 및 자가치유 폴리(티오요소) 전해질과 짝지어 장기 사이클 안정성을 입증하는 플랫폼으로 등장했다. 독립적인 올리빈 소재 혁신보다는 신규 전해질·계면 전략의 호환성 실증 역할이 두드러진다.",
+      "text": "LFP 관련 연구는 독립 주제보다는 리튬 금속·전고체 시스템의 양극 플랫폼으로 등장했다. Li-rich 활성 표면을 노출시킨 저탄성계수 산화물 고체전해질과 자가치유 폴리(티오요소) 고분자 전해질이 각각 LFP 양극과 결합해 전고체 셀에서 장수명 구동을 검증했으며, 이는 LFP가 신규 전해질·계면 설계의 안정성 평가 기준 양극으로 폭넓게 활용되고 있음을 보여준다.",
       "highlights": [
         {"title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus", "url": "https://doi.org/10.1021/jacs.6c13022", "venue": "Journal of the American Chemical Society"},
         {"title": "Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/adma.76200", "venue": "Advanced Materials"}
