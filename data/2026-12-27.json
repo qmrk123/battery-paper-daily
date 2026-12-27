@@ -29,7 +29,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-27",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80472",
+        "cached": "img/W7254598137.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80472"
+      },
       "summary_ko": "폐 Ni-rich NCM(LiNi0.8Co0.1Mn0.1O2) 양극재의 직접 재생 과정에서 Li층에 Ta를 선택적으로 도입해 고전압 불안정성을 해결하는 업사이클링 전략을 제시했다. Ta-O 결합을 통해 산소 산화환원 활성을 완화하고 전하 보상을 Ni 중심의 가역적 산화환원으로 유도함으로써 비가역적 산소 손실과 격자 변형을 억제했다. 4.5V, 1C 조건에서 400사이클 후 78.7%의 용량 유지율을 달성해 기존 직접 재생 NCM(57.3%) 대비 크게 향상되었으며, 1.5Ah 파우치셀에서도 200사이클 후 94.1%의 용량 유지율을 보였다.",
       "relevant": true
     },
@@ -59,7 +65,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-27",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80446",
+        "cached": "img/W7254478418.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80446"
+      },
       "summary_ko": "고전압 LiCoO2||흑연 파우치셀의 열 안전성과 계면 안정성을 동시에 개선하기 위해 인 함유 니트릴계 전해질 첨가제인 tris(2-cyanoethyl) phosphine oxide(TCPO)를 도입했다. 이론 계산을 통해 TCPO가 낮은 HOMO 에너지와 높은 단열 이온화 에너지를 가져 양극 계면을 안정화하는 동시에 연쇄 연소 반응을 억제함을 보였다. 이를 통해 양극 계면 조절과 열폭주 억제를 분자 수준에서 결합한 첨가제 설계 전략을 제안했다.",
       "relevant": true
     },
@@ -89,7 +101,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-27",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79438",
+        "cached": "img/W7254542240.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79438"
+      },
       "summary_ko": "리튬-산소(Li-O2) 전지에서 묽은 전해질 조건 하에서도 안정적인 사이클링을 가능케 하는 양극 구조 인자로서 메조기공 대 매크로기공 부피비를 구조적 서술자로 제시했다. 표면적, 기공 부피, 기공 크기 분포가 서로 강하게 연관되어 있어 구조 인자 규명이 어려웠던 문제를, 유사한 표면적과 총 기공 부피를 갖는 전극군을 이용해 해결했다. 이를 통해 고에너지밀도와 안정적 사이클 특성을 동시에 만족하는 양극 설계 지침을 제공했다.",
       "relevant": true
     },
@@ -119,7 +137,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-27",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80529",
+        "cached": "img/W7254665536.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80529"
+      },
       "summary_ko": "리튬 금속 전지의 불안정한 Li 증착과 계면 반응 문제를 해결하기 위해 Cu2S로 장식된 폴리이미드 유래 탄소 호스트를 개발했다. 계층적 라멜라 탄소 골격이 Li 수용을 위한 3차원 공간을 제공하고, Cu2S 나노입자가 Li 핵생성을 위한 활성 자리를 제공하며 FSI- 음이온의 활성화를 통해 표면 S2- 자리에서 루이스 염기형 계면 활성화 효과를 유도해 안정적인 SEI 형성을 촉진한다. 이를 통해 Li 핵생성 제어와 계면 화학을 동시에 조절하는 전략을 제시했다.",
       "relevant": true
     },
@@ -177,7 +201,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-27",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.5887846",
+        "cached": "img/W7254548776.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.5887846"
+      },
       "summary_ko": "저온에서 고체 전해질 계면(SEI) 형성이 느려 준고체 리튬 금속 전지의 사이클 안정성과 율속 특성이 제한되는 문제를 해결하기 위해 SnF2 매개 계면 촉매 전략을 개발했다. SnF2에서 유래한 Sn2+ 종이 NO3- 및 N-O 함유 중간체와 배위 결합해 질산염 환원 반응을 촉매적으로 유도함으로써 저온에서의 SEI 형성 경로를 재프로그래밍한다. 이를 통해 준고체 고분자 전해질 기반 저온 리튬 금속 전지의 성능을 향상시켰다.",
       "relevant": true
     },
