@@ -59,7 +59,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79340",
+        "cached": "img/W7254775867.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79340"
+      },
       "summary_ko": "무음극(anode-free) 리튬 금속전지의 SEI 안정화를 위해 플루오린화 나이트릴 용매(DFPPN)를 설계했다. 입체·전자적으로 조절된 나이트릴기를 통해 Li+ 용매화를 약화시키면서도 염 용해도를 확보해 핵생성 과전압을 68.4 mV로 낮췄다(기존 D-LHCE 155.9 mV). FN-LHCE 기반 전해질은 Li||Cu 셀에서 99.73%의 평균 쿨롱효율, Cu||NMC532 파우치셀에서 100사이클 후 71.3%의 용량 유지율을 보였다.",
       "relevant": true
     },
@@ -89,7 +95,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.202508165",
+        "cached": "img/W7254780747.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.202508165"
+      },
       "summary_ko": "리튬전지 내 금속 수소화물(하이드라이드)의 응용 가능성을 다룬 관점 논문이다. 전해질, SEI, 프리리티에이션, 음극 전반에서 하이드라이드의 역할을 체계적으로 정리했으며, 특히 전고체 전지에서 하이드라이드 전해질과 리튬 금속 음극 간의 우수한 상용성에 주목했다. 향후 연구 방향과 과제를 제시한다.",
       "relevant": true
     },
@@ -119,7 +131,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79388",
+        "cached": "img/W7254787391.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79388"
+      },
       "summary_ko": "리튬-황(Li-S) 전지의 폴리설파이드 셔틀 억제를 위해 β-ZnS/rGO로 분리막을 개질했다. 입방정 β-ZnS 상이 육방정 α상보다 낮은 패킹 밀도와 국소화된 Zn 활성점을 제공해 S8/Li2S8의 전단형(shear-type) 촉매 전환을 가속화했다. 2C에서 1000사이클 안정 구동, 0.1C에서 1448.8 mAh/g의 가역용량을 달성했으며 7.7 mg/cm² 고황로딩에서도 967.4 mAh/g을 유지했다.",
       "relevant": true
     },
@@ -257,7 +275,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79430",
+        "cached": "img/W7254791088.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79430"
+      },
       "summary_ko": "무음극 리튬금속전지의 덴드라이트 성장과 SEI 불안정성 문제를 해결하기 위해 SiO2-TiO2-Al2O3 삼원 혼합산화물 분리막 코팅을 개발했다. 루이스 산성 자리가 PF6- 음이온을 선택적으로 고정해 Li+ 수송율 0.85를 달성하고 계면 전기장을 균일화했다. Li 대칭셀은 2.0 mA/cm²에서 1500시간 이상 안정 구동했고, 무음극 파우치셀은 고면적용량·린전해질 조건에서 사이클당 0.56%의 낮은 용량 감쇠율을 보였다.",
       "relevant": true
     },
@@ -323,7 +347,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2026-12-28",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76254",
+        "cached": "img/W7254797963.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76254"
+      },
       "summary_ko": "고엔트로피 프러시안 블루 유사체(HE-PBA)를 수계 소듐이온 하이브리드 커패시터(SIHC)의 양극재로 적용, 구성 엔트로피를 이용해 국소 배위환경을 조절함으로써 골격 안정화와 산화환원 활성화를 동시에 달성했다. Mn/Fe/Co/Cu 다중 금속 산화환원 자리와 Ni 배위환경의 격자변형 완화 효과로 사이클 중 단위셀 부피 변화가 1.71%에 불과한 준무변형 거동을 구현했다. 에너지/출력밀도 113.2 Wh/kg / 20640 W/kg, 3만 사이클 이상의 장수명을 달성했으며 유연 파우치셀은 굴곡 상태에서도 초기 에너지밀도의 92.2%를 유지했다.",
       "relevant": true
     },
