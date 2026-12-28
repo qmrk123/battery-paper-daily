@@ -1,8 +1,128 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-27T00:26:40+00:00",
-  "count": 320,
+  "generated_at": "2026-12-28T00:43:57+00:00",
+  "count": 327,
   "papers": [
+    {
+      "id": "W7254799079",
+      "source": "openalex",
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "url": "https://doi.org/10.1021/jacs.6c20046",
+      "published": "2026-12-26",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1021/jacs.6c20046",
+      "authors": [
+        "Qin Wang",
+        "Weibo Hua",
+        "Xinyue Zhai",
+        "Huajiang Wei",
+        "Jingyi Li",
+        "Wenzeng Tian"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium–metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg–1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "서로 다른 산소 적층 구조(O2형 vs O3형)를 갖는 고에너지밀도 층상 LiCoO2의 열적 안정성을 비교 분석했다. O2형 LCO는 O3형보다 높은 산소 방출 개시 온도(260°C vs 215°C)와 열폭주 트리거 온도(173.2°C vs 128.2°C)를 보였으며, 산소층 재배열 경로의 차이가 스피넬상 형성을 지연시켜 안정성을 향상시킴을 규명했다. 완전충전 Li||O2-LCO 파우치셀은 523.4 Wh/kg의 에너지밀도와 100사이클 후 82.4%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254775867",
+      "source": "openalex",
+      "title": "Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries",
+      "url": "https://doi.org/10.1002/advs.79340",
+      "published": "2026-12-25",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/advs.79340",
+      "authors": [
+        "Ayenew Meniber Mihiretu",
+        "Kassie Nigus Shitaw",
+        "Abebe Taye Fenta",
+        "Liyew Yizengaw Yitayih",
+        "Siyanand Kumar Chaudhary",
+        "Teshome Gonfa"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Electrolyte engineering is essential for stabilizing the solid electrolyte interphase (SEI) in anode-free lithium metal batteries (AFLMBs). Strongly solvating ethers favor solvent-derived interphases, whereas weakly solvating fluorinated systems suppress decomposition but compromise salt solubility and ionic transport. Balancing Li+ solvation with weakened solvent coordination therefore remains a molecular design challenge. Herein, a novel fluorinated nitrile solvent, 3-((1,3-difluoropropan-2-yl)oxy)propanenitrile (DFPPN), is reported. Its sterically tuned polar nitrile group, non-α fluorination, and reduced α-hydrogen content enable salt dissolution while attenuating Li+-solvent coordination and parasitic reactivity. Accordingly, a fluorinated nitrile-based localized high-concentration electrolyte (FN-LHCE; 1.0 m lithium bis(fluorosulfonyl)imide (LiFSI) in DFPPN/1,1,2,2-tetrafluoroethyl 2,2,3,3-tetrafluoropropyl ether (TTE) (1:3, v/v)) is introduced. FN-LHCE increases anion coordination around Li+ and lowers the Li nucleation overpotential to 68.4 mV, compared with 155.9 mV for D-LHCE. The average CEs of FN-LHCE and D-LHCE are 99.73% and 99.06%, respectively, in Li||Cu cells over 160 cycles, and 99.53% and 98.20% in Cu||NMC532 pouch cells over 100 cycles. Decoupling analysis reveals suppressed irreversible Li loss and interfacial cross-talk, with FN-LHCE delivering 71.3% capacity retention after 100 cycles versus 53.8% for D-LHCE. This work establishes steric-electronic solvent tuning as a powerful molecular design strategy to regulate solvation and stabilize electrode-electrolyte interphases.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79340",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 리튬 금속전지의 SEI 안정화를 위해 플루오린화 나이트릴 용매(DFPPN)를 설계했다. 입체·전자적으로 조절된 나이트릴기를 통해 Li+ 용매화를 약화시키면서도 염 용해도를 확보해 핵생성 과전압을 68.4 mV로 낮췄다(기존 D-LHCE 155.9 mV). FN-LHCE 기반 전해질은 Li||Cu 셀에서 99.73%의 평균 쿨롱효율, Cu||NMC532 파우치셀에서 100사이클 후 71.3%의 용량 유지율을 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254780747",
+      "source": "openalex",
+      "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+      "url": "https://doi.org/10.1002/adma.202508165",
+      "published": "2026-12-25",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/adma.202508165",
+      "authors": [
+        "Shuyang Li",
+        "Yufan Chen",
+        "Nanyu Chen",
+        "Jiafeng Ruan",
+        "Fang Fang",
+        "Dalin Sun"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "The hydrogen element is ubiquitous in lithium batteries, most commonly appearing as a proton or as hydrogen gas, a harmful by-product generated during charge-discharge cycles. Another form of hydrogen, H-, typically exists in metal hydrides. The potential applications of metal hydrides in lithium batteries are far greater than could have been previously envisaged, yet this fact has been overlooked for a long time. More recently, an all-solid-state battery system provides a renaissance to hydrides for the simple process and excellent compatibility between hydride electrolyte and Li metal. Meanwhile, the potential of hydrides in prelithiation and solid electrolyte interphases (SEI) has been continuously revealed, showing the versatility of hydrides in battery chemistry. Herein, we provide a systematic overview of hydrides in electrolyte, SEI, prelithiation, and anode, with a special focus on what researchers have done, are doing, and could do to ensure the bright future of hydride-based batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "리튬전지 내 금속 수소화물(하이드라이드)의 응용 가능성을 다룬 관점 논문이다. 전해질, SEI, 프리리티에이션, 음극 전반에서 하이드라이드의 역할을 체계적으로 정리했으며, 특히 전고체 전지에서 하이드라이드 전해질과 리튬 금속 음극 간의 우수한 상용성에 주목했다. 향후 연구 방향과 과제를 제시한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254787391",
+      "source": "openalex",
+      "title": "Regionally Enriched Zn Active Sites on β‐ZnS Enabling S 8 /Li 2 S 8 Shear‐Type Catalysis for High‐Performance Li‐S Batteries",
+      "url": "https://doi.org/10.1002/advs.79388",
+      "published": "2026-12-25",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/advs.79388",
+      "authors": [
+        "Zhenhang Huang",
+        "Yumei Wang",
+        "Shaoming Qiao",
+        "Fengxiang Zhang",
+        "Weiya Tan",
+        "Zhongting Wang"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "The development of lithium-sulfur batteries is fundamentally constrained by sluggish polysulfide redox kinetics and severe shuttle effects, both originating from the inadequate anchoring-conversion capability in conventional separators. Herein, we modify the separator with β-ZnS/rGO. Through phase-selective engineering, the cubic β-ZnS phase, in contrast to its hexagonal α-phase counterpart, features lower packing density, highly polar exposed facets, and a more localized distribution of active sites. The spatially concentrated Zn sites within β-ZnS provide abundant chemisorption sites and enable the shear-type catalysis of S8/Li2S8, thereby significantly accelerating the conversion kinetics of polysulfides. Integration with reduced graphene oxide (rGO) further establishes a structurally robust and highly conductive hierarchical framework, facilitating ultrafast polysulfide conversion kinetics. The β-ZnS/rGO modified separator enables ultra-stable Li-S battery cycling over 1000 cycles at 2 C, together with a reversible capacity of 1448.8 mAh g-1 at 0.1 C and 543.4 mAh g-1 at a high rate of 6 C. Even under a high sulfur loading of 7.7 mg cm-2, the cell maintains 967.4 mAh g-1 at 0.2 C. This study establishes a material design paradigm synergizing crystallographic phase engineering and interfacial electronic modulation to trigger the shear-type catalysis for S8/Li2S8, thereby driving accelerated redox mediation and enabling ultra-stable cycling in Li-S batteries.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79388",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "리튬-황(Li-S) 전지의 폴리설파이드 셔틀 억제를 위해 β-ZnS/rGO로 분리막을 개질했다. 입방정 β-ZnS 상이 육방정 α상보다 낮은 패킹 밀도와 국소화된 Zn 활성점을 제공해 S8/Li2S8의 전단형(shear-type) 촉매 전환을 가속화했다. 2C에서 1000사이클 안정 구동, 0.1C에서 1448.8 mAh/g의 가역용량을 달성했으며 7.7 mg/cm² 고황로딩에서도 967.4 mAh/g을 유지했다.",
+      "relevant": true
+    },
     {
       "id": "W7254598137",
       "source": "openalex",
@@ -112,6 +232,36 @@
       "relevant": true
     },
     {
+      "id": "W7254791088",
+      "source": "openalex",
+      "title": "Lewis‐Acidic Ternary Mixed‐Oxide Separators for Regulated Anion Transport and Stable Anode‐Free Lithium Batteries",
+      "url": "https://doi.org/10.1002/advs.79430",
+      "published": "2026-12-25",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/advs.79430",
+      "authors": [
+        "Zhanghua Fu",
+        "Shiyu Xu",
+        "Jiajia Ye",
+        "Zhiqiang Zheng",
+        "Chuang Chen",
+        "Jing Wang"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Lithium metal batteries (LMBs) are promising high-energy-density storage systems but suffer from dendritic Li growth and unstable solid electrolyte interphases arising from sluggish Li+ transport and heterogeneous deposition. Here, a SiO2-TiO2-Al2O3 (STA) ternary nano-mixed oxide is developed as a functional separator coating to regulate ion transport and stabilize Li deposition. Abundant Lewis acidic sites in STA selectively immobilize PF6 - through Lewis acid-base interactions, yielding a high Li+ transference number ( t L i + ) of 0.85. Molecular dynamics simulations reveal restricted PF6 - mobility within the STA region, while density functional theory (DFT) calculations support favorable PF6 - adsorption at Lewis-acidic sites. Finite-element simulations (FEM) indicate reduced Li+ concentration polarization and a more homogeneous interfacial electric-field distribution. Consequently, Li symmetric cells achieve stable plating/stripping for over 1500 h at 2.0 mA cm-2. More importantly, anode-free pouch cells employing the STA separator exhibit a low-capacity decay rate of 0.56% per cycle under practically relevant conditions, including a high cathode areal capacity of 4.0 mAh cm-2, a lean electrolyte of 8.0 µL mAh-1, and a current density of 2.0 mA cm-2. The scalable and cost-effective STA design provides a practical route toward high-performance LMBs.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79430",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "무음극 리튬금속전지의 덴드라이트 성장과 SEI 불안정성 문제를 해결하기 위해 SiO2-TiO2-Al2O3 삼원 혼합산화물 분리막 코팅을 개발했다. 루이스 산성 자리가 PF6- 음이온을 선택적으로 고정해 Li+ 수송율 0.85를 달성하고 계면 전기장을 균일화했다. Li 대칭셀은 2.0 mA/cm²에서 1500시간 이상 안정 구동했고, 무음극 파우치셀은 고면적용량·린전해질 조건에서 사이클당 0.56%의 낮은 용량 감쇠율을 보였다.",
+      "relevant": true
+    },
+    {
       "id": "W7254665536",
       "source": "openalex",
       "title": "Lewis Base‐Type Interfacial Activation Effect at the Surface S 2− Sites: From Activation by FSI − Anions to the Formation of a Stable SEI",
@@ -145,6 +295,66 @@
         "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80529"
       },
       "summary_ko": "리튬 금속 전지의 불안정한 Li 증착과 계면 반응 문제를 해결하기 위해 Cu2S로 장식된 폴리이미드 유래 탄소 호스트를 개발했다. 계층적 라멜라 탄소 골격이 Li 수용을 위한 3차원 공간을 제공하고, Cu2S 나노입자가 Li 핵생성을 위한 활성 자리를 제공하며 FSI- 음이온의 활성화를 통해 표면 S2- 자리에서 루이스 염기형 계면 활성화 효과를 유도해 안정적인 SEI 형성을 촉진한다. 이를 통해 Li 핵생성 제어와 계면 화학을 동시에 조절하는 전략을 제시했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254797963",
+      "source": "openalex",
+      "title": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
+      "url": "https://doi.org/10.1002/adma.76254",
+      "published": "2026-12-25",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1002/adma.76254",
+      "authors": [
+        "Jiaqi Yu",
+        "Junxiang Chen",
+        "Junheng Huang",
+        "Mengyao Tu",
+        "Ao Chen",
+        "Ziting Chen"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Aqueous sodium-ion hybrid capacitors (SIHCs) offer a promising route toward safe, sustainable, and resource-abundant energy storage beyond lithium-ion batteries, yet their development is constrained by the difficulty of reconciling cathode redox activity, ion-transport kinetics, and structural stability. Here, we introduce configurational entropy as a design parameter to regulate local coordination chemistry in high-entropy Prussian blue analogues (HE-PBAs), enabling simultaneous framework stabilization and redox activation. Operando spectroscopy and machine-learning-assisted atomistic simulations reveal chemically differentiated metal coordination environments that couple multi-metal redox processes with lattice-strain regulation. The redox-active Mn, Fe, Co, and Cu centers provide complementary charge-compensation pathways, while Ni-containing coordination environments contribute to accommodating local distortions. The coordination and electronic interactions facilitate Na+ transport kinetics while suppressing structural deformation, yielding a quasi-zero-strain reaction with only 1.71% unit-cell volume variation during cycling. Leveraging entropy-regulated coordination-structure coupling, the resulting aqueous SIHCs achieves high-energy/power density of 113.2 Wh kg-1/20640 W kg-1 and ultralong cycling life over 30 000 cycles. A quasi-solid-state flexible pouch cell further retains 92.2% of its initial energy density under bending, demonstrating mechanical resilience. This work uncovers configurational entropy as a chemical variable for programming coordination chemistry and structure-reactivity coupling in multicomponent open-framework electrodes for next-generation sodium-based energy storage.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "고엔트로피 프러시안 블루 유사체(HE-PBA)를 수계 소듐이온 하이브리드 커패시터(SIHC)의 양극재로 적용, 구성 엔트로피를 이용해 국소 배위환경을 조절함으로써 골격 안정화와 산화환원 활성화를 동시에 달성했다. Mn/Fe/Co/Cu 다중 금속 산화환원 자리와 Ni 배위환경의 격자변형 완화 효과로 사이클 중 단위셀 부피 변화가 1.71%에 불과한 준무변형 거동을 구현했다. 에너지/출력밀도 113.2 Wh/kg / 20640 W/kg, 3만 사이클 이상의 장수명을 달성했으며 유연 파우치셀은 굴곡 상태에서도 초기 에너지밀도의 92.2%를 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7221665235",
+      "source": "openalex",
+      "title": "Synergistic particle-size regulation and electrolyte engineering enable stable 4.6 V LiCoO2 from −20–60 ℃",
+      "url": "https://doi.org/10.1016/j.nanoen.2026.112743",
+      "published": "2026-12-24",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1016/j.nanoen.2026.112743",
+      "authors": [
+        "Chao Sun",
+        "Shun-cheng Zhang",
+        "Zhongsheng Wang",
+        "Lin Mei",
+        "Xuerong Zheng",
+        "Libao Chen"
+      ],
+      "venue": "Nano Energy",
+      "abstract_en": null,
+      "oa_status": "green",
+      "oa_url": "https://doi.org/10.2139/ssrn.7607750",
+      "license": null,
+      "journal_id": "S2497301991",
+      "journal_metric": 18.35,
+      "first_seen": "2026-12-28",
+      "image": null,
+      "summary_ko": "입자 크기 조절과 전해질 엔지니어링을 결합하여 -20~60°C의 넓은 온도범위에서 안정적으로 구동 가능한 4.6V 고전압 LiCoO2 양극재를 구현한 연구로 보인다. (제목 기반 추정)",
       "relevant": true
     },
     {
