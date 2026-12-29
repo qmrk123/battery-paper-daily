@@ -1,8 +1,66 @@
 {
   "date": "2026-12",
-  "generated_at": "2026-12-28T00:43:57+00:00",
-  "count": 327,
+  "generated_at": "2026-12-29T03:32:25+00:00",
+  "count": 330,
   "papers": [
+    {
+      "id": "crossref:10.1039/d6ee07775g",
+      "source": "crossref",
+      "title": "Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries",
+      "url": "https://doi.org/10.1039/d6ee07775g",
+      "published": "2026-12-28",
+      "topics": [],
+      "doi": "10.1039/d6ee07775g",
+      "authors": [
+        "Xin Liu",
+        "Haoji Wen",
+        "Zhangqiuyuan Peng",
+        "Yongxin Sun",
+        "Xue-Lin Yang",
+        "Jiaqian Qin"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Durable aqueous zinc-iodine batteries must simultaneously suppress polyiodide migration at the cathode and stabilize Zn deposition at the anode, despite the distinct chemistries governing these processes. Polyiodides must remain accessible,...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-29",
+      "image": null,
+      "summary_ko": "수계 아연-요오드 전지의 Ah급 안정화를 위해 Zn2+ 배위와 할로겐 결합 기반 폴리요오드화물 인식을 결합한 전략을 제시했다. 양극에서의 폴리요오드화물 이동 억제와 음극에서의 Zn 전착 안정화를 동시에 달성하는 접근이다.",
+      "relevant": false
+    },
+    {
+      "id": "W7254831730",
+      "source": "openalex",
+      "title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+      "url": "https://doi.org/10.1002/anie-26-24366",
+      "published": "2026-12-26",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1002/anie-26-24366",
+      "authors": [
+        "Wenlong Su",
+        "Yang Gao",
+        "Yini Long",
+        "Hanqi Zhang",
+        "Xiaosha Wu",
+        "Xiaofei Hu"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "abstract_en": "Initially anode-free sodium metal batteries (AFSMBs) offer high energy density, streamlined fabrication, and cost-effectiveness, yet suffer from the dilemma of limited sodium inventory and irreversible sodium depletion. Herein, a whole-cell Na-inventory management strategy is proposed, which synergistically integrates interfacial Na preservation with intrinsic Na compensation. To illustrate, AFSMBs were assembled by pairing a nanosilver-modified current collector (N-Ag/Cu), fabricated via a silver-mirror reaction, with a Na-rich cathode (9-FN@NVP) prepared through a one-step process. Experimental and theoretical results reveal that N-Ag/Cu exhibits a favorable balance between Na affinity and low reactivity, while Ag/Cu-induced charge redistribution mitigates self-discharge and facilitates the formation of anion-derived, self-limiting solid electrolyte interphase (SEI) to decrease Na loss by suppressing parasitic reactions and dendritic growth. The 9-FN@NVP provides cyclable Na for reversible (de)intercalation and compensates for irreversible Na loss during interphase formation and subsequent cycling. Consequently, the anode-free pouch cell exhibits an energy density of 318 Wh kg-1 and maintains stable cycling for 250 cycles. Remarkably, wide-temperature stability (-30°C to 60°C) is achieved, with nearly 100% capacity retention after 3500 cycles at -30°C. This work offers a promising strategy for advancing anode-free sodium metal batteries through whole-cell Na-inventory management.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S67393510",
+      "journal_metric": 14.89,
+      "first_seen": "2026-12-29",
+      "image": null,
+      "summary_ko": "무음극(anode-free) 소듐 금속 전지의 Na 재고 손실 문제를 해결하기 위해 전체 셀 수준의 Na 재고 관리 전략을 제안했다. 나노은 수식 집전체(N-Ag/Cu)와 Na가 풍부한 양극(9-FN@NVP)을 결합해 계면 Na 보존과 내재적 Na 보상을 동시에 구현했다. 그 결과 318 Wh/kg의 에너지 밀도와 250회 안정적인 사이클, -30°C~60°C의 넓은 온도 범위에서 우수한 용량 유지율을 달성했다.",
+      "relevant": true
+    },
     {
       "id": "W7254799079",
       "source": "openalex",
@@ -31,6 +89,36 @@
       "first_seen": "2026-12-28",
       "image": null,
       "summary_ko": "서로 다른 산소 적층 구조(O2형 vs O3형)를 갖는 고에너지밀도 층상 LiCoO2의 열적 안정성을 비교 분석했다. O2형 LCO는 O3형보다 높은 산소 방출 개시 온도(260°C vs 215°C)와 열폭주 트리거 온도(173.2°C vs 128.2°C)를 보였으며, 산소층 재배열 경로의 차이가 스피넬상 형성을 지연시켜 안정성을 향상시킴을 규명했다. 완전충전 Li||O2-LCO 파우치셀은 523.4 Wh/kg의 에너지밀도와 100사이클 후 82.4%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254831495",
+      "source": "openalex",
+      "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+      "url": "https://doi.org/10.1002/anie.3143794",
+      "published": "2026-12-26",
+      "topics": [
+        "li-metal"
+      ],
+      "doi": "10.1002/anie.3143794",
+      "authors": [
+        "Zhen Li",
+        "Xinxin Qu",
+        "Shuo Zhang",
+        "Xin Pu",
+        "Han Dong",
+        "Chengzhi Huang"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "abstract_en": "Stabilization of Li-metal anodes remains a key challenge in solid-state Li-metal batteries, as both the solid-electrolyte interphase (SEI) chemistry and electrolyte-Li interfacial mechanics govern the reversibility of lithium plating/stripping. Despite extensive efforts devoted to constructing favorable inorganic-rich SEIs, solid-state electrolyte designs that synergistically integrate SEI regulation with adaptive interfacial mechanics for persistent Li-anode stabilization remain scarce. Here, we report a near-ideal elastic solid polymer electrolyte (SPE) that integrates SEI chemistry regulation with adaptive mechanical stabilization of the electrolyte-Li interface for ultradurable Li-metal cycling. The near-ideal elastic SPE with minimized viscous dissipation recovers instantaneously and completely from cycling-induced deformation and maintains intimate electrolyte-Li contact, mechanically stabilizing the evolving electrolyte-Li interface and meanwhile regulating interfacial reaction environments toward a Li2O-dominant inorganic SEI. Such synergistic chemical and mechanical Li-anode stabilization homogenizes Li+ flux and minimizes interfacial resistance, promoting planar layer-by-layer Li plating/stripping and suppressing dendritic Li growth. Consequently, Li|Li symmetric cells cycle stably for nearly one year (8700 h) at 0.1 mA cm-2, and LiFePO4-based Li-metal batteries exhibit ultrastable cycling for 4100 cycles with >90% capacity retention at 1C. This work establishes a new SPE design principle for Li-anode stabilization toward safe and durable solid-state Li-metal batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S67393510",
+      "journal_metric": 14.89,
+      "first_seen": "2026-12-29",
+      "image": null,
+      "summary_ko": "고체상 리튬 금속 전지의 Li 음극 안정화를 위해 SEI 화학과 계면 기계적 특성을 동시에 제어하는 near-ideal 탄성 고분자 고체전해질을 개발했다. 점성 손실이 최소화된 탄성 특성으로 사이클 중 변형에서 즉시 회복되어 전해질-Li 접촉을 유지하며, Li2O 위주의 무기 SEI 형성을 유도해 균일한 Li 도금/탈리를 가능케 한다. Li|Li 대칭 셀은 약 8700시간 동안 안정적으로 작동했고, LiFePO4 기반 리튬 금속 전지는 4100회 사이클에서 90% 이상의 용량 유지율을 보였다.",
       "relevant": true
     },
     {
