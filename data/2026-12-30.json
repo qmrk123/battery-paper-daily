@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T01:52:09+00:00",
+  "count": 10,
+  "papers": [
+    {
+      "id": "crossref:10.1039/d6ee06712c",
+      "source": "crossref",
+      "title": "High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen",
+      "url": "https://doi.org/10.1039/d6ee06712c",
+      "published": "2026-12-29",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1039/d6ee06712c",
+      "authors": [
+        "Gregory Lazaris",
+        "Dae-Hyung Lee",
+        "Sang-Jun Lee",
+        "Pablo Trevino Lara",
+        "Yixuan Zhang",
+        "Richie Fong"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Ni-rich layered oxide cathodes (LiNi x TM 1-x O 2 , x ≥ 0.8; Ni-rich NMC) offer among the highest energy densities of lithium-ion battery cathodes, yet oxygen-loss-driven instability generally confines their synthesis to moderate temperatures...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "니켈 과잉(x≥0.8) 층상 산화물(Ni-rich NMC) 양극재는 리튬이온전지 중 가장 높은 에너지밀도를 제공하지만, 산소 손실로 인한 불안정성 때문에 합성 온도가 제한되어 왔다. 이 연구는 고압 산소 분위기를 이용한 고온 고체상 직접 합성법으로 대형 단결정 Ni-rich 층상 산화물을 제조하는 방법을 제시한다.",
+      "relevant": true
+    },
+    {
+      "id": "crossref:10.1039/d6ee06054d",
+      "source": "crossref",
+      "title": "Enabling High Voltage Disordered Rock-Salt Cathodes in All-Solid-State Batteries with an Earth-Abundant Oxychloride Solid Electrolyte",
+      "url": "https://doi.org/10.1039/d6ee06054d",
+      "published": "2026-12-29",
+      "topics": [
+        "li-rich"
+      ],
+      "doi": "10.1039/d6ee06054d",
+      "authors": [
+        "Dion J. Grobe",
+        "Insang You",
+        "Ivan Kochetkov",
+        "Zhuo Yu",
+        "Yaser Abu-Lebdeh",
+        "Linda Nazar"
+      ],
+      "venue": "Energy & Environmental Science",
+      "abstract_en": "Disordered rocksalt (DRX) cathodes offer high capacities and broad compositional flexibility but are challenging to implement in all-solid-state batteries (ASSBs) because of their high operating voltages, nanoscale particle morphology, and...",
+      "oa_status": null,
+      "oa_url": null,
+      "license": null,
+      "journal_id": null,
+      "journal_metric": null,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "무질서 암염형(DRX) 양극재는 높은 용량과 조성 유연성을 제공하지만, 높은 작동 전압과 나노 입자 특성으로 인해 전고체전지(ASSB) 적용이 어려웠다. 이 연구는 지구상에 풍부한 산염화물계 고체전해질을 사용해 고전압 DRX 양극을 ASSB에 적용하는 방법을 제시한다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254866898",
+      "source": "openalex",
+      "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
+      "url": "https://doi.org/10.1021/jacs.6c17847",
+      "published": "2026-12-28",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1021/jacs.6c17847",
+      "authors": [
+        "Wen Liu",
+        "Guobin Zhang",
+        "Baohua Li"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "The surface structural instability and detrimental parasitic reactions at the cathode/electrolyte interface severely impede the commercial application of ultrahigh-Ni cathodes (Ni ≥ 90%) in next-generation lithium-ion batteries. Herein, a topotactic gradient reconstruction strategy via La occupation of Li sites in the near-surface region of the LiNi0.924Co0.052Mn0.024O2 cathodes is designed through a combination of La/Li ion exchange and Joule heating technology (JHT) for optimizing the lattice framework at the atomic scale. The topological interface substantially enhances structural reversibility and cycling stability. Under a 4.5 V cutoff voltage, the optimized cathode exhibits a capacity retention exceeding 97% after 100 cycles at both 0.2 and 0.5 C, far surpassing that of the pristine cathode. More importantly, the results demonstrate that the topological interface acts as a robust physical barrier that suppresses the irreversible H2/H3 phase transition and the associated phase separation and voltage hysteresis, provides stable Li-ion diffusion pathways, and mitigates particle fragmentation, lattice void formation, and interfacial side reactions of the cathodes. This work highlights that the controllable surface topological regulation offers a promising route for the trade-off between high energy density and long-term cycling stability in ultrahigh-Ni cathodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "초고니켈(Ni≥90%) 양극재는 표면 구조 불안정성과 계면 부반응으로 상용화가 어렵다. 이 연구는 La을 표면 근처 Li 자리에 치환하는 위상학적 계면 재구성 전략을 LiNi0.924Co0.052Mn0.024O2에 적용해 구조 가역성과 사이클 안정성을 향상시켰다. 4.5V 컷오프에서 0.2C/0.5C로 100사이클 후 97% 이상의 용량 유지율을 달성했으며, 이 계면이 비가역적 H2/H3 상전이와 입자 균열을 억제함을 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254888241",
+      "source": "openalex",
+      "title": "Lithium Stoichiometry-Driven Atomic-Scale Structural Evolution Tailors Anionic Redox Reversibility and Li-Ion Transport Kinetics in Cobalt-Free Li-Rich Layered Oxides",
+      "url": "https://doi.org/10.1021/jacs.6c19542",
+      "published": "2026-12-28",
+      "topics": [
+        "li-rich"
+      ],
+      "doi": "10.1021/jacs.6c19542",
+      "authors": [
+        "Jialong Shen",
+        "Qijun Yu",
+        "Yida Wang",
+        "Jun Qian",
+        "Wei Jiang",
+        "Liying Yue"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "Cobalt-free Li-rich layered oxides (LLOs) are promising high-energy-density cathode materials, whose electrochemical performance is jointly governed by anionic redox reversibility and Li+ transport kinetics. This study elucidates how variations in lithium stoichiometry alter the local atomic structure, giving rise to distinct anionic redox and Li+ transport behaviors. LLO-100 was identified as a composition featuring uniformly distributed and strongly coupled LiTMO2/Li2MnO3 domains and exhibiting high anionic redox reversibility and cycling stability. Li-deficient LLO-98 and Li-excess LLO-102 were constructed through adjusting the Li content by ±2% relative to LLO-100. Atomic-scale analyses reveal that Li deficiency induces antiphase boundaries in LLO-98, leading to inferior capacity and rate performance. In contrast, Li excess promotes Li2MnO3 domain aggregation in LLO-102, accompanied by lower anionic redox reversibility and faster Li+ transport. The reduction in interface density may contribute to improved kinetics. Consequently, LLO-100 delivers 281.2 mAh g–1 at 0.1 C and retains 89.0% capacity after 600 cycles at 1 C, while LLO-102 exhibits superior high-rate performance, delivering 137 mAh g–1 at 10 C. These findings link Li-dependent local structural changes to distinct electrochemical characteristics, providing a basis for selecting LLO compositions for subsequent modification targeting cycling stability or rate capability.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "코발트 프리 리튬리치 층상 산화물(LLO)의 전기화학 성능은 음이온 산화환원 가역성과 Li+ 이동 속도에 의해 좌우된다. 이 연구는 리튬 화학양론비를 ±2% 조절해 국소 원자 구조 변화를 분석했으며, Li 부족 시 역위상 경계 형성으로 용량/속도 특성이 저하되고 Li 과잉 시 Li2MnO3 도메인 응집으로 음이온 redox 가역성은 낮아지지만 Li+ 이동 속도는 빨라짐을 밝혔다. 화학양론 조성(LLO-100)은 0.1C에서 281.2 mAh/g, 600사이클 후 89.0% 용량 유지를 보였다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254898890",
+      "source": "openalex",
+      "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02497",
+      "published": "2026-12-28",
+      "topics": [],
+      "doi": "10.1021/acsenergylett.6c02497",
+      "authors": [
+        "Shuting Kong",
+        "Yanbo Li",
+        "Tianyu Guan",
+        "Fangchang Zhang",
+        "Qichong Yuan",
+        "Mingwei Liu"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "The development of halide solid electrolytes (HSEs) with high ionic conductivity at low stack pressure (LSP) is essential for the practical deployment of all-solid-state batteries (ASSBs). In this work, via a dual-Ta-source synergy, we introduce Ta2O5 to form amorphous oxyhalide heterointerfaces in LACO (AlCl3–0.5Li2CO3), and further introduce TaCl5 to enrich these interfaces while establishing percolated pathways for fast Li+ transport and particle compliance. The Ta2O5-LATCO (0.25Ta2O5–0.6AlCl3–0.4TaCl5–0.5Li2CO3) achieves an ionic conductivity of 2.0 mS cm–1 at room temperature and maintains 1.5 mS cm–1 under an LSP of 5 MPa. Furthermore, the assembled Li–In | Li6PS5Cl | Ta2O5-LATCO | LiNi0.8Co0.1Mn0.1O2 ASSBs demonstrate robust long-term cycling stability under 10 MPa, retaining 81.1% of their initial capacity after 1300 cycles at 2 C. This work proposes a strategy for designing HSEs with coupled fast-ion transport and improved interfacial adaptability for LSP ASSBs.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "할라이드 고체전해질(HSE)은 전고체전지(ASSB) 상용화를 위해 저압(low stack pressure) 조건에서도 높은 이온전도도를 유지해야 한다. 이 연구는 이중 Ta 소스 전략으로 AlCl3-Li2CO3계 전해질(LACO)에 비정질 산염화물 계면을 형성해 실온 2.0 mS/cm, 5 MPa 저압에서도 1.5 mS/cm의 이온전도도를 달성했다. 해당 전해질을 적용한 전고체전지는 10 MPa, 2C 조건에서 1300사이클 후 81.1%의 용량을 유지했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7254883225",
+      "source": "openalex",
+      "title": "Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes",
+      "url": "https://doi.org/10.1002/aenm.71940",
+      "published": "2026-12-28",
+      "topics": [],
+      "doi": "10.1002/aenm.71940",
+      "authors": [
+        "Runxuan Chen",
+        "Hai Lei",
+        "Chao Zhu",
+        "Zihao Zeng",
+        "Lei Wang",
+        "Limin Zhu"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "Spent LiMn 2 O 4 (SLMO), as a typical retired Li‐storage cathode, always displayed poor elements‐extracting value, due to their low content of valuable elements and serious agent‐consumption. Benefiting from short‐process, direct regeneration displays promising recycling potential. However, the inactive failure surface always inhibits the effective Li‐diffusion into the internal fading phase, resulting in the inferior regenerated properties. Herein, a defect‐induced in situ interfacial reconstruction strategy was proposed for the regeneration of SLMO. Mechanical dissociation exposed fresh internal fracture surfaces, grain boundaries and defect‐rich regions, thereby providing accessible interfaces for Li + replenishment and shortening subsequent migration paths into Li‐deficient spinel domains. Meanwhile, the “replenishment‐precipitation” of Li‐elements in situ induced the remaining of Mn 4+ ions, accompanied with the formation of Mn 4+ /Li + ‐enriched amorphous interphase, and stable Li─O─Mn coordination networks. Assisted by in situ and ex situ results, the phase‐transition stress and restrained lattice deformation could be effectively buffered. And, the reconstructed surface enables the formation of uniform and thin CEI films. The as‐optimized sample delivers a capacity retention of ∼ 96% after 200 cycles at high voltage 3.0–4.5 V. Significantly, a closed‐loop recycling model was further proposed to meet the requirements of low‐temperature energy‐storage fields. This work illustrated the SLMO regeneration mechanism and offers effective recycling strategies toward high‐performance LMO.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "폐기된 LiMn2O4(스피넬) 양극재는 유가금속 함량이 낮아 회수 가치가 낮지만, 직접 재생은 유망한 재활용 경로다. 이 연구는 기계적 파쇄로 노출된 결함 풍부 표면을 이용해 Li 보충과 Mn4+/Li+ 농축 비정질 계면 형성을 유도하는 결함 기반 계면 재구성 전략을 제안했다. 재생된 시료는 3.0-4.5V 고전압에서 200사이클 후 약 96%의 용량 유지율을 보였다.",
+      "relevant": false
+    },
+    {
+      "id": "W7254868021",
+      "source": "openalex",
+      "title": "A Dynamic Polysulfide Modulator for Long-Cycling Lithium−Sulfur Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c03671",
+      "published": "2026-12-28",
+      "topics": [
+        "li-metal",
+        "other-cathode"
+      ],
+      "doi": "10.1021/acsenergylett.6c03671",
+      "authors": [
+        "Li-Li Chen",
+        "Meng Zhao",
+        "Hao-Nan Li",
+        "Zheng Li",
+        "Chen‐Xi Bi",
+        "Zi-Xian Chen"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "Lithium−sulfur (Li−S) batteries are promising next-generation energy-storage systems owing to ultrahigh theoretical energy density, yet continuous corrosion of Li metal anode by lithium polysulfides severely limits cycling lifespan. Suppressing polysulfide-induced Li corrosion without compromising cathode kinetics therefore remains a key challenge. Herein, a dynamic polysulfide modulator (DM), comprising organic linkers covalently bonded to polysulfide segments, is proposed to reversibly store and release sulfur atoms during cycling. When long-chain polysulfides dominate, the DM stores sulfur atoms to form slow-diffusing species, thereby suppressing polysulfide diffusion and anode corrosion. As the discharge proceeds, the sulfur-stored DM reversibly releases sulfur atoms through electrochemical reduction to sustain full cathode conversion. Consequently, a 9 Ah-level pouch cell delivers an actual energy density of 516 Wh kg−1 and stable operation for 20 cycles. This dynamic polysulfide modulation strategy reconciles anode protection with cathode conversion, providing molecular-design principle toward advanced Li−S batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "리튬-황(Li-S) 전지는 초고에너지밀도가 장점이지만 리튬 폴리설파이드에 의한 Li 금속 음극 부식이 수명을 제한한다. 이 연구는 유기 링커가 폴리설파이드와 결합해 황 원자를 가역적으로 저장·방출하는 동적 폴리설파이드 조절제(DM)를 제안해, 장쇄 폴리설파이드 확산과 음극 부식을 억제하면서도 방전 시 황을 방출해 양극 전환반응을 유지시켰다. 9 Ah급 파우치셀에서 516 Wh/kg의 에너지밀도와 20사이클 안정적 구동을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254869412",
+      "source": "openalex",
+      "title": "NDRG1 Promotes Cetuximab Sensitivity in Colorectal Cancer by Enhancing Ferroptosis through Inhibition of USP8‐Mediated GPX4 Deubiquitination",
+      "url": "https://doi.org/10.1002/advs.79373",
+      "published": "2026-12-27",
+      "topics": [],
+      "doi": "10.1002/advs.79373",
+      "authors": [
+        "Yanfei Shao",
+        "CHEN Chaozhao",
+        "Xueliang Zhou",
+        "X. T. Tan",
+        "Xiaodong Fan",
+        "Qianru Yu"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "Colorectal cancer (CRC) remains a major cause of cancer mortality worldwide. Although cetuximab (CTX) benefits a subset of patients, rapid development of resistance limits durable responses. Ferroptosis is a lipid peroxidation driven, nonapoptotic cell death pathway that represents a key vulnerability in therapy resistant tumors and is closely linked to redox homeostasis. In multi-center clinical cohorts, including in-house CRC tissue microarrays and a CTX-resistant cohort, as well as patient-derived organoids (PDOs), we find that reduced N-myc downstream regulated gene-1 (NDRG1) expression is associated with CTX resistance. Using complementary Azoxymethane (AOM)/Dextran Sodium Sulfate (DSS) induced tumor models, PDOs, subcutaneous xenografts, CRC cell lines, and single cell and bulk multiomics analyses, we show that NDRG1 is a key regulator of redox homeostasis that promotes ferroptosis and suppresses tumor progression. Mechanistically, NDRG1 suppresses Ubiquitin Specific Peptidase 8 (USP8) expression, leading to enhanced K48 linked ubiquitination and reduced stability of Glutathione Peroxidase 4 (GPX4), thereby promoting lipid peroxidation and ferroptosis in CRC. Functional rescue experiments further support USP8 and GPX4 as key downstream mediators of NDRG1 regulated ferroptosis and CTX response. Collectively, these findings define an NDRG1/USP8/GPX4 regulatory axis associated with ferroptosis mediated CTX sensitization and support NDRG1 as a potential biomarker of CTX response in CRC.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79373",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "NDRG1은 대장암에서 USP8 매개 GPX4 탈유비퀴틴화를 억제해 페롭토시스를 촉진함으로써 세툭시맙 감수성을 높이는 조절인자로 작용하며, 이는 세툭시맙 반응성 예측을 위한 바이오마커 가능성을 시사한다.",
+      "relevant": false
+    },
+    {
+      "id": "W7254904855",
+      "source": "openalex",
+      "title": "Controlling Near‐Surface Chemistry in LiFePO 4 Through Supercritical Continuous Hydrothermal Synthesis",
+      "url": "https://doi.org/10.1002/advs.79171",
+      "published": "2026-12-27",
+      "topics": [
+        "lfp"
+      ],
+      "doi": "10.1002/advs.79171",
+      "authors": [
+        "Kangjae Lee",
+        "Hao Zhen",
+        "Jihong Jeong",
+        "Hyun Seung Jung",
+        "Xiuquan Zhou",
+        "Seoung‐Bum Son"
+      ],
+      "venue": "Advanced Science",
+      "abstract_en": "LiFePO4 is widely used for lithium-ion batteries cathode whose performance depends not only on the concentration of Li/Fe antisite defects but also on their spatial distribution. Here we show that the hydrothermal synthesis pathway governs near-surface defect chemistry in LiFePO4. Spatially resolved electron energy-loss spectroscopy reveals that batch-hydrothermal synthesis develops a Li-deficient, Fe3+-rich surface layer, consistent with near-surface reconstruction. In contrast, supercritical continuous hydrothermal synthesis preserves near-surface chemical uniformity and suppresses antisite defect formation throughout the particle depth profile. These distinct near-surface properties of LiFePO4 lead to lower polarization, faster interfacial Li insertion/extraction kinetics, and improved rate capability and cycling stability. Without any post-synthesis calcination process, SCH-LFP delivers an initial discharge capacity of 157 mAh g-1 at 0.1 C and retains 89.1% of its capacity after 400 cycles at 0.5C. These findings highlight the importance of hydrothermal synthesis conditions in controlling near-surface defect chemistry and improving LFP electrochemical performance.",
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79171",
+      "license": "cc-by",
+      "journal_id": "S2737737698",
+      "journal_metric": 8.82,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "LiFePO4(LFP) 양극재의 성능은 Li/Fe 안티사이트 결함의 농도뿐 아니라 공간적 분포에도 좌우된다. 이 연구는 초임계 연속 수열합성이 배치식 수열합성과 달리 표면 근처의 Li 결핍/Fe3+ 농축 재구성을 억제하고 입자 깊이 전반에 걸쳐 균일한 화학조성을 유지함을 보였다. 이를 통해 별도의 후소성 공정 없이도 0.1C에서 157 mAh/g의 초기 방전용량과 0.5C로 400사이클 후 89.1%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254508932",
+      "source": "openalex",
+      "title": "From materials chemistry to practical sodium-ion batteries: rational design, scalable manufacturing, and cell-level engineering of Na4Fe3(PO4)2P2O7 cathodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105762",
+      "published": "2026-12-25",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105762",
+      "authors": [
+        "Liming Zhang",
+        "Jian Lu",
+        "Han Qin",
+        "Yue Xia",
+        "Cheng Jiang",
+        "Fengshun Jiao"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2026-12-30",
+      "image": null,
+      "summary_ko": "Na4Fe3(PO4)2P2O7(NFPP) 양극재를 중심으로 소재 화학적 설계부터 대량 생산 공정, 셀 단위 엔지니어링까지 다루며 소듐이온전지의 실용화를 다룬 연구로 보인다. (제목 기반 추정)",
+      "relevant": true
+    }
+  ]
+}
