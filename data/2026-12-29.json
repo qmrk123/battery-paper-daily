@@ -57,7 +57,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie-26-24366",
+        "cached": "img/W7254831730.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie-26-24366"
+      },
       "summary_ko": "무음극(anode-free) 소듐 금속 전지의 Na 재고 손실 문제를 해결하기 위해 전체 셀 수준의 Na 재고 관리 전략을 제안했다. 나노은 수식 집전체(N-Ag/Cu)와 Na가 풍부한 양극(9-FN@NVP)을 결합해 계면 Na 보존과 내재적 Na 보상을 동시에 구현했다. 그 결과 318 Wh/kg의 에너지 밀도와 250회 안정적인 사이클, -30°C~60°C의 넓은 온도 범위에서 우수한 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -87,7 +93,13 @@
       "journal_id": "S67393510",
       "journal_metric": 14.89,
       "first_seen": "2026-12-29",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/anie.3143794",
+        "cached": "img/W7254831495.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie International Edition - https://doi.org/10.1002/anie.3143794"
+      },
       "summary_ko": "고체상 리튬 금속 전지의 Li 음극 안정화를 위해 SEI 화학과 계면 기계적 특성을 동시에 제어하는 near-ideal 탄성 고분자 고체전해질을 개발했다. 점성 손실이 최소화된 탄성 특성으로 사이클 중 변형에서 즉시 회복되어 전해질-Li 접촉을 유지하며, Li2O 위주의 무기 SEI 형성을 유도해 균일한 Li 도금/탈리를 가능케 한다. Li|Li 대칭 셀은 약 8700시간 동안 안정적으로 작동했고, LiFePO4 기반 리튬 금속 전지는 4100회 사이클에서 90% 이상의 용량 유지율을 보였다.",
       "relevant": true
     }
