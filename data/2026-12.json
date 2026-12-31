@@ -811,7 +811,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-30",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79171",
+        "cached": "img/W7254904855.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79171"
+      },
       "summary_ko": "LiFePO4(LFP) 양극재의 성능은 Li/Fe 안티사이트 결함의 농도뿐 아니라 공간적 분포에도 좌우된다. 이 연구는 초임계 연속 수열합성이 배치식 수열합성과 달리 표면 근처의 Li 결핍/Fe3+ 농축 재구성을 억제하고 입자 깊이 전반에 걸쳐 균일한 화학조성을 유지함을 보였다. 이를 통해 별도의 후소성 공정 없이도 0.1C에서 157 mAh/g의 초기 방전용량과 0.5C로 400사이클 후 89.1%의 용량 유지율을 달성했다.",
       "relevant": true
     },
