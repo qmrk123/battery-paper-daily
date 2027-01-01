@@ -1,0 +1,390 @@
+{
+  "date": "2027-01",
+  "generated_at": "2027-01-01T01:51:01+00:00",
+  "count": 13,
+  "papers": [
+    {
+      "id": "W7255229493",
+      "source": "openalex",
+      "title": "Surface Metallurgical Reconstruction for Built-In Subsurface Sodiophilic Seeding towards Reversible Anode-Free Sodium Metal Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c03194",
+      "published": "2026-12-30",
+      "topics": [
+        "na-metal"
+      ],
+      "doi": "10.1021/acsenergylett.6c03194",
+      "authors": [
+        "Zhenwei Tang",
+        "Zewei Hu",
+        "Peng Xie",
+        "Yunqi Gao",
+        "Haiying Lu",
+        "Yuju Qi"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "Anode-free sodium metal batteries are hindered by irreversible Na loss caused by unstable plating/stripping on conventional current collectors. Here, we develop a surface metallurgical reconstruction (SMR) strategy that derives interfacial functionality directly from the parent alloy substrate. Near-surface reconstruction creates a porous surface featuring built-in subsurface sodiophilic seeding while preserving a dense conductive framework. This architecture promotes uniform Na nucleation, compact deposition, and reversible stripping without foreign coatings or bulky hosts. The regulated plating/stripping process further stabilizes a uniform, NaF-rich solid electrolyte interphase, mitigating irreversible Na consumption. Consequently, Na@SMR-CC symmetric cells exhibit stable cycling for 5000 h at 1 mA cm–2 and 1 mAh cm–2. In anode-free configurations, SMR-CC enables stable cycling with different cathodes, while an SMR-CC || Na3V2(PO4)3 pouch cell retains 76.27% of its capacity after 200 cycles. This work establishes SMR as an effective strategy for reversible sodium metal batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "음극-프리 소듐 금속 전지의 비가역적 Na 손실 문제를 해결하기 위해 표면 야금학적 재구성(SMR) 전략을 제안했다. 모합금 기판 표면에 다공성 구조와 매립형 소디오필릭 시드를 형성하여 균일한 Na 핵생성과 가역적 탈리/도금을 유도하고 NaF가 풍부한 균일 SEI를 안정화했다. Na@SMR-CC 대칭셀은 1 mA/cm², 1 mAh/cm² 조건에서 5000시간 안정적으로 구동했으며, 음극-프리 파우치셀은 200사이클 후 76.27%의 용량을 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7255261620",
+      "source": "openalex",
+      "title": "Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02903",
+      "published": "2026-12-30",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1021/acsenergylett.6c02903",
+      "authors": [
+        "Wenxi Zhao",
+        "Jinqiao Hu",
+        "Hanlin Wang",
+        "Ye Qing Li",
+        "Siyu Dong",
+        "Jiajia An"
+      ],
+      "venue": "ACS Energy Letters",
+      "abstract_en": "Thick electrodes offer a route to increasing battery energy density but face challenges in reaction kinetics and mechanical integrity. Herein, anionic carboxymethyl groups are introduced into konjac glucomannan (KGM) to regulate the balance of noncovalent interactions governing binder conformation in solution. Carboxymethylated KGM (CMKGM) adopts a more extended conformation, promoting uniform particle dispersion and interfacial adhesion. The resulting electrode architecture facilitates the formation of a thin, inorganic-rich cathode−electrolyte interphase, improving Na+ transport and suppressing interfacial side reactions. A Na4Fe3(PO4)2P2O7 cathode incorporating CMKGM delivers an areal capacity of 3.2 mAh cm−2 at a mass loading of 31.1 mg cm−2. Full cells assembled with hard carbon retain 87.2% of their initial capacity after 300 cycles at 0.5 C, compared with 44.3% for cells employing poly(vinylidene fluoride). This work presents a binder design strategy for the aqueous processing of thick sodium-ion battery cathodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764414965",
+      "journal_metric": 16.36,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "카르복시메틸화 곤약 글루코만난(CMKGM) 바인더를 이용해 두꺼운 소듐이온전지 양극의 수계 공정을 개선했다. 확장된 바인더 구조가 입자 분산과 계면 접착력을 높이고 얇고 무기물이 풍부한 양극-전해질 계면을 형성하여 Na+ 이동을 돕는다. Na4Fe3(PO4)2P2O7 양극은 31.1 mg/cm² 로딩에서 3.2 mAh/cm²의 면적용량을 구현했고, 하드카본 완전셀은 300사이클 후 87.2%의 용량을 유지했다(PVDF 대비 44.3%).",
+      "relevant": true
+    },
+    {
+      "id": "W7255197261",
+      "source": "openalex",
+      "title": "MOF‐Constructed Dynamically Adaptive Interfaces Utilize Dual Oxygen‐Bridge to Induce Polaron Decoupling Enabling 600 C Ultra‐High Rate for Wide‐Temperature Sodium Storage",
+      "url": "https://doi.org/10.1002/aenm.72045",
+      "published": "2026-12-30",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1002/aenm.72045",
+      "authors": [
+        "Yu Feng",
+        "Siyuan Li",
+        "Chenghao Qian",
+        "Que Huang",
+        "Yuelei Pan",
+        "Shanghong Duan"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "Currently, the highly adaptable MET‐6 MOF (CNZ) is employed to anchor Na 3 V 2 (PO 4) 3 by the coordination center “Zn”, achieving synergistic regulation of heterostructure tuning, interfacial oxygen‐bridge coupling and inorganic‐riched CEI modification. DFT calculations and spectral analysis indicate a distinctive work function difference is formed between CNZ and NVP, inducing the creation of built‐in electric field, which effectively promotes interfacial charge redistribution and reduces the Na + migration energy barrier. Concurrently, DFT/XAFS and in situ Raman reveal the coordination regulation mechanism and verify the existence of stable Zn–O–V and dynamic Zn–O–Na double oxygen‐bridge structures, generated in situ during cycling, further establishing high‐speed ionic pathways across the interface, synergistically regulating interfacial polarization and charge transport capabilities, thereby significantly alleviating the issues of strong electronic localization and restricted polaron hopping in NVP. Notably, NVP/C@CNZ‐4% exhibits outstanding ultra‐high‐rate performance, maintaining almost 80 mAh g −1 at 600 C whilst functioning well at 85 C at −20°C. Furthermore, ZnO protective layer formed through in situ interfacial evolution suppresses the oxidative decomposition of the electrolyte and provides a stable barrier for highly reactive V species. Combined with XPS etching/TOF and DFT calculations, ZnO further regulates the evolution of CEI components and promotes the formation of an inorganic‐riched CEI membrane.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "MOF(CNZ)를 이용해 Na3V2(PO4)3(NVP) 표면에 이중 산소-브릿지 계면을 구축, 일함수 차이로 내부 전기장을 형성해 계면 전하 재분배와 Na+ 이동 장벽 감소를 유도했다. 동적인 Zn-O-V/Zn-O-Na 이중 산소-브릿지 구조가 폴라론 디커플링을 촉진해 전자 국소화 문제를 완화한다. NVP/C@CNZ-4%는 600C에서 약 80 mAh/g, -20°C·85C에서도 우수한 성능을 보였으며 ZnO 보호층이 CEI를 안정화했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7255276354",
+      "source": "openalex",
+      "title": "Lattice‐Surface Synergistic Strengthening for High‑Voltage Cathodes",
+      "url": "https://doi.org/10.1002/aenm.72026",
+      "published": "2026-12-30",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1002/aenm.72026",
+      "authors": [
+        "Chunye Yuan",
+        "Huize Wu",
+        "Luyao Wang",
+        "Tong Yu",
+        "Nan Piao",
+        "Feng Li"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "LiNi 0.5 Mn 1.5 O 4 (LNMO) is a promising cathode for high‐energy‐density batteries owing to its high operating voltage and cobalt‐free composition. However, its practical application is severely hindered by structural degradation and interfacial degradation during prolonged cycling. Guided by multi‐criteria screening of metal elements, we identify tantalum (Ta) as an optimal modifier, enabling concurrent Ta 5+ lattice doping and in situ LiTaO 3 surface coating through a one‐step wet‐chemical method. Within the lattice, Ta 5+ doping reinforces the oxygen framework through robust Ta‐O bonding, effectively suppressing the detrimental two‐phase reaction and the spinel to rock‐salt phase transition. On the surface, the LiTaO 3 coating ensures unimpeded Li + transport, suppresses parasitic reactions, and buffers volume changes to inhibit microcrack formation. Ta‐modified cathode delivers a capacity retention of 85% after 3000 cycles at 10 C. This work establishes rational element screening and concurrent lattice‐surface engineering as a general pathway to durable high‐voltage cathodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "LiNi0.5Mn1.5O4(LNMO) 고전압 스피넬 양극의 구조·계면 열화를 해결하기 위해 탄탈럼(Ta) 격자 도핑과 LiTaO3 표면 코팅을 동시에 적용하는 격자-표면 강화 전략을 제안했다. Ta-O 결합이 산소 골격을 강화해 2상 반응과 스피넬-암염 상전이를 억제하고, LiTaO3 코팅은 Li+ 수송을 유지하면서 부반응과 미세균열을 억제한다. Ta 개질 양극은 10C, 3000사이클 후 85%의 용량 유지율을 달성했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7255216397",
+      "source": "openalex",
+      "title": "Interfacial Oxygen‐Reduction Strategy by Spinel‐Structured Li/O‐Deficient Cobalt‐Based Oxide Coating to Suppress Lattice Oxygen Evolution in Ni‐Rich Cathodes",
+      "url": "https://doi.org/10.1002/aenm.72023",
+      "published": "2026-12-30",
+      "topics": [
+        "ncm"
+      ],
+      "doi": "10.1002/aenm.72023",
+      "authors": [
+        "Yizhen Huang",
+        "Manling Tao",
+        "Wei Huang",
+        "Xiaobing Guan",
+        "Fumei Liu",
+        "Lu Zheng"
+      ],
+      "venue": "Advanced Energy Materials",
+      "abstract_en": "Ni‐rich layered oxides are promising cathode materials for high‐energy‐density lithium‐ion batteries owing to their high specific capacity, but suffer from structural degradation and capacity loss under deep delithiation due to lattice oxygen evolution (O 2− →O α − →O 2, 0< α <2). Herein, an interfacial oxygen‐regulating strategy is developed by constructing a lithium‐ and oxygen‐deficient Li 1‐ x CoO 2‐ y coating with oxygen reduction reactivity on LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM). The Li 1‐ x CoO 2‐ y coating captures oxidized O α − through oxygen vacancies, while Co 2+ species serve as electron donors to restore them to stable lattice O 2−, suppressing continuous oxygen release and structural degradation during high‐voltage cycling. As expected, the modified NCM shows a high capacity retention of 75.9% after 350 cycles at 5 C within a voltage range of 2.7−4.5 V. In particular, it maintains a high discharge specific capacity of 169.6 mAh·g −1 with a capacity retention of 83.2% after 200 cycles at 1 C over an extended voltage range of 2.7−4.7 V. Furthermore, the modified NCM/graphite pouch‐type full battery achieves an excellent capacity retention of 92.2% after 600 cycles at 0.5 C within a voltage range of 2.8−4.3 V at 25°C. The interfacial oxygen‐regulating strategy provides a promising pathway for stabilizing layered oxide cathodes involving lattice oxygen evolution toward high‐energy‐density lithium‐ion batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2502627819",
+      "journal_metric": 18.74,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "Ni-rich NCM(LiNi0.8Co0.1Mn0.1O2) 양극의 격자 산소 유출을 완화하기 위해 Li·산소 결핍형 Li1-xCoO2-y 코팅을 적용한 계면 산소-환원 전략을 제안했다. 코팅층의 산소 공공이 산화된 Oα-를 포획하고 Co2+가 전자를 공급해 안정한 격자 O2-로 환원시켜 산소 방출과 구조 열화를 억제한다. 개질 NCM은 2.7-4.5V·5C·350사이클에서 75.9%, 2.7-4.7V·1C·200사이클에서 83.2%의 용량 유지율을 보였고, NCM/흑연 파우치 완전셀은 600사이클 후 92.2%를 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7255266369",
+      "source": "openalex",
+      "title": "Intercalation-Site Homogenization to Mitigate Graphite Interphasial Degradation Driven by Mn2+-Catalyzed Ethylene Carbonate Decomposition",
+      "url": "https://doi.org/10.1021/jacs.6c21309",
+      "published": "2026-12-30",
+      "topics": [],
+      "doi": "10.1021/jacs.6c21309",
+      "authors": [
+        "Bin Cao",
+        "Yiheng Yang",
+        "Mengjiao Du",
+        "Yiqian Yang",
+        "Huan Liu",
+        "Zijing Wang"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "abstract_en": "The dissolution of Mn2+ from Mn-based cathodes and its subsequent detrimental impacts on the graphite anode interphase represent a critical barrier to the widespread deployment of Mn-based Li-ion batteries. Although fundamental controversies persist regarding the deposition form of Mn species and the underlying degradation mechanisms, we systematically investigate the direct interaction between Mn2+ ions and lithiated/delithiated graphite anodes and reveal that Mn2+ promotes the dissolution of the organic components in the native SEI of delithiated graphite while acting as a catalyst to accelerate electrolyte decomposition on lithiated graphite. Mn2+ preferentially catalyzes the reduction of ethylene carbonate at Li+ intercalation sites of the graphite anodes, generating an organic overlayer via an intercalation-site-dominated growth mode, accompanied by active Li+ loss, gas evolution, and interphase degradation. Therefore, Mn2+ does not deposit on the graphite surface; instead, Mn2+ ions are trapped in the organic overlayer. At moderate Mn2+ concentrations (≤150 ppm), Mn2+ primarily induces an increase in charge-transfer resistance rather than solid-electrolyte interphase resistance. In contrast, at high Mn2+ concentrations (≥500 ppm), a thick Mn2+-induced overlayer severely blocks interphasial Li+ transport. Notably, carbon-coated graphite mitigates degradation by uniformly distributing intercalation sites, leading to superior cycling stability in both symmetric cells and full cells with LiMn2O4 and LiMn0.6Fe0.4PO4 cathodes. Collectively, our findings resolve key controversies regarding Mn2+-induced graphite anode failure and establish a new mechanistic framework based on Mn2+-catalyzed EC decomposition, offering practical strategies for durable Mn-based Li-ion batteries.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S111155417",
+      "journal_metric": 16.47,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "Mn 계열 양극에서 용출된 Mn2+이 흑연 음극 계면에 미치는 열화 메커니즘을 규명했다. Mn2+은 탈리상태 흑연의 SEI 유기성분을 용해시키고, 리튬화 흑연에서는 에틸렌카보네이트 분해를 촉매하여 Li+ 삽입 자리 중심의 유기 오버레이어를 형성시키며, Mn2+ 자체는 표면에 석출되지 않고 이 오버레이어에 포획된다. 저농도(≤150ppm)에서는 전하이동저항 증가가, 고농도(≥500ppm)에서는 두꺼운 오버레이어에 의한 계면 Li+ 수송 차단이 발생하며, 탄소 코팅 흑연이 삽입 자리를 균일화해 열화를 완화한다.",
+      "relevant": false
+    },
+    {
+      "id": "W7255069602",
+      "source": "openalex",
+      "title": "Local structural modulation enables balanced bonding interactions toward highly active and stable cobalt-free lithium-rich oxides",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105769",
+      "published": "2026-12-29",
+      "topics": [
+        "li-rich"
+      ],
+      "doi": "10.1016/j.ensm.2026.105769",
+      "authors": [
+        "Meiqi Wang",
+        "Zewen Liu",
+        "Jiawei Liang",
+        "Peifan Qu",
+        "Fuzhu Liu",
+        "Zige Tai"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "코발트-프리 리튬 리치 산화물의 결합 구조를 국소적으로 조절하여 높은 활성과 안정성을 동시에 구현하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
+      "id": "W7255196368",
+      "source": "openalex",
+      "title": "Biomass‐Assisted Fabrication of Fungi‐Derived 1D Ion Conductors Toward Highly Stable Solid‐State Lithium Batteries",
+      "url": "https://doi.org/10.1002/adma.76294",
+      "published": "2026-12-29",
+      "topics": [],
+      "doi": "10.1002/adma.76294",
+      "authors": [
+        "Dongdong Li",
+        "Rui Hou",
+        "Lina Song",
+        "Yue Wang",
+        "Ji‐Jing Xu",
+        "Wei Han"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Solid-state lithium metal batteries (LMBs) have yet to achieve practical commercialization, primarily hindered by the low ionic conductivity, inferior interfacial compatibility, and high cost of conventional solid electrolytes. To address these bottlenecks, we draw inspiration from the metal-ion transport behavior in biological cells and fabricate a low-cost fungus-based biomass ionic conductor by exploiting the natural hierarchical structure of Aspergillus niger mycelium, with a bulk raw material cost of only one-quarter that of conventional polyethylene oxide. The high-aspect-ratio 1D fungal hyphae establish continuous oriented Li+ transport pathways, while the chitin-glucan hierarchical cell wall provides ion transport sites and mechanical stability. Cu2+ introduced via intrinsic biosorption forms metal crosslinking sites to tune the local charge environment. Surface polar groups promote lithium salt dissociation, and Lewis-acidic Cu2+ weakens Li+-anion interactions to avoid excessive Li+ trapping. This synergistic regulation enables an ionic conductivity of 1.75 × 10-3 S cm-1 at 25°C. The assembled LMBs maintain 83.0% of their initial capacity after 1500 cycles at 5 C, and the conductor also acts as an adsorption scaffold for LiFePO4 to fabricate free-standing thick solid-state cathodes for high-energy-density batteries. This work provides a green and scalable strategy toward high-safety, high-energy-density LMBs.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "곰팡이 유래 1차원(1D) 균사 구조를 이용한 바이오매스 고체 이온전도체를 제작하여 고체상 리튬 금속전지용 전해질의 저가·고성능화를 시도했다. 균사의 계층적 키틴-글루칸 벽 구조가 연속적인 Li+ 이동 경로와 기계적 안정성을 제공하며, Cu2+ 도입으로 형성된 금속 가교점이 리튬염 해리를 돕고 Li+-음이온 상호작용을 약화시켜 25°C에서 1.75×10-3 S/cm의 이온전도도를 달성했다. 조립된 리튬 금속전지는 5C, 1500사이클 후 83.0%의 용량을 유지했다.",
+      "relevant": false
+    },
+    {
+      "id": "W7255209976",
+      "source": "openalex",
+      "title": "Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes",
+      "url": "https://doi.org/10.1002/adma.76308",
+      "published": "2026-12-29",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1002/adma.76308",
+      "authors": [
+        "Yuhang Ye",
+        "Yin Huang",
+        "Jiangfeng Huang",
+        "Xinyue Zong",
+        "Yang Sun",
+        "Kai Liu"
+      ],
+      "venue": "Advanced Materials",
+      "abstract_en": "Preserving transition-metal (TM) superlattice ordering during cycling remains challenging, yet the role of the surrounding anion framework in sustaining this ordering remains insufficiently understood. Here we implement an anion-regulation strategy in a P2-type Na0.75Li0.08Ni0.25Mn0.67O1.95F0.05 (NLNMOF) cathode. Li incorporation promotes LiMn6-type ordering and mitigates initial phase changes, while further F substitution reshapes local cation coordination toward LiNiMn5-type environments and extends the durability of the ordered framework. This anion-site regulation shortens TM─O/F bonds and enhances metal-anion orbital hybridization, supporting the preservation of superlattice ordering during cycling. These local structural and electronic changes are associated with reduced oxygen release and enhanced structural stability during prolonged cycling. The resulting NLNMOF cathode combines enhanced structural stability with favorable sodium-ion transport, retaining 82.1% of its capacity after 2000 cycles at 10 C and delivering improved cycling stability in full cells. These findings establish anion regulation as a route to extending the durability of cation-ordered frameworks in high-voltage layered oxide cathodes.",
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S99352657",
+      "journal_metric": 22.01,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "P2형 Na0.75Li0.08Ni0.25Mn0.67O1.95F0.05 소듐 양극에서 음이온(F) 치환을 통한 전이금속 초격자 질서 유지 전략을 제시했다. Li 도입이 LiMn6형 질서를 촉진하고 F 치환이 국소 양이온 배위를 LiNiMn5형으로 재편해 TM-O/F 결합을 단축하고 궤도 혼성을 강화함으로써 산소 방출을 줄이고 초격자 구조 안정성을 연장한다. 해당 양극은 10C, 2000사이클 후 82.1%의 용량을 유지했다.",
+      "relevant": true
+    },
+    {
+      "id": "W7254903272",
+      "source": "openalex",
+      "title": "Localized entropy modulation enables surface superstructure relaxation for high-energy-density and stable sodium layered oxide cathodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105768",
+      "published": "2026-12-28",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105768",
+      "authors": [
+        "Di Zhang",
+        "Lin Han",
+        "Wei Tan",
+        "Hongji Pan",
+        "Xin Li"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "국소 엔트로피 조절을 통한 표면 초구조 이완으로 고에너지밀도·고안정성 소듐 층상 산화물 양극을 구현하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
+      "id": "W7254862668",
+      "source": "openalex",
+      "title": "Chromium-doped lithium iron sulfide cathodes with enhanced electrochemical performance for lithium-ion batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105764",
+      "published": "2026-12-28",
+      "topics": [
+        "other-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105764",
+      "authors": [
+        "Adane Gebresilassie Hailemariam",
+        "Tadios Tesfaye Mamo",
+        "Mohammad Qorbani",
+        "Raghunath Putikam",
+        "Amr Sabbah",
+        "M. C. Lin"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "크롬을 도핑한 리튬 철 황화물 양극의 전기화학 성능을 개선하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    },
+    {
+      "id": "W7254267748",
+      "source": "openalex",
+      "title": "Deciphering abnormal anion-intercalation-driven irreversible capacity using nanoscale few-layer graphene electrodes",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105759",
+      "published": "2026-12-24",
+      "topics": [],
+      "doi": "10.1016/j.ensm.2026.105759",
+      "authors": [
+        "Wei Dongge",
+        "Jia Chang",
+        "Shuli Chen",
+        "Xinqi Liu",
+        "Changru Rong",
+        "Haoran Li"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "나노스케일 소수층 그래핀 전극에서 비정상적인 음이온 삽입에 의한 비가역 용량 현상을 규명하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": false
+    },
+    {
+      "id": "W7254255694",
+      "source": "openalex",
+      "title": "Balanced sodium storage kinetics and structural stability of Mn-vacancy rich cathode for sodium ion batteries",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105760",
+      "published": "2026-12-24",
+      "topics": [
+        "na-cathode"
+      ],
+      "doi": "10.1016/j.ensm.2026.105760",
+      "authors": [
+        "Ruotong Li",
+        "Can Chen",
+        "Xi Guo",
+        "Bingcheng Li",
+        "Qinqin Yu",
+        "Meng Qiang Wu"
+      ],
+      "venue": "Energy storage materials",
+      "abstract_en": null,
+      "oa_status": "closed",
+      "oa_url": null,
+      "license": null,
+      "journal_id": "S2764728150",
+      "journal_metric": 13.42,
+      "first_seen": "2027-01-01",
+      "image": null,
+      "summary_ko": "Mn 공공이 풍부한 양극 소재를 이용해 소듐이온전지의 저장 반응속도와 구조 안정성을 균형있게 개선하는 연구로 추정된다. (제목 기반 추정)",
+      "relevant": true
+    }
+  ]
+}

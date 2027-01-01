@@ -1,51 +1,60 @@
 {
-  "title": "최근 2주 논문 브리핑 (12/23–12/29)",
-  "range": "2026-12-23 ~ 2026-12-29",
-  "overall": "이번 기간 연구는 리튬·소듐 금속 음극의 계면/용매화 제어와 무음극 설계, 그리고 하이니켈·Li-rich·LFP 등 양극의 표면·구조 안정화에 집중되었다. 전반적으로 전해질 용매화 조율과 인공 계면 설계를 통해 고전압·광온도·장수명을 동시에 확보하려는 흐름이 뚜렷하다.",
+  "title": "최근 2주 논문 브리핑 (12/24–12/30)",
+  "range": "2026-12-24 ~ 2026-12-30",
+  "overall": "이번 2주간 연구는 리튬·소듐 금속 음극의 계면(SEI) 설계와 고전압 양극의 격자 산소·구조 안정화에 집중되었으며, 무음극(anode-free) 구성과 코발트-프리/저니켈 대체 조성, 폐양극재 재생이 공통된 화두로 부상했다.",
   "sections": [
     {
       "topic": "li-metal",
       "heading": "리튬 금속 음극",
-      "text": "리튬 금속 음극 연구는 전해질 용매화 구조 재설계와 인공 계면 형성이라는 두 축으로 수렴한다. 에테르계에서 고리형 에테르나 이중염(LiBF4/LiPF6), 불소화 나이트릴 용매를 도입해 음이온 풍부·느슨한 용매화를 유도하고 LiF·Li2O 위주의 무기 SEI를 형성함으로써 4.5~4.8V 고전압과 -60~60°C 광온도 구동을 달성한 사례가 다수다. 무음극(anode-free) 구성에서는 Ag 중간층, Cu2Se/Cu2O 준고엔트로피 SEI, 루이스 산성 혼합산화물 분리막 코팅 등 집전체·분리막 개질로 균일 증착과 음이온 수송 제어를 꾀했다. 겔·탄성 고분자 계면과 MOF 분리막, 질산염 환원 촉매 등 계면 기계·화학 동시 제어 전략도 두드러지며, 리튬-황·금속 수소화물 등 신계면 화학을 정리한 리뷰도 함께 등장했다.",
+      "text": "무음극(anode-free) 구성에서의 리튬 손실·접촉 손실 억제가 핵심 주제로, Ag 합금 핵생성 자리(초박막 은 중간층), 준고엔트로피 SEI, 양극 측 리튬 저장소 삽입 등 다양한 초기 핵생성·재고 보상 전략이 제시되었다. SEI 화학은 LiF·Li2O 위주의 무기질 계면을 유도하는 방향으로 수렴하며, 이를 위해 플루오린화 나이트릴 용매, 이중염 에테르 전해질, 루이스 산성 혼합산화물/MOF 기능성 분리막을 통한 음이온 수송·용매화 조절이 활발하다. 고분자/겔 계면의 탄성·자가치유로 덴드라이트 없는 증착을 노리는 기계적 접근과 고체전해질 상용성 측면의 금속 수소화물 관점 논문도 포함된다.",
       "highlights": [
-        {"title": "Solvation‐Tailored Ether‐Based Electrolyte for Low‐Temperature and High‐Voltage Lithium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80432", "venue": "Advanced Functional Materials"},
-        {"title": "Energy‐Band Engineered Quasi‐High‐Entropy SEI for Durable Anode‐Free Lithium Metal Batteries", "url": "https://doi.org/10.1002/adfm.80502", "venue": "Advanced Functional Materials"},
-        {"title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/anie.3143794", "venue": "Angewandte Chemie International Edition"}
+        {"title": "An Ultrathin Self‐Assembled Silver Interlayer for Inorganic‐Rich Interphase in Anode‐Free Lithium Metal Batteries", "url": "https://doi.org/10.1002/aenm.72014", "venue": "Advanced Energy Materials"},
+        {"title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries", "url": "https://doi.org/10.1002/anie.3143794", "venue": "Angewandte Chemie International Edition"},
+        {"title": "Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries", "url": "https://doi.org/10.1002/advs.79340", "venue": "Advanced Science"}
       ]
     },
     {
       "topic": "ncm",
       "heading": "NCM 양극",
-      "text": "하이니켈 양극은 표면 구조 불안정성과 고온 열화학 안정성 확보가 핵심 과제로 다뤄졌다. La 치환을 통한 위상학적 계면 재구성, Al·B계 산화물 코팅에 의한 크로스토크·가스 발생 억제처럼 표면·근표면 화학을 정밀 조절해 비가역 H2/H3 상전이와 입자 균열을 막는 접근이 공통적이다. 또한 고압 산소 분위기에서의 대형 단결정 합성과 같은 합성 공정 혁신, 그리고 폐 NCM의 선택적 불순물 제거·Ta 도입 업사이클링 등 재생·순환 연구가 함께 부상하고 있다.",
+      "text": "초고니켈(Ni≥90%) 조성으로 갈수록 심화되는 격자 산소 유출, 표면 구조 불안정성, 열화학적 크로스토크를 억제하는 계면·도핑 설계가 주를 이룬다. Li·산소 결핍형 산화물 코팅으로 산소 산화환원을 완화하거나, La 치환·산화물 코팅으로 비가역 상전이와 입자 균열을 막는 접근이 보고되었다. 또한 Ta를 Li층에 선택적으로 도입해 폐 Ni-rich 양극을 고전압에서 재생하거나 Cu 불순물을 열역학적으로 선택 제거하는 직접 재생·업사이클링 연구, 고압 산소 분위기를 이용한 대형 단결정 합성 등 제조·순환 측면의 진전이 두드러진다.",
       "highlights": [
+        {"title": "Interfacial Oxygen‐Reduction Strategy by Spinel‐Structured Li/O‐Deficient Cobalt‐Based Oxide Coating to Suppress Lattice Oxygen Evolution in Ni‐Rich Cathodes", "url": "https://doi.org/10.1002/aenm.72023", "venue": "Advanced Energy Materials"},
         {"title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes", "url": "https://doi.org/10.1021/jacs.6c17847", "venue": "Journal of the American Chemical Society"},
-        {"title": "Mechanistic Deciphering the Oxide Coating to Suppress Thermochemical Interfacial Degradation and Crosstalk Effects for Promoting the Thermochemical Stability of LiNi 0.9 Mn 0.05 Co 0.05 O 2", "url": "https://doi.org/10.1002/adfm.80415", "venue": "Advanced Functional Materials"},
         {"title": "Noninvasive Redox Redirection Enables High‐Voltage Upcycling of Spent Ni‐Rich Cathodes", "url": "https://doi.org/10.1002/adfm.80472", "venue": "Advanced Functional Materials"}
       ]
     },
     {
       "topic": "other-cathode",
       "heading": "기타 양극",
-      "text": "고전압 LiCoO2와 리튬-황, 리튬-산소 등 비NCM계 양극 전반에서 열안정성과 반응 가역성 제어가 주제로 다뤄졌다. LCO에서는 산소 적층 구조(O2형 vs O3형)에 따른 열폭주 거동 차이 규명과 인·니트릴계 전해질 첨가제를 통한 계면·열 동시 제어가 보고되었다. Li-S에서는 β-ZnS 기반 전단형 촉매로 폴리설파이드 전환을 가속했고, Li-O2에서는 메조/매크로기공 부피비를 구조 서술자로 제시해 묽은 전해질 조건의 안정 설계 지침을 제공했다.",
+      "text": "리튬-황(Li-S) 계에서는 폴리설파이드 셔틀과 음극 부식을 동시에 겨냥해 동적 폴리설파이드 조절제, β-ZnS 기반 전단형 촉매 분리막 등 촉매·흡착 전략이 제시되었다. 고전압 LiCoO2 계열은 산소 적층 구조(O2형 vs O3형)에 따른 열폭주 거동 규명과 인-나이트릴계 첨가제를 통한 계면·열 안전 동시 제어가 보고되었다. 이 밖에 LiNi0.5Mn1.5O4 스피넬의 격자-표면 동시 강화, Li-O2 전지의 기공 구조 서술자, Cr 도핑 황화물 양극 등 고전압·고에너지 양극의 구조/계면 안정화가 공통 흐름이다.",
       "highlights": [
         {"title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes", "url": "https://doi.org/10.1021/jacs.6c20046", "venue": "Journal of the American Chemical Society"},
-        {"title": "Regionally Enriched Zn Active Sites on β‐ZnS Enabling S 8 /Li 2 S 8 Shear‐Type Catalysis for High‐Performance Li‐S Batteries", "url": "https://doi.org/10.1002/advs.79388", "venue": "Advanced Science"},
-        {"title": "Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries", "url": "https://doi.org/10.1002/advs.79438", "venue": "Advanced Science"}
+        {"title": "A Dynamic Polysulfide Modulator for Long-Cycling Lithium−Sulfur Batteries", "url": "https://doi.org/10.1021/acsenergylett.6c03671", "venue": "ACS Energy Letters"},
+        {"title": "Lattice‐Surface Synergistic Strengthening for High‑Voltage Cathodes", "url": "https://doi.org/10.1002/aenm.72026", "venue": "Advanced Energy Materials"}
       ]
     },
     {
       "topic": "li-rich",
       "heading": "Li-rich(리튬 과잉) 양극",
-      "text": "Li-rich 층상 산화물 연구는 음이온 산화환원 가역성과 격자 산소 안정화에 초점을 맞췄다. 리튬 화학양론비 미세 조절로 역위상 경계·Li2MnO3 도메인 응집이 용량·속도 및 산소 redox에 미치는 영향을 원자 수준에서 해석하거나, 기능성 펙틴 코팅으로 포메이션 단계의 계면 임피던스를 조율해 산소 방출과 전해질 분해를 억제하는 동적 계면 제어가 제시되었다. 코발트 프리 조성과 280 mAh/g급 고용량 확보가 공통된 지향점이다.",
+      "text": "코발트-프리 조성에서 음이온(산소) 산화환원의 가역성을 확보하는 것이 공통 과제로, 리튬 화학양론비 미세 조절을 통해 Li2MnO3 도메인 응집과 역위상 경계 형성이 용량·속도 특성에 미치는 영향을 원자 수준에서 규명했다. 표면에서는 펙틴 기반 동적 계면 코팅으로 포메이션 단계의 임피던스를 조율해 격자 산소 과산화를 억제하고 안정적 CEI를 형성하는 전략이 제시되었으며, 무질서 암염(DRX) 양극을 산염화물 고체전해질로 전고체전지에 적용하려는 시도도 보고되었다.",
       "highlights": [
         {"title": "Lithium Stoichiometry-Driven Atomic-Scale Structural Evolution Tailors Anionic Redox Reversibility and Li-Ion Transport Kinetics in Cobalt-Free Li-Rich Layered Oxides", "url": "https://doi.org/10.1021/jacs.6c19542", "venue": "Journal of the American Chemical Society"},
         {"title": "Functional Pectin‐Mediated Dynamic Interfacial Regulation for Stable Li‐Rich Cathodes", "url": "https://doi.org/10.1002/aenm.72009", "venue": "Advanced Energy Materials"}
       ]
     },
     {
+      "topic": "na-metal",
+      "heading": "소듐 금속 음극",
+      "text": "무음극(anode-free) 소듐 금속 전지의 비가역적 Na 손실을 보완하는 재고 관리가 핵심으로, 표면 야금학적 재구성으로 매립형 소디오필릭 시드와 NaF-rich SEI를 형성하거나 나노은 수식 집전체와 Na-rich 양극을 결합해 전체 셀 수준에서 Na를 보상하는 전략이 제시되었다. 두 연구 모두 넓은 온도 범위에서의 안정적 구동을 함께 겨냥한다.",
+      "highlights": [
+        {"title": "Surface Metallurgical Reconstruction for Built-In Subsurface Sodiophilic Seeding towards Reversible Anode-Free Sodium Metal Batteries", "url": "https://doi.org/10.1021/acsenergylett.6c03194", "venue": "ACS Energy Letters"},
+        {"title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range", "url": "https://doi.org/10.1002/anie-26-24366", "venue": "Angewandte Chemie International Edition"}
+      ]
+    },
+    {
       "topic": "lfp",
       "heading": "LFP/올리빈",
-      "text": "LFP 연구는 결함 분포 제어와 나노구조 형상 설계를 통한 속도·수명 개선에 모아졌다. 초임계 연속 수열합성으로 표면 근처 Li 결핍·Fe3+ 농축 재구성을 억제해 후소성 없이 균일한 화학조성을 확보하거나, 그래핀 산화물을 능동적 핵생성 유도체로 삼아 [010] 빠른 확산 채널이 방사형으로 배열된 나노와이어를 화학적으로 결합 성장시켜 전하이동저항을 크게 낮추는 전략이 대표적이다.",
+      "text": "LiFePO4의 성능을 좌우하는 Li/Fe 안티사이트 결함과 표면 근처 화학조성 제어가 공통 주제다. 초임계 연속 수열합성으로 표면 Li 결핍/Fe3+ 농축 재구성을 억제해 입자 전반의 균일성을 확보하거나, 그래핀 산화물을 능동적 핵생성 유도체로 활용한 in-situ 이온교환으로 [010] 확산 채널이 잘 배열된 나노와이어를 화학적으로 결합 성장시켜 속도 특성과 사이클 안정성을 개선했다.",
       "highlights": [
         {"title": "Controlling Near‐Surface Chemistry in LiFePO 4 Through Supercritical Continuous Hydrothermal Synthesis", "url": "https://doi.org/10.1002/advs.79171", "venue": "Advanced Science"},
         {"title": "In Situ Ion‐Exchange‐Mediated Nucleation Enables Chemically Tethered LiFePO 4 Nanowires with Robust Cycling Stability and Improved Rate Kinetics", "url": "https://doi.org/10.1002/advs.79345", "venue": "Advanced Science"}
