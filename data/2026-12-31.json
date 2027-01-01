@@ -113,7 +113,13 @@
       "journal_id": "S2737737698",
       "journal_metric": 8.82,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/advs.79345",
+        "cached": "img/W7255074472.jpg",
+        "tdm": true,
+        "license": "cc-by",
+        "attribution": "Advanced Science - https://doi.org/10.1002/advs.79345"
+      },
       "summary_ko": "그래핀 산화물(GO)을 단순 지지체가 아닌 능동적 핵생성 유도체로 활용하는 in-situ 이온교환 매개 핵생성 전략으로 LiFePO4(LFP) 나노와이어를 화학적으로 결합 성장시켰다. [001] 방향으로 성장하고 빠른 확산 경로인 [010] 채널이 방사형으로 배열되어 전자 전달 경로가 연속적으로 형성되며, 전하이동저항을 약 8배 감소시키고 250사이클 동안 100%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -143,7 +149,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80508",
+        "cached": "img/W7255083453.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80508"
+      },
       "summary_ko": "상용 분리막에 구리 벤젠-1,3,5-트리카르복실레이트 금속-유기 골격체(MOF) 나노결정을 코팅하여 리튬 금속 전지의 이온 전달과 계면 안정성을 동시에 제어하는 다기능 분리막을 설계했다. 이 코팅은 Li+ 겸가수를 높이고 전해질 내 잔류 수분을 줄이며 전이금속 축적을 완화해, 5.0C에서 1500사이클 후에도 80.06%의 용량을 유지하는 안정적인 고속 사이클링을 구현했다.",
       "relevant": true
     },
@@ -229,7 +241,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72013",
+        "cached": "img/W7255084971.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72013"
+      },
       "summary_ko": "Cu로 오염된 NCM523(LiNi0.5Co0.2Mn0.3O2) 폐양극재의 직접 재생을 위해 산화, 착물화, 침전, 모체 용해 간의 경쟁을 열역학적으로 분석하여 불순물만 선택적으로 제거하는 프레임워크를 제시했다. 화학적으로 완충된 환경에서 Cu를 99.9% 이상 제거하면서 Ni, Co, Mn 손실은 0.04% 미만으로 억제했고, 재생된 양극재는 0.1C에서 170.9 mAh g⁻¹의 용량을 보였다.",
       "relevant": true
     },
@@ -260,7 +278,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80432",
+        "cached": "img/W7255099295.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80432"
+      },
       "summary_ko": "테트라글라임(G4) 에테르 전해질에 고리형 에테르인 1,3-디옥산(DOX)을 첨가해 G4-Li+ 배위를 약화시키고 음이온의 1차 용매화 쉘 참여를 촉진하는 용매화 조절 전략을 제시했다. LiNO3 유래 계면과 결합해 Li||NCM811 셀이 5C(4.3V)에서 1700사이클, 4.5V에서 465사이클의 안정적 사이클링과 -30°C·4.5V 조건에서 150사이클 후 86%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -345,7 +369,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72009",
+        "cached": "img/W7255045840.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72009"
+      },
       "summary_ko": "Li-rich Mn계 층상산화물(LLO) 양극 표면에 기능성 펙틴 코팅을 적용해 초기 포메이션 과정에서 조율 가능한 계면 임피던스를 부여함으로써 격자 산소의 과도한 산화를 억제하는 동적 계면 조절 전략을 제시했다. 이를 통해 산소 방출과 전해질 분해를 줄이고 안정적인 CEI를 형성해, 0.33C에서 281.9 mAh g⁻¹의 용량과 300사이클 후 84.9%의 유지율, 전흑연 음극 완전셀에서는 700사이클·2C 조건에서 91.8%의 유지율을 달성했다.",
       "relevant": true
     },
@@ -375,7 +405,13 @@
       "journal_id": "S135204980",
       "journal_metric": 14.9,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adfm.80502",
+        "cached": "img/W7255067821.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Functional Materials - https://doi.org/10.1002/adfm.80502"
+      },
       "summary_ko": "Cu 포일 위에 Cu2Se/Cu2O 계면층을 전기화학적으로 변환시켜 밴드갭을 넓히고 이온 이동 장벽을 낮춘 준고엔트로피 SEI(QHE-SEI)를 구축해 무음극 리튬 금속 전지의 안정성을 개선했다. 빠른 Li+ 수송과 우수한 전자 차단 능력으로 5 mA cm⁻² 고속 대칭셀에서 1500시간 이상 안정적으로 작동했고, 무음극 LFP 완전셀에서 165.1 mAh g⁻¹의 높은 가역 방전용량을 보였다.",
       "relevant": true
     },
@@ -433,7 +469,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72028",
+        "cached": "img/W7255047676.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72028"
+      },
       "summary_ko": "아크릴아마이드와 불소화 메타크릴레이트의 열 공중합으로 리튬 금속 표면에 솔보포빅 결합 기반의 지능형 겔 계면(PAHF)을 in-situ 형성해 덴드라이트 없는 리튬 증착을 구현했다. 불소화 측쇄 간 가역적 결합이 변형에 따라 재구성되어 기계적 강화와 자가치유를 동시에 제공하며, LiF가 풍부한 계면과 함께 Li||Li 대칭셀에서 1 mA cm⁻²에서 2000시간, 8 mA cm⁻²에서 800시간의 안정적 사이클링을 달성했다.",
       "relevant": true
     },
@@ -464,7 +506,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72025",
+        "cached": "img/W7255059043.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72025"
+      },
       "summary_ko": "디에틸렌글리콜 디부틸에테르(DEDB) 기반 전해질에 LiBF4/LiPF6 이중염을 도입해 BF4- 풍부 용매화 클러스터와 LiPF6의 이온전도 특성을 공간적으로 분리 구현하는 전략으로 고전압 리튬 금속 전지 안정성을 개선했다. 불화물·붕산염이 풍부한 무기 계면을 형성해 4.8V까지 산화안정성을 확보했으며, Li||NCM811 셀이 4.5V/4.6V 컷오프 조건에서 각각 400/200사이클 후 약 80%의 용량 유지율을 보였고 1.5Ah 파우치셀에서도 우수한 수명을 나타냈다.",
       "relevant": true
     },
@@ -493,7 +541,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72014",
+        "cached": "img/W7255033427.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72014"
+      },
       "summary_ko": "Cu 집전체 위에 불소화 머캅토벤조산으로 캡핑된 은 나노입자(Ag-FMBA)를 자기조립시켜 약 9nm의 초박막 중간층을 형성, 무음극 리튬 금속 전지의 불균일한 Li 증착 문제를 해결했다. Ag가 Li-Ag 합금 반응으로 핵생성 장벽을 낮추고 불소화 리간드가 LiF 중심의 무기질 SEI 형성을 촉진하여, 고용량 무음극 LFP 완전셀에서 610 Wh L⁻¹의 부피 에너지밀도와 향상된 사이클 안정성을 달성했다.",
       "relevant": true
     },
@@ -694,7 +748,13 @@
       "journal_id": "S4210200754",
       "journal_metric": 2.14,
       "first_seen": "2026-12-31",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/ange.3424244",
+        "cached": "img/W7252666193.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Angewandte Chemie - https://doi.org/10.1002/ange.3424244"
+      },
       "summary_ko": "진공 유도 용융 침투법으로 NASICON 고체전해질 표면에 NaF와 Na3Sb 복합상으로 구성된 3차원 입계 부동태화 계면을 형성해 무음극 전고체 소듐전지의 덴드라이트 침투 문제를 해결했다. NaF가 전자 전달을 차단하고 입계를 따른 덴드라이트 전파를 억제하는 동시에 Na3Sb가 이온 수송과 균일한 Na 핵생성을 돕는 이원 기능으로, 대칭셀은 12.0 mA cm⁻²의 임계전류밀도와 0.5 mA cm⁻²에서 6000시간의 사이클 안정성을, 완전셀은 1C에서 1000사이클 이상 안정적 작동을 달성했다.",
       "relevant": true
     }
