@@ -89,7 +89,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2027-01-01",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72045",
+        "cached": "img/W7255197261.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72045"
+      },
       "summary_ko": "MOF(CNZ)를 이용해 Na3V2(PO4)3(NVP) 표면에 이중 산소-브릿지 계면을 구축, 일함수 차이로 내부 전기장을 형성해 계면 전하 재분배와 Na+ 이동 장벽 감소를 유도했다. 동적인 Zn-O-V/Zn-O-Na 이중 산소-브릿지 구조가 폴라론 디커플링을 촉진해 전자 국소화 문제를 완화한다. NVP/C@CNZ-4%는 600C에서 약 80 mAh/g, -20°C·85C에서도 우수한 성능을 보였으며 ZnO 보호층이 CEI를 안정화했다.",
       "relevant": true
     },
@@ -119,7 +125,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2027-01-01",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72026",
+        "cached": "img/W7255276354.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72026"
+      },
       "summary_ko": "LiNi0.5Mn1.5O4(LNMO) 고전압 스피넬 양극의 구조·계면 열화를 해결하기 위해 탄탈럼(Ta) 격자 도핑과 LiTaO3 표면 코팅을 동시에 적용하는 격자-표면 강화 전략을 제안했다. Ta-O 결합이 산소 골격을 강화해 2상 반응과 스피넬-암염 상전이를 억제하고, LiTaO3 코팅은 Li+ 수송을 유지하면서 부반응과 미세균열을 억제한다. Ta 개질 양극은 10C, 3000사이클 후 85%의 용량 유지율을 달성했다.",
       "relevant": true
     },
@@ -149,7 +161,13 @@
       "journal_id": "S2502627819",
       "journal_metric": 18.74,
       "first_seen": "2027-01-01",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/aenm.72023",
+        "cached": "img/W7255216397.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Energy Materials - https://doi.org/10.1002/aenm.72023"
+      },
       "summary_ko": "Ni-rich NCM(LiNi0.8Co0.1Mn0.1O2) 양극의 격자 산소 유출을 완화하기 위해 Li·산소 결핍형 Li1-xCoO2-y 코팅을 적용한 계면 산소-환원 전략을 제안했다. 코팅층의 산소 공공이 산화된 Oα-를 포획하고 Co2+가 전자를 공급해 안정한 격자 O2-로 환원시켜 산소 방출과 구조 열화를 억제한다. 개질 NCM은 2.7-4.5V·5C·350사이클에서 75.9%, 2.7-4.7V·1C·200사이클에서 83.2%의 용량 유지율을 보였고, NCM/흑연 파우치 완전셀은 600사이클 후 92.2%를 유지했다.",
       "relevant": true
     },
@@ -265,7 +283,13 @@
       "journal_id": "S99352657",
       "journal_metric": 22.01,
       "first_seen": "2027-01-01",
-      "image": null,
+      "image": {
+        "src": "https://doi.org/10.1002/adma.76308",
+        "cached": "img/W7255209976.jpg",
+        "tdm": true,
+        "license": null,
+        "attribution": "Advanced Materials - https://doi.org/10.1002/adma.76308"
+      },
       "summary_ko": "P2형 Na0.75Li0.08Ni0.25Mn0.67O1.95F0.05 소듐 양극에서 음이온(F) 치환을 통한 전이금속 초격자 질서 유지 전략을 제시했다. Li 도입이 LiMn6형 질서를 촉진하고 F 치환이 국소 양이온 배위를 LiNiMn5형으로 재편해 TM-O/F 결합을 단축하고 궤도 혼성을 강화함으로써 산소 방출을 줄이고 초격자 구조 안정성을 연장한다. 해당 양극은 10C, 2000사이클 후 82.1%의 용량을 유지했다.",
       "relevant": true
     },
